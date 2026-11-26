@@ -1,0 +1,2858 @@
+{
+  "C01": {
+    "case_id": "C01",
+    "company": "康泰精密制造",
+    "expected_verdict": "PASS",
+    "expected_counts": {
+      "break": 0,
+      "high": 0,
+      "medium": 0,
+      "info": 2
+    },
+    "expected_checks": [
+      "cash_bridge"
+    ],
+    "expected_ratios_current": {
+      "debt_ratio": "40.00",
+      "current_ratio": "2.00",
+      "gross_margin": "40.00",
+      "net_margin": "15.00",
+      "roe": "18.00",
+      "ocf_np": "1.15",
+      "cash_rev": "1.05"
+    },
+    "expected_ratios_previous": {
+      "debt_ratio": "41.11",
+      "current_ratio": "1.89",
+      "gross_margin": "39.00",
+      "net_margin": "14.38",
+      "roe": "17.36",
+      "ocf_np": "1.13",
+      "cash_rev": "1.04"
+    },
+    "periods": {
+      "2024年报": {
+        "period_end": "2024-12-31",
+        "unit": "万元",
+        "roles": {
+          "cash": {
+            "value_text": "76,500.00",
+            "unit": "万元",
+            "quote": "| 货币资金 | 92,000.00 | 76,500.00 |",
+            "section": "合并资产负债表"
+          },
+          "accounts_receivable": {
+            "value_text": "40,000.00",
+            "unit": "万元",
+            "quote": "| 应收账款 | 44,000.00 | 40,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "inventory": {
+            "value_text": "51,500.00",
+            "unit": "万元",
+            "quote": "| 存货 | 56,000.00 | 51,500.00 |",
+            "section": "合并资产负债表"
+          },
+          "current_assets": {
+            "value_text": "185,000.00",
+            "unit": "万元",
+            "quote": "| 流动资产合计 | 210,000.00 | 185,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "goodwill": {
+            "value_text": "12,000.00",
+            "unit": "万元",
+            "quote": "| 商誉 | 12,000.00 | 12,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "total_assets": {
+            "value_text": "450,000.00",
+            "unit": "万元",
+            "quote": "| 资产总计 | 500,000.00 | 450,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "current_liabilities": {
+            "value_text": "98,000.00",
+            "unit": "万元",
+            "quote": "| 流动负债合计 | 105,000.00 | 98,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "total_liabilities": {
+            "value_text": "185,000.00",
+            "unit": "万元",
+            "quote": "| 负债合计 | 200,000.00 | 185,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "total_equity": {
+            "value_text": "265,000.00",
+            "unit": "万元",
+            "quote": "| 所有者权益合计 | 300,000.00 | 265,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "revenue": {
+            "value_text": "320,000.00",
+            "unit": "万元",
+            "quote": "| 营业收入 | 360,000.00 | 320,000.00 |",
+            "section": "合并利润表"
+          },
+          "cost": {
+            "value_text": "195,200.00",
+            "unit": "万元",
+            "quote": "| 营业成本 | 216,000.00 | 195,200.00 |",
+            "section": "合并利润表"
+          },
+          "net_profit": {
+            "value_text": "46,000.00",
+            "unit": "万元",
+            "quote": "| 净利润 | 54,000.00 | 46,000.00 |",
+            "section": "合并利润表"
+          },
+          "net_profit_parent": {
+            "value_text": "43,800.00",
+            "unit": "万元",
+            "quote": "| 归属于母公司股东的净利润 | 51,200.00 | 43,800.00 |",
+            "section": "合并利润表"
+          },
+          "cash_from_sales": {
+            "value_text": "332,000.00",
+            "unit": "万元",
+            "quote": "| 销售商品、提供劳务收到的现金 | 378,000.00 | 332,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "ocf": {
+            "value_text": "52,000.00",
+            "unit": "万元",
+            "quote": "| 经营活动产生的现金流量净额 | 62,000.00 | 52,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "icf": {
+            "value_text": "-28,000.00",
+            "unit": "万元",
+            "quote": "| 投资活动产生的现金流量净额 | -32,000.00 | -28,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "fcf": {
+            "value_text": "-14,000.00",
+            "unit": "万元",
+            "quote": "| 筹资活动产生的现金流量净额 | -15,000.00 | -14,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "net_increase": {
+            "value_text": "10,000.00",
+            "unit": "万元",
+            "quote": "| 现金及现金等价物净增加额 | 15,000.00 | 10,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "cash_begin": {
+            "value_text": "61,000.00",
+            "unit": "万元",
+            "quote": "| 期初现金及现金等价物余额 | 71,000.00 | 61,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "cash_end": {
+            "value_text": "71,000.00",
+            "unit": "万元",
+            "quote": "| 期末现金及现金等价物余额 | 86,000.00 | 71,000.00 |",
+            "section": "合并现金流量表"
+          }
+        }
+      },
+      "2025年报": {
+        "period_end": "2025-12-31",
+        "unit": "万元",
+        "roles": {
+          "cash": {
+            "value_text": "92,000.00",
+            "unit": "万元",
+            "quote": "| 货币资金 | 92,000.00 | 76,500.00 |",
+            "section": "合并资产负债表"
+          },
+          "accounts_receivable": {
+            "value_text": "44,000.00",
+            "unit": "万元",
+            "quote": "| 应收账款 | 44,000.00 | 40,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "inventory": {
+            "value_text": "56,000.00",
+            "unit": "万元",
+            "quote": "| 存货 | 56,000.00 | 51,500.00 |",
+            "section": "合并资产负债表"
+          },
+          "current_assets": {
+            "value_text": "210,000.00",
+            "unit": "万元",
+            "quote": "| 流动资产合计 | 210,000.00 | 185,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "goodwill": {
+            "value_text": "12,000.00",
+            "unit": "万元",
+            "quote": "| 商誉 | 12,000.00 | 12,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "total_assets": {
+            "value_text": "500,000.00",
+            "unit": "万元",
+            "quote": "| 资产总计 | 500,000.00 | 450,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "current_liabilities": {
+            "value_text": "105,000.00",
+            "unit": "万元",
+            "quote": "| 流动负债合计 | 105,000.00 | 98,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "total_liabilities": {
+            "value_text": "200,000.00",
+            "unit": "万元",
+            "quote": "| 负债合计 | 200,000.00 | 185,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "total_equity": {
+            "value_text": "300,000.00",
+            "unit": "万元",
+            "quote": "| 所有者权益合计 | 300,000.00 | 265,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "revenue": {
+            "value_text": "360,000.00",
+            "unit": "万元",
+            "quote": "| 营业收入 | 360,000.00 | 320,000.00 |",
+            "section": "合并利润表",
+            "disclosed_yoy": "12.50%"
+          },
+          "cost": {
+            "value_text": "216,000.00",
+            "unit": "万元",
+            "quote": "| 营业成本 | 216,000.00 | 195,200.00 |",
+            "section": "合并利润表"
+          },
+          "net_profit": {
+            "value_text": "54,000.00",
+            "unit": "万元",
+            "quote": "| 净利润 | 54,000.00 | 46,000.00 |",
+            "section": "合并利润表"
+          },
+          "net_profit_parent": {
+            "value_text": "51,200.00",
+            "unit": "万元",
+            "quote": "| 归属于母公司股东的净利润 | 51,200.00 | 43,800.00 |",
+            "section": "合并利润表"
+          },
+          "cash_from_sales": {
+            "value_text": "378,000.00",
+            "unit": "万元",
+            "quote": "| 销售商品、提供劳务收到的现金 | 378,000.00 | 332,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "ocf": {
+            "value_text": "62,000.00",
+            "unit": "万元",
+            "quote": "| 经营活动产生的现金流量净额 | 62,000.00 | 52,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "icf": {
+            "value_text": "-32,000.00",
+            "unit": "万元",
+            "quote": "| 投资活动产生的现金流量净额 | -32,000.00 | -28,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "fcf": {
+            "value_text": "-15,000.00",
+            "unit": "万元",
+            "quote": "| 筹资活动产生的现金流量净额 | -15,000.00 | -14,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "net_increase": {
+            "value_text": "15,000.00",
+            "unit": "万元",
+            "quote": "| 现金及现金等价物净增加额 | 15,000.00 | 10,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "cash_begin": {
+            "value_text": "71,000.00",
+            "unit": "万元",
+            "quote": "| 期初现金及现金等价物余额 | 71,000.00 | 61,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "cash_end": {
+            "value_text": "86,000.00",
+            "unit": "万元",
+            "quote": "| 期末现金及现金等价物余额 | 86,000.00 | 71,000.00 |",
+            "section": "合并现金流量表"
+          }
+        }
+      }
+    }
+  },
+  "C02": {
+    "case_id": "C02",
+    "company": "宏远新能源装备",
+    "expected_verdict": "RISK",
+    "expected_counts": {
+      "break": 0,
+      "high": 2,
+      "medium": 0,
+      "info": 0
+    },
+    "expected_checks": [
+      "ar_gt_rev",
+      "np_pos_ocf_neg"
+    ],
+    "expected_ratios_current": {
+      "debt_ratio": "56.25",
+      "current_ratio": "1.27",
+      "gross_margin": "32.00",
+      "net_margin": "8.00",
+      "roe": "11.43",
+      "ocf_np": "-0.89",
+      "cash_rev": "0.78"
+    },
+    "expected_ratios_previous": {
+      "debt_ratio": "54.55",
+      "current_ratio": "1.29",
+      "gross_margin": "32.00",
+      "net_margin": "8.00",
+      "roe": "11.20",
+      "ocf_np": "1.11",
+      "cash_rev": "0.94"
+    },
+    "periods": {
+      "2024年报": {
+        "period_end": "2024-12-31",
+        "unit": "万元",
+        "roles": {
+          "cash": {
+            "value_text": "52,000.00",
+            "unit": "万元",
+            "quote": "| 货币资金 | 38,000.00 | 52,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "accounts_receivable": {
+            "value_text": "80,000.00",
+            "unit": "万元",
+            "quote": "| 应收账款 | 130,000.00 | 80,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "inventory": {
+            "value_text": "78,000.00",
+            "unit": "万元",
+            "quote": "| 存货 | 95,000.00 | 78,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "current_assets": {
+            "value_text": "225,000.00",
+            "unit": "万元",
+            "quote": "| 流动资产合计 | 280,000.00 | 225,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "goodwill": {
+            "value_text": "15,000.00",
+            "unit": "万元",
+            "quote": "| 商誉 | 15,000.00 | 15,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "total_assets": {
+            "value_text": "550,000.00",
+            "unit": "万元",
+            "quote": "| 资产总计 | 640,000.00 | 550,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "current_liabilities": {
+            "value_text": "175,000.00",
+            "unit": "万元",
+            "quote": "| 流动负债合计 | 220,000.00 | 175,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "total_liabilities": {
+            "value_text": "300,000.00",
+            "unit": "万元",
+            "quote": "| 负债合计 | 360,000.00 | 300,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "total_equity": {
+            "value_text": "250,000.00",
+            "unit": "万元",
+            "quote": "| 所有者权益合计 | 280,000.00 | 250,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "revenue": {
+            "value_text": "350,000.00",
+            "unit": "万元",
+            "quote": "| 营业收入 | 400,000.00 | 350,000.00 |",
+            "section": "合并利润表"
+          },
+          "cost": {
+            "value_text": "238,000.00",
+            "unit": "万元",
+            "quote": "| 营业成本 | 272,000.00 | 238,000.00 |",
+            "section": "合并利润表"
+          },
+          "net_profit": {
+            "value_text": "28,000.00",
+            "unit": "万元",
+            "quote": "| 净利润 | 32,000.00 | 28,000.00 |",
+            "section": "合并利润表"
+          },
+          "net_profit_parent": {
+            "value_text": "26,800.00",
+            "unit": "万元",
+            "quote": "| 归属于母公司股东的净利润 | 30,500.00 | 26,800.00 |",
+            "section": "合并利润表"
+          },
+          "cash_from_sales": {
+            "value_text": "330,000.00",
+            "unit": "万元",
+            "quote": "| 销售商品、提供劳务收到的现金 | 310,000.00 | 330,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "ocf": {
+            "value_text": "31,000.00",
+            "unit": "万元",
+            "quote": "| 经营活动产生的现金流量净额 | (28,450.00) | 31,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "icf": {
+            "value_text": "(35,000.00)",
+            "unit": "万元",
+            "quote": "| 投资活动产生的现金流量净额 | (41,200.00) | (35,000.00) |",
+            "section": "合并现金流量表"
+          },
+          "fcf": {
+            "value_text": "12,000.00",
+            "unit": "万元",
+            "quote": "| 筹资活动产生的现金流量净额 | 55,650.00 | 12,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "net_increase": {
+            "value_text": "8,000.00",
+            "unit": "万元",
+            "quote": "| 现金及现金等价物净增加额 | (14,000.00) | 8,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "cash_begin": {
+            "value_text": "44,000.00",
+            "unit": "万元",
+            "quote": "| 期初现金及现金等价物余额 | 52,000.00 | 44,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "cash_end": {
+            "value_text": "52,000.00",
+            "unit": "万元",
+            "quote": "| 期末现金及现金等价物余额 | 38,000.00 | 52,000.00 |",
+            "section": "合并现金流量表"
+          }
+        }
+      },
+      "2025年报": {
+        "period_end": "2025-12-31",
+        "unit": "万元",
+        "roles": {
+          "cash": {
+            "value_text": "38,000.00",
+            "unit": "万元",
+            "quote": "| 货币资金 | 38,000.00 | 52,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "accounts_receivable": {
+            "value_text": "130,000.00",
+            "unit": "万元",
+            "quote": "| 应收账款 | 130,000.00 | 80,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "inventory": {
+            "value_text": "95,000.00",
+            "unit": "万元",
+            "quote": "| 存货 | 95,000.00 | 78,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "current_assets": {
+            "value_text": "280,000.00",
+            "unit": "万元",
+            "quote": "| 流动资产合计 | 280,000.00 | 225,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "goodwill": {
+            "value_text": "15,000.00",
+            "unit": "万元",
+            "quote": "| 商誉 | 15,000.00 | 15,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "total_assets": {
+            "value_text": "640,000.00",
+            "unit": "万元",
+            "quote": "| 资产总计 | 640,000.00 | 550,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "current_liabilities": {
+            "value_text": "220,000.00",
+            "unit": "万元",
+            "quote": "| 流动负债合计 | 220,000.00 | 175,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "total_liabilities": {
+            "value_text": "360,000.00",
+            "unit": "万元",
+            "quote": "| 负债合计 | 360,000.00 | 300,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "total_equity": {
+            "value_text": "280,000.00",
+            "unit": "万元",
+            "quote": "| 所有者权益合计 | 280,000.00 | 250,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "revenue": {
+            "value_text": "400,000.00",
+            "unit": "万元",
+            "quote": "| 营业收入 | 400,000.00 | 350,000.00 |",
+            "section": "合并利润表"
+          },
+          "cost": {
+            "value_text": "272,000.00",
+            "unit": "万元",
+            "quote": "| 营业成本 | 272,000.00 | 238,000.00 |",
+            "section": "合并利润表"
+          },
+          "net_profit": {
+            "value_text": "32,000.00",
+            "unit": "万元",
+            "quote": "| 净利润 | 32,000.00 | 28,000.00 |",
+            "section": "合并利润表"
+          },
+          "net_profit_parent": {
+            "value_text": "30,500.00",
+            "unit": "万元",
+            "quote": "| 归属于母公司股东的净利润 | 30,500.00 | 26,800.00 |",
+            "section": "合并利润表"
+          },
+          "cash_from_sales": {
+            "value_text": "310,000.00",
+            "unit": "万元",
+            "quote": "| 销售商品、提供劳务收到的现金 | 310,000.00 | 330,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "ocf": {
+            "value_text": "(28,450.00)",
+            "unit": "万元",
+            "quote": "| 经营活动产生的现金流量净额 | (28,450.00) | 31,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "icf": {
+            "value_text": "(41,200.00)",
+            "unit": "万元",
+            "quote": "| 投资活动产生的现金流量净额 | (41,200.00) | (35,000.00) |",
+            "section": "合并现金流量表"
+          },
+          "fcf": {
+            "value_text": "55,650.00",
+            "unit": "万元",
+            "quote": "| 筹资活动产生的现金流量净额 | 55,650.00 | 12,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "net_increase": {
+            "value_text": "(14,000.00)",
+            "unit": "万元",
+            "quote": "| 现金及现金等价物净增加额 | (14,000.00) | 8,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "cash_begin": {
+            "value_text": "52,000.00",
+            "unit": "万元",
+            "quote": "| 期初现金及现金等价物余额 | 52,000.00 | 44,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "cash_end": {
+            "value_text": "38,000.00",
+            "unit": "万元",
+            "quote": "| 期末现金及现金等价物余额 | 38,000.00 | 52,000.00 |",
+            "section": "合并现金流量表"
+          }
+        }
+      }
+    }
+  },
+  "C03": {
+    "case_id": "C03",
+    "company": "盛世并购医疗",
+    "expected_verdict": "RISK",
+    "expected_counts": {
+      "break": 0,
+      "high": 1,
+      "medium": 2,
+      "info": 0
+    },
+    "expected_checks": [
+      "debt_surge",
+      "goodwill_ratio",
+      "ocf_np_low"
+    ],
+    "expected_ratios_current": {
+      "debt_ratio": "68.75",
+      "current_ratio": "0.59",
+      "gross_margin": "45.00",
+      "net_margin": "13.55",
+      "roe": "16.80",
+      "ocf_np": "0.34",
+      "cash_rev": "0.95"
+    },
+    "expected_ratios_previous": {
+      "debt_ratio": "56.25",
+      "current_ratio": "0.86",
+      "gross_margin": "44.00",
+      "net_margin": "13.33",
+      "roe": "15.51",
+      "ocf_np": "0.89",
+      "cash_rev": "0.98"
+    },
+    "periods": {
+      "2024年报": {
+        "period_end": "2024-12-31",
+        "unit": "万元",
+        "roles": {
+          "cash": {
+            "value_text": "40,000.00",
+            "unit": "万元",
+            "quote": "| 货币资金 | 45,000.00 | 40,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "accounts_receivable": {
+            "value_text": "58,000.00",
+            "unit": "万元",
+            "quote": "| 应收账款 | 62,000.00 | 58,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "inventory": {
+            "value_text": "44,000.00",
+            "unit": "万元",
+            "quote": "| 存货 | 48,000.00 | 44,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "current_assets": {
+            "value_text": "155,000.00",
+            "unit": "万元",
+            "quote": "| 流动资产合计 | 170,000.00 | 155,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "goodwill": {
+            "value_text": "65,000.00",
+            "unit": "万元",
+            "quote": "| 商誉 | 135,000.00 | 65,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "total_assets": {
+            "value_text": "560,000.00",
+            "unit": "万元",
+            "quote": "| 资产总计 | 800,000.00 | 560,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "current_liabilities": {
+            "value_text": "180,000.00",
+            "unit": "万元",
+            "quote": "| 流动负债合计 | 290,000.00 | 180,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "total_liabilities": {
+            "value_text": "315,000.00",
+            "unit": "万元",
+            "quote": "| 负债合计 | 550,000.00 | 315,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "total_equity": {
+            "value_text": "245,000.00",
+            "unit": "万元",
+            "quote": "| 所有者权益合计 | 250,000.00 | 245,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "revenue": {
+            "value_text": "285,000.00",
+            "unit": "万元",
+            "quote": "| 营业收入 | 310,000.00 | 285,000.00 |",
+            "section": "合并利润表"
+          },
+          "cost": {
+            "value_text": "159,600.00",
+            "unit": "万元",
+            "quote": "| 营业成本 | 170,500.00 | 159,600.00 |",
+            "section": "合并利润表"
+          },
+          "net_profit": {
+            "value_text": "38,000.00",
+            "unit": "万元",
+            "quote": "| 净利润 | 42,000.00 | 38,000.00 |",
+            "section": "合并利润表"
+          },
+          "net_profit_parent": {
+            "value_text": "35,500.00",
+            "unit": "万元",
+            "quote": "| 归属于母公司股东的净利润 | 39,000.00 | 35,500.00 |",
+            "section": "合并利润表"
+          },
+          "cash_from_sales": {
+            "value_text": "280,000.00",
+            "unit": "万元",
+            "quote": "| 销售商品、提供劳务收到的现金 | 295,000.00 | 280,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "ocf": {
+            "value_text": "34,000.00",
+            "unit": "万元",
+            "quote": "| 经营活动产生的现金流量净额 | 14,280.00 | 34,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "icf": {
+            "value_text": "-45,000.00",
+            "unit": "万元",
+            "quote": "| 投资活动产生的现金流量净额 | -195,000.00 | -45,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "fcf": {
+            "value_text": "16,000.00",
+            "unit": "万元",
+            "quote": "| 筹资活动产生的现金流量净额 | 185,720.00 | 16,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "net_increase": {
+            "value_text": "5,000.00",
+            "unit": "万元",
+            "quote": "| 现金及现金等价物净增加额 | 5,000.00 | 5,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "cash_begin": {
+            "value_text": "35,000.00",
+            "unit": "万元",
+            "quote": "| 期初现金及现金等价物余额 | 40,000.00 | 35,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "cash_end": {
+            "value_text": "40,000.00",
+            "unit": "万元",
+            "quote": "| 期末现金及现金等价物余额 | 45,000.00 | 40,000.00 |",
+            "section": "合并现金流量表"
+          }
+        }
+      },
+      "2025年报": {
+        "period_end": "2025-12-31",
+        "unit": "万元",
+        "roles": {
+          "cash": {
+            "value_text": "45,000.00",
+            "unit": "万元",
+            "quote": "| 货币资金 | 45,000.00 | 40,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "accounts_receivable": {
+            "value_text": "62,000.00",
+            "unit": "万元",
+            "quote": "| 应收账款 | 62,000.00 | 58,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "inventory": {
+            "value_text": "48,000.00",
+            "unit": "万元",
+            "quote": "| 存货 | 48,000.00 | 44,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "current_assets": {
+            "value_text": "170,000.00",
+            "unit": "万元",
+            "quote": "| 流动资产合计 | 170,000.00 | 155,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "goodwill": {
+            "value_text": "135,000.00",
+            "unit": "万元",
+            "quote": "| 商誉 | 135,000.00 | 65,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "total_assets": {
+            "value_text": "800,000.00",
+            "unit": "万元",
+            "quote": "| 资产总计 | 800,000.00 | 560,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "current_liabilities": {
+            "value_text": "290,000.00",
+            "unit": "万元",
+            "quote": "| 流动负债合计 | 290,000.00 | 180,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "total_liabilities": {
+            "value_text": "550,000.00",
+            "unit": "万元",
+            "quote": "| 负债合计 | 550,000.00 | 315,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "total_equity": {
+            "value_text": "250,000.00",
+            "unit": "万元",
+            "quote": "| 所有者权益合计 | 250,000.00 | 245,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "revenue": {
+            "value_text": "310,000.00",
+            "unit": "万元",
+            "quote": "| 营业收入 | 310,000.00 | 285,000.00 |",
+            "section": "合并利润表"
+          },
+          "cost": {
+            "value_text": "170,500.00",
+            "unit": "万元",
+            "quote": "| 营业成本 | 170,500.00 | 159,600.00 |",
+            "section": "合并利润表"
+          },
+          "net_profit": {
+            "value_text": "42,000.00",
+            "unit": "万元",
+            "quote": "| 净利润 | 42,000.00 | 38,000.00 |",
+            "section": "合并利润表"
+          },
+          "net_profit_parent": {
+            "value_text": "39,000.00",
+            "unit": "万元",
+            "quote": "| 归属于母公司股东的净利润 | 39,000.00 | 35,500.00 |",
+            "section": "合并利润表"
+          },
+          "cash_from_sales": {
+            "value_text": "295,000.00",
+            "unit": "万元",
+            "quote": "| 销售商品、提供劳务收到的现金 | 295,000.00 | 280,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "ocf": {
+            "value_text": "14,280.00",
+            "unit": "万元",
+            "quote": "| 经营活动产生的现金流量净额 | 14,280.00 | 34,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "icf": {
+            "value_text": "-195,000.00",
+            "unit": "万元",
+            "quote": "| 投资活动产生的现金流量净额 | -195,000.00 | -45,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "fcf": {
+            "value_text": "185,720.00",
+            "unit": "万元",
+            "quote": "| 筹资活动产生的现金流量净额 | 185,720.00 | 16,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "net_increase": {
+            "value_text": "5,000.00",
+            "unit": "万元",
+            "quote": "| 现金及现金等价物净增加额 | 5,000.00 | 5,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "cash_begin": {
+            "value_text": "40,000.00",
+            "unit": "万元",
+            "quote": "| 期初现金及现金等价物余额 | 40,000.00 | 35,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "cash_end": {
+            "value_text": "45,000.00",
+            "unit": "万元",
+            "quote": "| 期末现金及现金等价物余额 | 45,000.00 | 40,000.00 |",
+            "section": "合并现金流量表"
+          }
+        }
+      }
+    }
+  },
+  "C04": {
+    "case_id": "C04",
+    "company": "启航云科股份",
+    "expected_verdict": "RISK",
+    "expected_counts": {
+      "break": 0,
+      "high": 1,
+      "medium": 0,
+      "info": 0
+    },
+    "expected_checks": [
+      "yoy_disclosed_mismatch"
+    ],
+    "expected_ratios_current": {
+      "debt_ratio": "40.00",
+      "current_ratio": "1.74",
+      "gross_margin": "60.00",
+      "net_margin": "13.98",
+      "roe": "15.48",
+      "ocf_np": "1.19",
+      "cash_rev": "1.03"
+    },
+    "expected_ratios_previous": {
+      "debt_ratio": "40.73",
+      "current_ratio": "1.67",
+      "gross_margin": "59.00",
+      "net_margin": "13.64",
+      "roe": "15.31",
+      "ocf_np": "1.18",
+      "cash_rev": "1.02"
+    },
+    "periods": {
+      "2024年报": {
+        "period_end": "2024-12-31",
+        "unit": "千元",
+        "roles": {
+          "cash": {
+            "value_text": "540,000.00",
+            "unit": "千元",
+            "quote": "| 货币资金 | 620,000.00 | 540,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "accounts_receivable": {
+            "value_text": "260,000.00",
+            "unit": "千元",
+            "quote": "| 应收账款 | 290,000.00 | 260,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "inventory": {
+            "value_text": "165,000.00",
+            "unit": "千元",
+            "quote": "| 存货 | 180,000.00 | 165,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "current_assets": {
+            "value_text": "1,020,000.00",
+            "unit": "千元",
+            "quote": "| 流动资产合计 | 1,180,000.00 | 1,020,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "goodwill": {
+            "value_text": "45,000.00",
+            "unit": "千元",
+            "quote": "| 商誉 | 45,000.00 | 45,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "total_assets": {
+            "value_text": "2,480,000.00",
+            "unit": "千元",
+            "quote": "| 资产总计 | 2,800,000.00 | 2,480,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "current_liabilities": {
+            "value_text": "610,000.00",
+            "unit": "千元",
+            "quote": "| 流动负债合计 | 680,000.00 | 610,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "total_liabilities": {
+            "value_text": "1,010,000.00",
+            "unit": "千元",
+            "quote": "| 负债合计 | 1,120,000.00 | 1,010,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "total_equity": {
+            "value_text": "1,470,000.00",
+            "unit": "千元",
+            "quote": "| 所有者权益合计 | 1,680,000.00 | 1,470,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "revenue": {
+            "value_text": "1,650,000.00",
+            "unit": "千元",
+            "quote": "| 营业收入 | 1,860,000.00 | 1,650,000.00 |",
+            "section": "合并利润表"
+          },
+          "cost": {
+            "value_text": "676,500.00",
+            "unit": "千元",
+            "quote": "| 营业成本 | 744,000.00 | 676,500.00 |",
+            "section": "合并利润表"
+          },
+          "net_profit": {
+            "value_text": "225,000.00",
+            "unit": "千元",
+            "quote": "| 净利润 | 260,000.00 | 225,000.00 |",
+            "section": "合并利润表"
+          },
+          "net_profit_parent": {
+            "value_text": "218,000.00",
+            "unit": "千元",
+            "quote": "| 归属于母公司股东的净利润 | 252,000.00 | 218,000.00 |",
+            "section": "合并利润表"
+          },
+          "cash_from_sales": {
+            "value_text": "1,690,000.00",
+            "unit": "千元",
+            "quote": "| 销售商品、提供劳务收到的现金 | 1,910,000.00 | 1,690,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "ocf": {
+            "value_text": "265,000.00",
+            "unit": "千元",
+            "quote": "| 经营活动产生的现金流量净额 | 310,000.00 | 265,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "icf": {
+            "value_text": "-125,000.00",
+            "unit": "千元",
+            "quote": "| 投资活动产生的现金流量净额 | -150,000.00 | -125,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "fcf": {
+            "value_text": "-60,000.00",
+            "unit": "千元",
+            "quote": "| 筹资活动产生的现金流量净额 | -80,000.00 | -60,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "net_increase": {
+            "value_text": "80,000.00",
+            "unit": "千元",
+            "quote": "| 现金及现金等价物净增加额 | 80,000.00 | 80,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "cash_begin": {
+            "value_text": "460,000.00",
+            "unit": "千元",
+            "quote": "| 期初现金及现金等价物余额 | 540,000.00 | 460,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "cash_end": {
+            "value_text": "540,000.00",
+            "unit": "千元",
+            "quote": "| 期末现金及现金等价物余额 | 620,000.00 | 540,000.00 |",
+            "section": "合并现金流量表"
+          }
+        }
+      },
+      "2025年报": {
+        "period_end": "2025-12-31",
+        "unit": "千元",
+        "roles": {
+          "cash": {
+            "value_text": "620,000.00",
+            "unit": "千元",
+            "quote": "| 货币资金 | 620,000.00 | 540,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "accounts_receivable": {
+            "value_text": "290,000.00",
+            "unit": "千元",
+            "quote": "| 应收账款 | 290,000.00 | 260,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "inventory": {
+            "value_text": "180,000.00",
+            "unit": "千元",
+            "quote": "| 存货 | 180,000.00 | 165,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "current_assets": {
+            "value_text": "1,180,000.00",
+            "unit": "千元",
+            "quote": "| 流动资产合计 | 1,180,000.00 | 1,020,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "goodwill": {
+            "value_text": "45,000.00",
+            "unit": "千元",
+            "quote": "| 商誉 | 45,000.00 | 45,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "total_assets": {
+            "value_text": "2,800,000.00",
+            "unit": "千元",
+            "quote": "| 资产总计 | 2,800,000.00 | 2,480,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "current_liabilities": {
+            "value_text": "680,000.00",
+            "unit": "千元",
+            "quote": "| 流动负债合计 | 680,000.00 | 610,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "total_liabilities": {
+            "value_text": "1,120,000.00",
+            "unit": "千元",
+            "quote": "| 负债合计 | 1,120,000.00 | 1,010,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "total_equity": {
+            "value_text": "1,680,000.00",
+            "unit": "千元",
+            "quote": "| 所有者权益合计 | 1,680,000.00 | 1,470,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "revenue": {
+            "value_text": "1,860,000.00",
+            "unit": "千元",
+            "quote": "| 营业收入 | 1,860,000.00 | 1,650,000.00 |",
+            "section": "合并利润表",
+            "disclosed_yoy": "22.50%"
+          },
+          "cost": {
+            "value_text": "744,000.00",
+            "unit": "千元",
+            "quote": "| 营业成本 | 744,000.00 | 676,500.00 |",
+            "section": "合并利润表"
+          },
+          "net_profit": {
+            "value_text": "260,000.00",
+            "unit": "千元",
+            "quote": "| 净利润 | 260,000.00 | 225,000.00 |",
+            "section": "合并利润表"
+          },
+          "net_profit_parent": {
+            "value_text": "252,000.00",
+            "unit": "千元",
+            "quote": "| 归属于母公司股东的净利润 | 252,000.00 | 218,000.00 |",
+            "section": "合并利润表"
+          },
+          "cash_from_sales": {
+            "value_text": "1,910,000.00",
+            "unit": "千元",
+            "quote": "| 销售商品、提供劳务收到的现金 | 1,910,000.00 | 1,690,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "ocf": {
+            "value_text": "310,000.00",
+            "unit": "千元",
+            "quote": "| 经营活动产生的现金流量净额 | 310,000.00 | 265,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "icf": {
+            "value_text": "-150,000.00",
+            "unit": "千元",
+            "quote": "| 投资活动产生的现金流量净额 | -150,000.00 | -125,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "fcf": {
+            "value_text": "-80,000.00",
+            "unit": "千元",
+            "quote": "| 筹资活动产生的现金流量净额 | -80,000.00 | -60,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "net_increase": {
+            "value_text": "80,000.00",
+            "unit": "千元",
+            "quote": "| 现金及现金等价物净增加额 | 80,000.00 | 80,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "cash_begin": {
+            "value_text": "540,000.00",
+            "unit": "千元",
+            "quote": "| 期初现金及现金等价物余额 | 540,000.00 | 460,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "cash_end": {
+            "value_text": "620,000.00",
+            "unit": "千元",
+            "quote": "| 期末现金及现金等价物余额 | 620,000.00 | 540,000.00 |",
+            "section": "合并现金流量表"
+          }
+        }
+      }
+    }
+  },
+  "C05": {
+    "case_id": "C05",
+    "company": "东海远洋航运",
+    "expected_verdict": "WATCH",
+    "expected_counts": {
+      "break": 0,
+      "high": 0,
+      "medium": 1,
+      "info": 0
+    },
+    "expected_checks": [
+      "gross_margin_shift"
+    ],
+    "expected_ratios_current": {
+      "debt_ratio": "45.65",
+      "current_ratio": "1.39",
+      "gross_margin": "35.00",
+      "net_margin": "16.25",
+      "roe": "15.60",
+      "ocf_np": "1.23",
+      "cash_rev": "1.02"
+    },
+    "expected_ratios_previous": {
+      "debt_ratio": "46.51",
+      "current_ratio": "1.29",
+      "gross_margin": "28.00",
+      "net_margin": "12.22",
+      "roe": "11.96",
+      "ocf_np": "1.31",
+      "cash_rev": "1.02"
+    },
+    "periods": {
+      "2024年报": {
+        "period_end": "2024-12-31",
+        "unit": "万元",
+        "roles": {
+          "cash": {
+            "value_text": "118,000.00",
+            "unit": "万元",
+            "quote": "| 货币资金 | 140,000.00 | 118,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "accounts_receivable": {
+            "value_text": "63,000.00",
+            "unit": "万元",
+            "quote": "| 应收账款 | 68,000.00 | 63,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "inventory": {
+            "value_text": "22,000.00",
+            "unit": "万元",
+            "quote": "| 存货 | 24,000.00 | 22,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "current_assets": {
+            "value_text": "220,000.00",
+            "unit": "万元",
+            "quote": "| 流动资产合计 | 250,000.00 | 220,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "goodwill": {
+            "value_text": "18,000.00",
+            "unit": "万元",
+            "quote": "| 商誉 | 18,000.00 | 18,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "total_assets": {
+            "value_text": "860,000.00",
+            "unit": "万元",
+            "quote": "| 资产总计 | 920,000.00 | 860,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "current_liabilities": {
+            "value_text": "170,000.00",
+            "unit": "万元",
+            "quote": "| 流动负债合计 | 180,000.00 | 170,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "total_liabilities": {
+            "value_text": "400,000.00",
+            "unit": "万元",
+            "quote": "| 负债合计 | 420,000.00 | 400,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "total_equity": {
+            "value_text": "460,000.00",
+            "unit": "万元",
+            "quote": "| 所有者权益合计 | 500,000.00 | 460,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "revenue": {
+            "value_text": "450,000.00",
+            "unit": "万元",
+            "quote": "| 营业收入 | 480,000.00 | 450,000.00 |",
+            "section": "合并利润表"
+          },
+          "cost": {
+            "value_text": "324,000.00",
+            "unit": "万元",
+            "quote": "| 营业成本 | 312,000.00 | 324,000.00 |",
+            "section": "合并利润表"
+          },
+          "net_profit": {
+            "value_text": "55,000.00",
+            "unit": "万元",
+            "quote": "| 净利润 | 78,000.00 | 55,000.00 |",
+            "section": "合并利润表"
+          },
+          "net_profit_parent": {
+            "value_text": "45,200.00",
+            "unit": "万元",
+            "quote": "| 归属于母公司股东的净利润 | 64,500.00 | 45,200.00 |",
+            "section": "合并利润表"
+          },
+          "cash_from_sales": {
+            "value_text": "458,000.00",
+            "unit": "万元",
+            "quote": "| 销售商品、提供劳务收到的现金 | 492,000.00 | 458,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "ocf": {
+            "value_text": "72,000.00",
+            "unit": "万元",
+            "quote": "| 经营活动产生的现金流量净额 | 96,000.00 | 72,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "icf": {
+            "value_text": "-38,000.00",
+            "unit": "万元",
+            "quote": "| 投资活动产生的现金流量净额 | -44,000.00 | -38,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "fcf": {
+            "value_text": "-22,000.00",
+            "unit": "万元",
+            "quote": "| 筹资活动产生的现金流量净额 | -30,000.00 | -22,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "net_increase": {
+            "value_text": "12,000.00",
+            "unit": "万元",
+            "quote": "| 现金及现金等价物净增加额 | 22,000.00 | 12,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "cash_begin": {
+            "value_text": "106,000.00",
+            "unit": "万元",
+            "quote": "| 期初现金及现金等价物余额 | 118,000.00 | 106,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "cash_end": {
+            "value_text": "118,000.00",
+            "unit": "万元",
+            "quote": "| 期末现金及现金等价物余额 | 140,000.00 | 118,000.00 |",
+            "section": "合并现金流量表"
+          }
+        }
+      },
+      "2025年报": {
+        "period_end": "2025-12-31",
+        "unit": "万元",
+        "roles": {
+          "cash": {
+            "value_text": "140,000.00",
+            "unit": "万元",
+            "quote": "| 货币资金 | 140,000.00 | 118,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "accounts_receivable": {
+            "value_text": "68,000.00",
+            "unit": "万元",
+            "quote": "| 应收账款 | 68,000.00 | 63,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "inventory": {
+            "value_text": "24,000.00",
+            "unit": "万元",
+            "quote": "| 存货 | 24,000.00 | 22,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "current_assets": {
+            "value_text": "250,000.00",
+            "unit": "万元",
+            "quote": "| 流动资产合计 | 250,000.00 | 220,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "goodwill": {
+            "value_text": "18,000.00",
+            "unit": "万元",
+            "quote": "| 商誉 | 18,000.00 | 18,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "total_assets": {
+            "value_text": "920,000.00",
+            "unit": "万元",
+            "quote": "| 资产总计 | 920,000.00 | 860,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "current_liabilities": {
+            "value_text": "180,000.00",
+            "unit": "万元",
+            "quote": "| 流动负债合计 | 180,000.00 | 170,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "total_liabilities": {
+            "value_text": "420,000.00",
+            "unit": "万元",
+            "quote": "| 负债合计 | 420,000.00 | 400,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "total_equity": {
+            "value_text": "500,000.00",
+            "unit": "万元",
+            "quote": "| 所有者权益合计 | 500,000.00 | 460,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "revenue": {
+            "value_text": "480,000.00",
+            "unit": "万元",
+            "quote": "| 营业收入 | 480,000.00 | 450,000.00 |",
+            "section": "合并利润表"
+          },
+          "cost": {
+            "value_text": "312,000.00",
+            "unit": "万元",
+            "quote": "| 营业成本 | 312,000.00 | 324,000.00 |",
+            "section": "合并利润表"
+          },
+          "net_profit": {
+            "value_text": "78,000.00",
+            "unit": "万元",
+            "quote": "| 净利润 | 78,000.00 | 55,000.00 |",
+            "section": "合并利润表"
+          },
+          "net_profit_parent": {
+            "value_text": "64,500.00",
+            "unit": "万元",
+            "quote": "| 归属于母公司股东的净利润 | 64,500.00 | 45,200.00 |",
+            "section": "合并利润表"
+          },
+          "cash_from_sales": {
+            "value_text": "492,000.00",
+            "unit": "万元",
+            "quote": "| 销售商品、提供劳务收到的现金 | 492,000.00 | 458,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "ocf": {
+            "value_text": "96,000.00",
+            "unit": "万元",
+            "quote": "| 经营活动产生的现金流量净额 | 96,000.00 | 72,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "icf": {
+            "value_text": "-44,000.00",
+            "unit": "万元",
+            "quote": "| 投资活动产生的现金流量净额 | -44,000.00 | -38,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "fcf": {
+            "value_text": "-30,000.00",
+            "unit": "万元",
+            "quote": "| 筹资活动产生的现金流量净额 | -30,000.00 | -22,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "net_increase": {
+            "value_text": "22,000.00",
+            "unit": "万元",
+            "quote": "| 现金及现金等价物净增加额 | 22,000.00 | 12,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "cash_begin": {
+            "value_text": "118,000.00",
+            "unit": "万元",
+            "quote": "| 期初现金及现金等价物余额 | 118,000.00 | 106,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "cash_end": {
+            "value_text": "140,000.00",
+            "unit": "万元",
+            "quote": "| 期末现金及现金等价物余额 | 140,000.00 | 118,000.00 |",
+            "section": "合并现金流量表"
+          }
+        }
+      }
+    }
+  },
+  "C06": {
+    "case_id": "C06",
+    "company": "瑞安冷链物流",
+    "expected_verdict": "BREAK",
+    "expected_counts": {
+      "break": 1,
+      "high": 0,
+      "medium": 0,
+      "info": 0
+    },
+    "expected_checks": [
+      "cf_sum"
+    ],
+    "expected_ratios_current": {
+      "debt_ratio": "42.68",
+      "current_ratio": "1.55",
+      "gross_margin": "32.00",
+      "net_margin": "11.15",
+      "roe": "12.34",
+      "ocf_np": "1.52",
+      "cash_rev": "1.03"
+    },
+    "expected_ratios_previous": {
+      "debt_ratio": "43.42",
+      "current_ratio": "1.41",
+      "gross_margin": "31.00",
+      "net_margin": "10.62",
+      "roe": "11.86",
+      "ocf_np": "1.41",
+      "cash_rev": "1.02"
+    },
+    "periods": {
+      "2024年报": {
+        "period_end": "2024-12-31",
+        "unit": "万元",
+        "roles": {
+          "cash": {
+            "value_text": "52,000.00",
+            "unit": "万元",
+            "quote": "| 货币资金 | 65,850.00 | 52,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "accounts_receivable": {
+            "value_text": "39,000.00",
+            "unit": "万元",
+            "quote": "| 应收账款 | 42,000.00 | 39,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "inventory": {
+            "value_text": "28,500.00",
+            "unit": "万元",
+            "quote": "| 存货 | 31,000.00 | 28,500.00 |",
+            "section": "合并资产负债表"
+          },
+          "current_assets": {
+            "value_text": "130,000.00",
+            "unit": "万元",
+            "quote": "| 流动资产合计 | 152,000.00 | 130,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "goodwill": {
+            "value_text": "8,000.00",
+            "unit": "万元",
+            "quote": "| 商誉 | 8,000.00 | 8,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "total_assets": {
+            "value_text": "380,000.00",
+            "unit": "万元",
+            "quote": "| 资产总计 | 410,000.00 | 380,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "current_liabilities": {
+            "value_text": "92,000.00",
+            "unit": "万元",
+            "quote": "| 流动负债合计 | 98,000.00 | 92,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "total_liabilities": {
+            "value_text": "165,000.00",
+            "unit": "万元",
+            "quote": "| 负债合计 | 175,000.00 | 165,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "total_equity": {
+            "value_text": "215,000.00",
+            "unit": "万元",
+            "quote": "| 所有者权益合计 | 235,000.00 | 215,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "revenue": {
+            "value_text": "240,000.00",
+            "unit": "万元",
+            "quote": "| 营业收入 | 260,000.00 | 240,000.00 |",
+            "section": "合并利润表"
+          },
+          "cost": {
+            "value_text": "165,600.00",
+            "unit": "万元",
+            "quote": "| 营业成本 | 176,800.00 | 165,600.00 |",
+            "section": "合并利润表"
+          },
+          "net_profit": {
+            "value_text": "25,500.00",
+            "unit": "万元",
+            "quote": "| 净利润 | 29,000.00 | 25,500.00 |",
+            "section": "合并利润表"
+          },
+          "net_profit_parent": {
+            "value_text": "24,500.00",
+            "unit": "万元",
+            "quote": "| 归属于母公司股东的净利润 | 27,800.00 | 24,500.00 |",
+            "section": "合并利润表"
+          },
+          "cash_from_sales": {
+            "value_text": "246,000.00",
+            "unit": "万元",
+            "quote": "| 销售商品、提供劳务收到的现金 | 268,000.00 | 246,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "ocf": {
+            "value_text": "36,000.00",
+            "unit": "万元",
+            "quote": "| 经营活动产生的现金流量净额 | 44,000.00 | 36,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "icf": {
+            "value_text": "−18,000.00",
+            "unit": "万元",
+            "quote": "| 投资活动产生的现金流量净额 | −19,500.00 | −18,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "fcf": {
+            "value_text": "−10,000.00",
+            "unit": "万元",
+            "quote": "| 筹资活动产生的现金流量净额 | −12,500.00 | −10,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "net_increase": {
+            "value_text": "8,000.00",
+            "unit": "万元",
+            "quote": "| 现金及现金等价物净增加额 | 13,850.00 | 8,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "cash_begin": {
+            "value_text": "44,000.00",
+            "unit": "万元",
+            "quote": "| 期初现金及现金等价物余额 | 52,000.00 | 44,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "cash_end": {
+            "value_text": "52,000.00",
+            "unit": "万元",
+            "quote": "| 期末现金及现金等价物余额 | 65,850.00 | 52,000.00 |",
+            "section": "合并现金流量表"
+          }
+        }
+      },
+      "2025年报": {
+        "period_end": "2025-12-31",
+        "unit": "万元",
+        "roles": {
+          "cash": {
+            "value_text": "65,850.00",
+            "unit": "万元",
+            "quote": "| 货币资金 | 65,850.00 | 52,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "accounts_receivable": {
+            "value_text": "42,000.00",
+            "unit": "万元",
+            "quote": "| 应收账款 | 42,000.00 | 39,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "inventory": {
+            "value_text": "31,000.00",
+            "unit": "万元",
+            "quote": "| 存货 | 31,000.00 | 28,500.00 |",
+            "section": "合并资产负债表"
+          },
+          "current_assets": {
+            "value_text": "152,000.00",
+            "unit": "万元",
+            "quote": "| 流动资产合计 | 152,000.00 | 130,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "goodwill": {
+            "value_text": "8,000.00",
+            "unit": "万元",
+            "quote": "| 商誉 | 8,000.00 | 8,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "total_assets": {
+            "value_text": "410,000.00",
+            "unit": "万元",
+            "quote": "| 资产总计 | 410,000.00 | 380,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "current_liabilities": {
+            "value_text": "98,000.00",
+            "unit": "万元",
+            "quote": "| 流动负债合计 | 98,000.00 | 92,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "total_liabilities": {
+            "value_text": "175,000.00",
+            "unit": "万元",
+            "quote": "| 负债合计 | 175,000.00 | 165,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "total_equity": {
+            "value_text": "235,000.00",
+            "unit": "万元",
+            "quote": "| 所有者权益合计 | 235,000.00 | 215,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "revenue": {
+            "value_text": "260,000.00",
+            "unit": "万元",
+            "quote": "| 营业收入 | 260,000.00 | 240,000.00 |",
+            "section": "合并利润表"
+          },
+          "cost": {
+            "value_text": "176,800.00",
+            "unit": "万元",
+            "quote": "| 营业成本 | 176,800.00 | 165,600.00 |",
+            "section": "合并利润表"
+          },
+          "net_profit": {
+            "value_text": "29,000.00",
+            "unit": "万元",
+            "quote": "| 净利润 | 29,000.00 | 25,500.00 |",
+            "section": "合并利润表"
+          },
+          "net_profit_parent": {
+            "value_text": "27,800.00",
+            "unit": "万元",
+            "quote": "| 归属于母公司股东的净利润 | 27,800.00 | 24,500.00 |",
+            "section": "合并利润表"
+          },
+          "cash_from_sales": {
+            "value_text": "268,000.00",
+            "unit": "万元",
+            "quote": "| 销售商品、提供劳务收到的现金 | 268,000.00 | 246,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "ocf": {
+            "value_text": "44,000.00",
+            "unit": "万元",
+            "quote": "| 经营活动产生的现金流量净额 | 44,000.00 | 36,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "icf": {
+            "value_text": "−19,500.00",
+            "unit": "万元",
+            "quote": "| 投资活动产生的现金流量净额 | −19,500.00 | −18,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "fcf": {
+            "value_text": "−12,500.00",
+            "unit": "万元",
+            "quote": "| 筹资活动产生的现金流量净额 | −12,500.00 | −10,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "net_increase": {
+            "value_text": "13,850.00",
+            "unit": "万元",
+            "quote": "| 现金及现金等价物净增加额 | 13,850.00 | 8,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "cash_begin": {
+            "value_text": "52,000.00",
+            "unit": "万元",
+            "quote": "| 期初现金及现金等价物余额 | 52,000.00 | 44,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "cash_end": {
+            "value_text": "65,850.00",
+            "unit": "万元",
+            "quote": "| 期末现金及现金等价物余额 | 65,850.00 | 52,000.00 |",
+            "section": "合并现金流量表"
+          }
+        }
+      }
+    }
+  },
+  "C07": {
+    "case_id": "C07",
+    "company": "华芯微电子",
+    "expected_verdict": "BREAK",
+    "expected_counts": {
+      "break": 1,
+      "high": 0,
+      "medium": 0,
+      "info": 0
+    },
+    "expected_checks": [
+      "bs_equation"
+    ],
+    "expected_ratios_current": {
+      "debt_ratio": "42.35",
+      "current_ratio": "1.76",
+      "gross_margin": "40.00",
+      "net_margin": "13.33",
+      "roe": "11.67",
+      "ocf_np": "1.21",
+      "cash_rev": "1.02"
+    },
+    "expected_ratios_previous": {
+      "debt_ratio": "43.59",
+      "current_ratio": "1.68",
+      "gross_margin": "38.97",
+      "net_margin": "12.31",
+      "roe": "10.91",
+      "ocf_np": "1.21",
+      "cash_rev": "1.02"
+    },
+    "periods": {
+      "2024年报": {
+        "period_end": "2024-12-31",
+        "unit": "万元",
+        "roles": {
+          "cash": {
+            "value_text": "50,000.00",
+            "unit": "万元",
+            "quote": "| 货币资金 | 60,000.00 | 50,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "accounts_receivable": {
+            "value_text": "34,000.00",
+            "unit": "万元",
+            "quote": "| 应收账款 | 36,000.00 | 34,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "inventory": {
+            "value_text": "41,000.00",
+            "unit": "万元",
+            "quote": "| 存货 | 44,000.00 | 41,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "current_assets": {
+            "value_text": "138,000.00",
+            "unit": "万元",
+            "quote": "| 流动资产合计 | 155,000.00 | 138,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "goodwill": {
+            "value_text": "10,000.00",
+            "unit": "万元",
+            "quote": "| 商誉 | 10,000.00 | 10,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "total_assets": {
+            "value_text": "390,000.00",
+            "unit": "万元",
+            "quote": "| 资产总计 | 425,000.00 | 390,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "current_liabilities": {
+            "value_text": "82,000.00",
+            "unit": "万元",
+            "quote": "| 流动负债合计 | 88,000.00 | 82,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "total_liabilities": {
+            "value_text": "170,000.00",
+            "unit": "万元",
+            "quote": "| 负债合计 | 180,000.00 | 170,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "total_equity": {
+            "value_text": "220,000.00",
+            "unit": "万元",
+            "quote": "| 所有者权益合计 | 240,000.00 | 220,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "revenue": {
+            "value_text": "195,000.00",
+            "unit": "万元",
+            "quote": "| 营业收入 | 210,000.00 | 195,000.00 |",
+            "section": "合并利润表"
+          },
+          "cost": {
+            "value_text": "119,000.00",
+            "unit": "万元",
+            "quote": "| 营业成本 | 126,000.00 | 119,000.00 |",
+            "section": "合并利润表"
+          },
+          "net_profit": {
+            "value_text": "24,000.00",
+            "unit": "万元",
+            "quote": "| 净利润 | 28,000.00 | 24,000.00 |",
+            "section": "合并利润表"
+          },
+          "net_profit_parent": {
+            "value_text": "24,000.00",
+            "unit": "万元",
+            "quote": "| 归属于母公司股东的净利润 | 28,000.00 | 24,000.00 |",
+            "section": "合并利润表"
+          },
+          "cash_from_sales": {
+            "value_text": "198,000.00",
+            "unit": "万元",
+            "quote": "| 销售商品、提供劳务收到的现金 | 215,000.00 | 198,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "ocf": {
+            "value_text": "29,000.00",
+            "unit": "万元",
+            "quote": "| 经营活动产生的现金流量净额 | 34,000.00 | 29,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "icf": {
+            "value_text": "-14,000.00",
+            "unit": "万元",
+            "quote": "| 投资活动产生的现金流量净额 | -16,000.00 | -14,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "fcf": {
+            "value_text": "-7,000.00",
+            "unit": "万元",
+            "quote": "| 筹资活动产生的现金流量净额 | -8,000.00 | -7,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "net_increase": {
+            "value_text": "8,000.00",
+            "unit": "万元",
+            "quote": "| 现金及现金等价物净增加额 | 10,000.00 | 8,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "cash_begin": {
+            "value_text": "42,000.00",
+            "unit": "万元",
+            "quote": "| 期初现金及现金等价物余额 | 50,000.00 | 42,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "cash_end": {
+            "value_text": "50,000.00",
+            "unit": "万元",
+            "quote": "| 期末现金及现金等价物余额 | 60,000.00 | 50,000.00 |",
+            "section": "合并现金流量表"
+          }
+        }
+      },
+      "2025年报": {
+        "period_end": "2025-12-31",
+        "unit": "万元",
+        "roles": {
+          "cash": {
+            "value_text": "60,000.00",
+            "unit": "万元",
+            "quote": "| 货币资金 | 60,000.00 | 50,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "accounts_receivable": {
+            "value_text": "36,000.00",
+            "unit": "万元",
+            "quote": "| 应收账款 | 36,000.00 | 34,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "inventory": {
+            "value_text": "44,000.00",
+            "unit": "万元",
+            "quote": "| 存货 | 44,000.00 | 41,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "current_assets": {
+            "value_text": "155,000.00",
+            "unit": "万元",
+            "quote": "| 流动资产合计 | 155,000.00 | 138,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "goodwill": {
+            "value_text": "10,000.00",
+            "unit": "万元",
+            "quote": "| 商誉 | 10,000.00 | 10,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "total_assets": {
+            "value_text": "425,000.00",
+            "unit": "万元",
+            "quote": "| 资产总计 | 425,000.00 | 390,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "current_liabilities": {
+            "value_text": "88,000.00",
+            "unit": "万元",
+            "quote": "| 流动负债合计 | 88,000.00 | 82,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "total_liabilities": {
+            "value_text": "180,000.00",
+            "unit": "万元",
+            "quote": "| 负债合计 | 180,000.00 | 170,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "total_equity": {
+            "value_text": "240,000.00",
+            "unit": "万元",
+            "quote": "| 所有者权益合计 | 240,000.00 | 220,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "revenue": {
+            "value_text": "210,000.00",
+            "unit": "万元",
+            "quote": "| 营业收入 | 210,000.00 | 195,000.00 |",
+            "section": "合并利润表"
+          },
+          "cost": {
+            "value_text": "126,000.00",
+            "unit": "万元",
+            "quote": "| 营业成本 | 126,000.00 | 119,000.00 |",
+            "section": "合并利润表"
+          },
+          "net_profit": {
+            "value_text": "28,000.00",
+            "unit": "万元",
+            "quote": "| 净利润 | 28,000.00 | 24,000.00 |",
+            "section": "合并利润表"
+          },
+          "net_profit_parent": {
+            "value_text": "28,000.00",
+            "unit": "万元",
+            "quote": "| 归属于母公司股东的净利润 | 28,000.00 | 24,000.00 |",
+            "section": "合并利润表"
+          },
+          "cash_from_sales": {
+            "value_text": "215,000.00",
+            "unit": "万元",
+            "quote": "| 销售商品、提供劳务收到的现金 | 215,000.00 | 198,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "ocf": {
+            "value_text": "34,000.00",
+            "unit": "万元",
+            "quote": "| 经营活动产生的现金流量净额 | 34,000.00 | 29,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "icf": {
+            "value_text": "-16,000.00",
+            "unit": "万元",
+            "quote": "| 投资活动产生的现金流量净额 | -16,000.00 | -14,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "fcf": {
+            "value_text": "-8,000.00",
+            "unit": "万元",
+            "quote": "| 筹资活动产生的现金流量净额 | -8,000.00 | -7,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "net_increase": {
+            "value_text": "10,000.00",
+            "unit": "万元",
+            "quote": "| 现金及现金等价物净增加额 | 10,000.00 | 8,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "cash_begin": {
+            "value_text": "50,000.00",
+            "unit": "万元",
+            "quote": "| 期初现金及现金等价物余额 | 50,000.00 | 42,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "cash_end": {
+            "value_text": "60,000.00",
+            "unit": "万元",
+            "quote": "| 期末现金及现金等价物余额 | 60,000.00 | 50,000.00 |",
+            "section": "合并现金流量表"
+          }
+        }
+      }
+    }
+  },
+  "C08": {
+    "case_id": "C08",
+    "company": "碧水环境工程",
+    "expected_verdict": "WATCH",
+    "expected_counts": {
+      "break": 0,
+      "high": 0,
+      "medium": 1,
+      "info": 0
+    },
+    "expected_checks": [
+      "gross_margin_shift"
+    ],
+    "expected_ratios_current": {
+      "debt_ratio": "45.83",
+      "current_ratio": "1.57",
+      "gross_margin": "23.00",
+      "net_margin": "7.50",
+      "roe": "9.23",
+      "ocf_np": "1.33",
+      "cash_rev": "1.02"
+    },
+    "expected_ratios_previous": {
+      "debt_ratio": "46.67",
+      "current_ratio": "1.46",
+      "gross_margin": "32.00",
+      "net_margin": "-3.00",
+      "roe": "-3.75",
+      "ocf_np": "-2.00",
+      "cash_rev": "0.99"
+    },
+    "periods": {
+      "2024年报": {
+        "period_end": "2024-12-31",
+        "unit": "万元",
+        "roles": {
+          "cash": {
+            "value_text": "26,000.00",
+            "unit": "万元",
+            "quote": "| 货币资金 | 32,000.00 | 26,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "accounts_receivable": {
+            "value_text": "24,000.00",
+            "unit": "万元",
+            "quote": "| 应收账款 | 25,000.00 | 24,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "inventory": {
+            "value_text": "18,000.00",
+            "unit": "万元",
+            "quote": "| 存货 | 19,000.00 | 18,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "current_assets": {
+            "value_text": "76,000.00",
+            "unit": "万元",
+            "quote": "| 流动资产合计 | 85,000.00 | 76,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "total_assets": {
+            "value_text": "225,000.00",
+            "unit": "万元",
+            "quote": "| 资产总计 | 240,000.00 | 225,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "current_liabilities": {
+            "value_text": "52,000.00",
+            "unit": "万元",
+            "quote": "| 流动负债合计 | 54,000.00 | 52,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "total_liabilities": {
+            "value_text": "105,000.00",
+            "unit": "万元",
+            "quote": "| 负债合计 | 110,000.00 | 105,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "total_equity": {
+            "value_text": "120,000.00",
+            "unit": "万元",
+            "quote": "| 所有者权益合计 | 130,000.00 | 120,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "revenue": {
+            "value_text": "150,000.00",
+            "unit": "万元",
+            "quote": "| 营业收入 | 160,000.00 | 150,000.00 |",
+            "section": "合并利润表"
+          },
+          "cost": {
+            "value_text": "102,000.00",
+            "unit": "万元",
+            "quote": "| 营业成本 | 123,200.00 | 102,000.00 |",
+            "section": "合并利润表"
+          },
+          "net_profit": {
+            "value_text": "-4,500.00",
+            "unit": "万元",
+            "quote": "| 净利润 | 12,000.00 | -4,500.00 |",
+            "section": "合并利润表"
+          },
+          "net_profit_parent": {
+            "value_text": "-4,800.00",
+            "unit": "万元",
+            "quote": "| 归属于母公司股东的净利润 | 11,500.00 | -4,800.00 |",
+            "section": "合并利润表"
+          },
+          "cash_from_sales": {
+            "value_text": "148,000.00",
+            "unit": "万元",
+            "quote": "| 销售商品、提供劳务收到的现金 | 164,000.00 | 148,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "ocf": {
+            "value_text": "9,000.00",
+            "unit": "万元",
+            "quote": "| 经营活动产生的现金流量净额 | 16,000.00 | 9,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "icf": {
+            "value_text": "-5,000.00",
+            "unit": "万元",
+            "quote": "| 投资活动产生的现金流量净额 | -6,000.00 | -5,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "fcf": {
+            "value_text": "-2,000.00",
+            "unit": "万元",
+            "quote": "| 筹资活动产生的现金流量净额 | -4,000.00 | -2,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "net_increase": {
+            "value_text": "2,000.00",
+            "unit": "万元",
+            "quote": "| 现金及现金等价物净增加额 | 6,000.00 | 2,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "cash_begin": {
+            "value_text": "24,000.00",
+            "unit": "万元",
+            "quote": "| 期初现金及现金等价物余额 | 26,000.00 | 24,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "cash_end": {
+            "value_text": "26,000.00",
+            "unit": "万元",
+            "quote": "| 期末现金及现金等价物余额 | 32,000.00 | 26,000.00 |",
+            "section": "合并现金流量表"
+          }
+        }
+      },
+      "2025年报": {
+        "period_end": "2025-12-31",
+        "unit": "万元",
+        "roles": {
+          "cash": {
+            "value_text": "32,000.00",
+            "unit": "万元",
+            "quote": "| 货币资金 | 32,000.00 | 26,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "accounts_receivable": {
+            "value_text": "25,000.00",
+            "unit": "万元",
+            "quote": "| 应收账款 | 25,000.00 | 24,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "inventory": {
+            "value_text": "19,000.00",
+            "unit": "万元",
+            "quote": "| 存货 | 19,000.00 | 18,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "current_assets": {
+            "value_text": "85,000.00",
+            "unit": "万元",
+            "quote": "| 流动资产合计 | 85,000.00 | 76,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "total_assets": {
+            "value_text": "240,000.00",
+            "unit": "万元",
+            "quote": "| 资产总计 | 240,000.00 | 225,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "current_liabilities": {
+            "value_text": "54,000.00",
+            "unit": "万元",
+            "quote": "| 流动负债合计 | 54,000.00 | 52,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "total_liabilities": {
+            "value_text": "110,000.00",
+            "unit": "万元",
+            "quote": "| 负债合计 | 110,000.00 | 105,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "total_equity": {
+            "value_text": "130,000.00",
+            "unit": "万元",
+            "quote": "| 所有者权益合计 | 130,000.00 | 120,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "revenue": {
+            "value_text": "160,000.00",
+            "unit": "万元",
+            "quote": "| 营业收入 | 160,000.00 | 150,000.00 |",
+            "section": "合并利润表"
+          },
+          "cost": {
+            "value_text": "123,200.00",
+            "unit": "万元",
+            "quote": "| 营业成本 | 123,200.00 | 102,000.00 |",
+            "section": "合并利润表"
+          },
+          "net_profit": {
+            "value_text": "12,000.00",
+            "unit": "万元",
+            "quote": "| 净利润 | 12,000.00 | -4,500.00 |",
+            "section": "合并利润表"
+          },
+          "net_profit_parent": {
+            "value_text": "11,500.00",
+            "unit": "万元",
+            "quote": "| 归属于母公司股东的净利润 | 11,500.00 | -4,800.00 |",
+            "section": "合并利润表"
+          },
+          "cash_from_sales": {
+            "value_text": "164,000.00",
+            "unit": "万元",
+            "quote": "| 销售商品、提供劳务收到的现金 | 164,000.00 | 148,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "ocf": {
+            "value_text": "16,000.00",
+            "unit": "万元",
+            "quote": "| 经营活动产生的现金流量净额 | 16,000.00 | 9,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "icf": {
+            "value_text": "-6,000.00",
+            "unit": "万元",
+            "quote": "| 投资活动产生的现金流量净额 | -6,000.00 | -5,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "fcf": {
+            "value_text": "-4,000.00",
+            "unit": "万元",
+            "quote": "| 筹资活动产生的现金流量净额 | -4,000.00 | -2,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "net_increase": {
+            "value_text": "6,000.00",
+            "unit": "万元",
+            "quote": "| 现金及现金等价物净增加额 | 6,000.00 | 2,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "cash_begin": {
+            "value_text": "26,000.00",
+            "unit": "万元",
+            "quote": "| 期初现金及现金等价物余额 | 26,000.00 | 24,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "cash_end": {
+            "value_text": "32,000.00",
+            "unit": "万元",
+            "quote": "| 期末现金及现金等价物余额 | 32,000.00 | 26,000.00 |",
+            "section": "合并现金流量表"
+          }
+        }
+      }
+    }
+  },
+  "C09": {
+    "case_id": "C09",
+    "company": "华南跨境电商集团",
+    "expected_verdict": "PASS",
+    "expected_counts": {
+      "break": 0,
+      "high": 0,
+      "medium": 0,
+      "info": 2
+    },
+    "expected_checks": [
+      "cash_bridge"
+    ],
+    "expected_ratios_current": {
+      "debt_ratio": "42.59",
+      "current_ratio": "1.87",
+      "gross_margin": "36.00",
+      "net_margin": "10.95",
+      "roe": "14.84",
+      "ocf_np": "1.11",
+      "cash_rev": "1.03"
+    },
+    "expected_ratios_previous": {
+      "debt_ratio": "43.30",
+      "current_ratio": "1.77",
+      "gross_margin": "35.00",
+      "net_margin": "10.79",
+      "roe": "14.91",
+      "ocf_np": "1.09",
+      "cash_rev": "1.02"
+    },
+    "periods": {
+      "2024年报": {
+        "period_end": "2024-12-31",
+        "unit": "百万元",
+        "roles": {
+          "cash": {
+            "value_text": "1,060.00",
+            "unit": "百万元",
+            "quote": "| Cash and bank balances / 货币资金 | 1,280.00 | 1,060.00 |",
+            "section": "合并资产负债表"
+          },
+          "accounts_receivable": {
+            "value_text": "485.00",
+            "unit": "百万元",
+            "quote": "| Trade receivables / 应收账款 | 520.00 | 485.00 |",
+            "section": "合并资产负债表"
+          },
+          "inventory": {
+            "value_text": "590.00",
+            "unit": "百万元",
+            "quote": "| Inventories / 存货 | 640.00 | 590.00 |",
+            "section": "合并资产负债表"
+          },
+          "current_assets": {
+            "value_text": "2,320.00",
+            "unit": "百万元",
+            "quote": "| Total current assets / 流动资产合计 | 2,650.00 | 2,320.00 |",
+            "section": "合并资产负债表"
+          },
+          "goodwill": {
+            "value_text": "180.00",
+            "unit": "百万元",
+            "quote": "| Goodwill / 商誉 | 180.00 | 180.00 |",
+            "section": "合并资产负债表"
+          },
+          "total_assets": {
+            "value_text": "4,850.00",
+            "unit": "百万元",
+            "quote": "| Total assets / 资产总计 | 5,400.00 | 4,850.00 |",
+            "section": "合并资产负债表"
+          },
+          "current_liabilities": {
+            "value_text": "1,310.00",
+            "unit": "百万元",
+            "quote": "| Total current liabilities / 流动负债合计 | 1,420.00 | 1,310.00 |",
+            "section": "合并资产负债表"
+          },
+          "total_liabilities": {
+            "value_text": "2,100.00",
+            "unit": "百万元",
+            "quote": "| Total liabilities / 负债合计 | 2,300.00 | 2,100.00 |",
+            "section": "合并资产负债表"
+          },
+          "total_equity": {
+            "value_text": "2,750.00",
+            "unit": "百万元",
+            "quote": "| Total equity / 所有者权益合计 | 3,100.00 | 2,750.00 |",
+            "section": "合并资产负债表"
+          },
+          "revenue": {
+            "value_text": "3,800.00",
+            "unit": "百万元",
+            "quote": "| Revenue / 营业收入 | 4,200.00 | 3,800.00 |",
+            "section": "合并利润表"
+          },
+          "cost": {
+            "value_text": "2,470.00",
+            "unit": "百万元",
+            "quote": "| Cost of sales / 营业成本 | 2,688.00 | 2,470.00 |",
+            "section": "合并利润表"
+          },
+          "net_profit": {
+            "value_text": "410.00",
+            "unit": "百万元",
+            "quote": "| Profit for the year / 净利润 | 460.00 | 410.00 |",
+            "section": "合并利润表"
+          },
+          "net_profit_parent": {
+            "value_text": "392.00",
+            "unit": "百万元",
+            "quote": "| Profit attributable to owners / 归属于母公司股东的净利润 | 438.00 | 392.00 |",
+            "section": "合并利润表"
+          },
+          "cash_from_sales": {
+            "value_text": "3,890.00",
+            "unit": "百万元",
+            "quote": "| Cash received from sales of goods / 销售商品、提供劳务收到的现金 | 4,310.00 | 3,890.00 |",
+            "section": "合并现金流量表"
+          },
+          "ocf": {
+            "value_text": "445.00",
+            "unit": "百万元",
+            "quote": "| Net cash from operating activities / 经营活动产生的现金流量净额 | 510.00 | 445.00 |",
+            "section": "合并现金流量表"
+          },
+          "icf": {
+            "value_text": "(195.00)",
+            "unit": "百万元",
+            "quote": "| Net cash used in investing activities / 投资活动产生的现金流量净额 | (230.00) | (195.00) |",
+            "section": "合并现金流量表"
+          },
+          "fcf": {
+            "value_text": "(110.00)",
+            "unit": "百万元",
+            "quote": "| Net cash used in financing activities / 筹资活动产生的现金流量净额 | (120.00) | (110.00) |",
+            "section": "合并现金流量表"
+          },
+          "net_increase": {
+            "value_text": "140.00",
+            "unit": "百万元",
+            "quote": "| Net increase in cash and cash equivalents / 现金及现金等价物净增加额 | 160.00 | 140.00 |",
+            "section": "合并现金流量表"
+          },
+          "cash_begin": {
+            "value_text": "620.00",
+            "unit": "百万元",
+            "quote": "| Cash at beginning of year / 期初现金及现金等价物余额 | 760.00 | 620.00 |",
+            "section": "合并现金流量表"
+          },
+          "cash_end": {
+            "value_text": "760.00",
+            "unit": "百万元",
+            "quote": "| Cash at end of year / 期末现金及现金等价物余额 | 920.00 | 760.00 |",
+            "section": "合并现金流量表"
+          }
+        }
+      },
+      "2025年报": {
+        "period_end": "2025-12-31",
+        "unit": "百万元",
+        "roles": {
+          "cash": {
+            "value_text": "1,280.00",
+            "unit": "百万元",
+            "quote": "| Cash and bank balances / 货币资金 | 1,280.00 | 1,060.00 |",
+            "section": "合并资产负债表"
+          },
+          "accounts_receivable": {
+            "value_text": "520.00",
+            "unit": "百万元",
+            "quote": "| Trade receivables / 应收账款 | 520.00 | 485.00 |",
+            "section": "合并资产负债表"
+          },
+          "inventory": {
+            "value_text": "640.00",
+            "unit": "百万元",
+            "quote": "| Inventories / 存货 | 640.00 | 590.00 |",
+            "section": "合并资产负债表"
+          },
+          "current_assets": {
+            "value_text": "2,650.00",
+            "unit": "百万元",
+            "quote": "| Total current assets / 流动资产合计 | 2,650.00 | 2,320.00 |",
+            "section": "合并资产负债表"
+          },
+          "goodwill": {
+            "value_text": "180.00",
+            "unit": "百万元",
+            "quote": "| Goodwill / 商誉 | 180.00 | 180.00 |",
+            "section": "合并资产负债表"
+          },
+          "total_assets": {
+            "value_text": "5,400.00",
+            "unit": "百万元",
+            "quote": "| Total assets / 资产总计 | 5,400.00 | 4,850.00 |",
+            "section": "合并资产负债表"
+          },
+          "current_liabilities": {
+            "value_text": "1,420.00",
+            "unit": "百万元",
+            "quote": "| Total current liabilities / 流动负债合计 | 1,420.00 | 1,310.00 |",
+            "section": "合并资产负债表"
+          },
+          "total_liabilities": {
+            "value_text": "2,300.00",
+            "unit": "百万元",
+            "quote": "| Total liabilities / 负债合计 | 2,300.00 | 2,100.00 |",
+            "section": "合并资产负债表"
+          },
+          "total_equity": {
+            "value_text": "3,100.00",
+            "unit": "百万元",
+            "quote": "| Total equity / 所有者权益合计 | 3,100.00 | 2,750.00 |",
+            "section": "合并资产负债表"
+          },
+          "revenue": {
+            "value_text": "4,200.00",
+            "unit": "百万元",
+            "quote": "| Revenue / 营业收入 | 4,200.00 | 3,800.00 |",
+            "section": "合并利润表"
+          },
+          "cost": {
+            "value_text": "2,688.00",
+            "unit": "百万元",
+            "quote": "| Cost of sales / 营业成本 | 2,688.00 | 2,470.00 |",
+            "section": "合并利润表"
+          },
+          "net_profit": {
+            "value_text": "460.00",
+            "unit": "百万元",
+            "quote": "| Profit for the year / 净利润 | 460.00 | 410.00 |",
+            "section": "合并利润表"
+          },
+          "net_profit_parent": {
+            "value_text": "438.00",
+            "unit": "百万元",
+            "quote": "| Profit attributable to owners / 归属于母公司股东的净利润 | 438.00 | 392.00 |",
+            "section": "合并利润表"
+          },
+          "cash_from_sales": {
+            "value_text": "4,310.00",
+            "unit": "百万元",
+            "quote": "| Cash received from sales of goods / 销售商品、提供劳务收到的现金 | 4,310.00 | 3,890.00 |",
+            "section": "合并现金流量表"
+          },
+          "ocf": {
+            "value_text": "510.00",
+            "unit": "百万元",
+            "quote": "| Net cash from operating activities / 经营活动产生的现金流量净额 | 510.00 | 445.00 |",
+            "section": "合并现金流量表"
+          },
+          "icf": {
+            "value_text": "(230.00)",
+            "unit": "百万元",
+            "quote": "| Net cash used in investing activities / 投资活动产生的现金流量净额 | (230.00) | (195.00) |",
+            "section": "合并现金流量表"
+          },
+          "fcf": {
+            "value_text": "(120.00)",
+            "unit": "百万元",
+            "quote": "| Net cash used in financing activities / 筹资活动产生的现金流量净额 | (120.00) | (110.00) |",
+            "section": "合并现金流量表"
+          },
+          "net_increase": {
+            "value_text": "160.00",
+            "unit": "百万元",
+            "quote": "| Net increase in cash and cash equivalents / 现金及现金等价物净增加额 | 160.00 | 140.00 |",
+            "section": "合并现金流量表"
+          },
+          "cash_begin": {
+            "value_text": "760.00",
+            "unit": "百万元",
+            "quote": "| Cash at beginning of year / 期初现金及现金等价物余额 | 760.00 | 620.00 |",
+            "section": "合并现金流量表"
+          },
+          "cash_end": {
+            "value_text": "920.00",
+            "unit": "百万元",
+            "quote": "| Cash at end of year / 期末现金及现金等价物余额 | 920.00 | 760.00 |",
+            "section": "合并现金流量表"
+          }
+        }
+      }
+    }
+  },
+  "C10": {
+    "case_id": "C10",
+    "company": "恒信供应链",
+    "expected_verdict": "RISK",
+    "expected_counts": {
+      "break": 0,
+      "high": 2,
+      "medium": 1,
+      "info": 0
+    },
+    "expected_checks": [
+      "ar_gt_rev",
+      "ocf_np_low",
+      "yoy_disclosed_mismatch"
+    ],
+    "expected_ratios_current": {
+      "debt_ratio": "54.68",
+      "current_ratio": "1.49",
+      "gross_margin": "25.00",
+      "net_margin": "7.25",
+      "roe": "11.29",
+      "ocf_np": "0.41",
+      "cash_rev": "0.87"
+    },
+    "expected_ratios_previous": {
+      "debt_ratio": "52.62",
+      "current_ratio": "1.39",
+      "gross_margin": "24.00",
+      "net_margin": "7.36",
+      "roe": "11.03",
+      "ocf_np": "0.97",
+      "cash_rev": "0.96"
+    },
+    "periods": {
+      "2024年报": {
+        "period_end": "2024-12-31",
+        "unit": "元",
+        "roles": {
+          "cash": {
+            "value_text": "862,110,500.00",
+            "unit": "元",
+            "quote": "| 货币资金 | 985,420,100.00 | 862,110,500.00 |",
+            "section": "合并资产负债表"
+          },
+          "accounts_receivable": {
+            "value_text": "980,000,000.00",
+            "unit": "元",
+            "quote": "| 应收账款 | 1,420,600,000.00 | 980,000,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "inventory": {
+            "value_text": "540,200,000.00",
+            "unit": "元",
+            "quote": "| 存货 | 610,300,000.00 | 540,200,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "current_assets": {
+            "value_text": "2,620,000,000.00",
+            "unit": "元",
+            "quote": "| 流动资产合计 | 3,250,000,000.00 | 2,620,000,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "goodwill": {
+            "value_text": "320,000,000.00",
+            "unit": "元",
+            "quote": "| 商誉 | 320,000,000.00 | 320,000,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "total_assets": {
+            "value_text": "6,120,300,150.25",
+            "unit": "元",
+            "quote": "| 资产总计 | 6,840,500,250.50 | 6,120,300,150.25 |",
+            "section": "合并资产负债表"
+          },
+          "current_liabilities": {
+            "value_text": "1,890,000,000.00",
+            "unit": "元",
+            "quote": "| 流动负债合计 | 2,180,000,000.00 | 1,890,000,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "total_liabilities": {
+            "value_text": "3,220,300,150.25",
+            "unit": "元",
+            "quote": "| 负债合计 | 3,740,500,250.50 | 3,220,300,150.25 |",
+            "section": "合并资产负债表"
+          },
+          "total_equity": {
+            "value_text": "2,900,000,000.00",
+            "unit": "元",
+            "quote": "| 所有者权益合计 | 3,100,000,000.00 | 2,900,000,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "revenue": {
+            "value_text": "4,350,000,000.00",
+            "unit": "元",
+            "quote": "| 营业收入 | 4,826,319,450.28 | 4,350,000,000.00 |",
+            "section": "合并利润表"
+          },
+          "cost": {
+            "value_text": "3,306,000,000.00",
+            "unit": "元",
+            "quote": "| 营业成本 | 3,619,739,587.71 | 3,306,000,000.00 |",
+            "section": "合并利润表"
+          },
+          "net_profit": {
+            "value_text": "320,000,000.00",
+            "unit": "元",
+            "quote": "| 净利润 | 350,080,000.00 | 320,000,000.00 |",
+            "section": "合并利润表"
+          },
+          "net_profit_parent": {
+            "value_text": "308,000,000.00",
+            "unit": "元",
+            "quote": "| 归属于母公司股东的净利润 | 336,500,000.00 | 308,000,000.00 |",
+            "section": "合并利润表"
+          },
+          "cash_from_sales": {
+            "value_text": "4,190,000,000.00",
+            "unit": "元",
+            "quote": "| 销售商品、提供劳务收到的现金 | 4,210,500,000.00 | 4,190,000,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "ocf": {
+            "value_text": "310,000,000.00",
+            "unit": "元",
+            "quote": "| 经营活动产生的现金流量净额 | 142,309,600.00 | 310,000,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "icf": {
+            "value_text": "-180,000,000.00",
+            "unit": "元",
+            "quote": "| 投资活动产生的现金流量净额 | -215,000,000.00 | -180,000,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "fcf": {
+            "value_text": "-45,000,000.00",
+            "unit": "元",
+            "quote": "| 筹资活动产生的现金流量净额 | 196,000,000.00 | -45,000,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "net_increase": {
+            "value_text": "85,000,000.00",
+            "unit": "元",
+            "quote": "| 现金及现金等价物净增加额 | 123,309,600.00 | 85,000,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "cash_begin": {
+            "value_text": "777,110,500.00",
+            "unit": "元",
+            "quote": "| 期初现金及现金等价物余额 | 862,110,500.00 | 777,110,500.00 |",
+            "section": "合并现金流量表"
+          },
+          "cash_end": {
+            "value_text": "862,110,500.00",
+            "unit": "元",
+            "quote": "| 期末现金及现金等价物余额 | 985,420,100.00 | 862,110,500.00 |",
+            "section": "合并现金流量表"
+          }
+        }
+      },
+      "2025年报": {
+        "period_end": "2025-12-31",
+        "unit": "元",
+        "roles": {
+          "cash": {
+            "value_text": "985,420,100.00",
+            "unit": "元",
+            "quote": "| 货币资金 | 985,420,100.00 | 862,110,500.00 |",
+            "section": "合并资产负债表"
+          },
+          "accounts_receivable": {
+            "value_text": "1,420,600,000.00",
+            "unit": "元",
+            "quote": "| 应收账款 | 1,420,600,000.00 | 980,000,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "inventory": {
+            "value_text": "610,300,000.00",
+            "unit": "元",
+            "quote": "| 存货 | 610,300,000.00 | 540,200,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "current_assets": {
+            "value_text": "3,250,000,000.00",
+            "unit": "元",
+            "quote": "| 流动资产合计 | 3,250,000,000.00 | 2,620,000,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "goodwill": {
+            "value_text": "320,000,000.00",
+            "unit": "元",
+            "quote": "| 商誉 | 320,000,000.00 | 320,000,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "total_assets": {
+            "value_text": "6,840,500,250.50",
+            "unit": "元",
+            "quote": "| 资产总计 | 6,840,500,250.50 | 6,120,300,150.25 |",
+            "section": "合并资产负债表"
+          },
+          "current_liabilities": {
+            "value_text": "2,180,000,000.00",
+            "unit": "元",
+            "quote": "| 流动负债合计 | 2,180,000,000.00 | 1,890,000,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "total_liabilities": {
+            "value_text": "3,740,500,250.50",
+            "unit": "元",
+            "quote": "| 负债合计 | 3,740,500,250.50 | 3,220,300,150.25 |",
+            "section": "合并资产负债表"
+          },
+          "total_equity": {
+            "value_text": "3,100,000,000.00",
+            "unit": "元",
+            "quote": "| 所有者权益合计 | 3,100,000,000.00 | 2,900,000,000.00 |",
+            "section": "合并资产负债表"
+          },
+          "revenue": {
+            "value_text": "4,826,319,450.28",
+            "unit": "元",
+            "quote": "| 营业收入 | 4,826,319,450.28 | 4,350,000,000.00 |",
+            "section": "合并利润表"
+          },
+          "cost": {
+            "value_text": "3,619,739,587.71",
+            "unit": "元",
+            "quote": "| 营业成本 | 3,619,739,587.71 | 3,306,000,000.00 |",
+            "section": "合并利润表"
+          },
+          "net_profit": {
+            "value_text": "350,080,000.00",
+            "unit": "元",
+            "quote": "| 净利润 | 350,080,000.00 | 320,000,000.00 |",
+            "section": "合并利润表",
+            "disclosed_yoy": "16.80%"
+          },
+          "net_profit_parent": {
+            "value_text": "336,500,000.00",
+            "unit": "元",
+            "quote": "| 归属于母公司股东的净利润 | 336,500,000.00 | 308,000,000.00 |",
+            "section": "合并利润表"
+          },
+          "cash_from_sales": {
+            "value_text": "4,210,500,000.00",
+            "unit": "元",
+            "quote": "| 销售商品、提供劳务收到的现金 | 4,210,500,000.00 | 4,190,000,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "ocf": {
+            "value_text": "142,309,600.00",
+            "unit": "元",
+            "quote": "| 经营活动产生的现金流量净额 | 142,309,600.00 | 310,000,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "icf": {
+            "value_text": "-215,000,000.00",
+            "unit": "元",
+            "quote": "| 投资活动产生的现金流量净额 | -215,000,000.00 | -180,000,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "fcf": {
+            "value_text": "196,000,000.00",
+            "unit": "元",
+            "quote": "| 筹资活动产生的现金流量净额 | 196,000,000.00 | -45,000,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "net_increase": {
+            "value_text": "123,309,600.00",
+            "unit": "元",
+            "quote": "| 现金及现金等价物净增加额 | 123,309,600.00 | 85,000,000.00 |",
+            "section": "合并现金流量表"
+          },
+          "cash_begin": {
+            "value_text": "862,110,500.00",
+            "unit": "元",
+            "quote": "| 期初现金及现金等价物余额 | 862,110,500.00 | 777,110,500.00 |",
+            "section": "合并现金流量表"
+          },
+          "cash_end": {
+            "value_text": "985,420,100.00",
+            "unit": "元",
+            "quote": "| 期末现金及现金等价物余额 | 985,420,100.00 | 862,110,500.00 |",
+            "section": "合并现金流量表"
+          }
+        }
+      }
+    }
+  }
+}

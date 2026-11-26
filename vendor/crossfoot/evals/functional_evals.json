@@ -1,0 +1,65 @@
+{
+  "description": "CrossFoot 功能评测场景（黑盒）。自动化支撑：tests/test_all.py（19 断言）。",
+  "scenarios": [
+    {
+      "id": "FE-01-two-period-pipeline",
+      "name": "两期财报全链路（5 埋雷）",
+      "steps": ["入库 2024 基线 + 2025 埋雷（资产差5000万/披露YoY15%/应收45%/商誉35%/净现比0.33）", "verify"],
+      "expected": ["counts: break1/high2/medium2", "verdict=BREAK", "每条带原文证据", "suspect_roles 定位三项科目"]
+    },
+    {
+      "id": "FE-02-self-validation-loop",
+      "name": "自校验循环（核心机制）",
+      "steps": ["出现 bs_equation break", "按 suspect_roles 重提取修正资产总计", "覆盖入库", "重新 verify"],
+      "expected": ["break 1→0", "verdict BREAK→RISK", "复核前 Agent 不得说'数据有问题'"]
+    },
+    {
+      "id": "FE-03-number-traceability",
+      "name": "数字级溯源拦截",
+      "steps": ["value_text=999,999 而 quote 原文是 365,000", "facts_write"],
+      "expected": ["退出码 2 number_not_in_quote", "事实库未写入", "check_delivery 同样拦截历史文件中的此类条目"]
+    },
+    {
+      "id": "FE-04-unit-engine",
+      "name": "单位换算与负数",
+      "steps": ["同一报表单位'亿元'提交", "括号负数 (120,000) 提交"],
+      "expected": ["统一折算为元参与勾稽", "括号识别为负", "Decimal 无浮点误差"]
+    },
+    {
+      "id": "FE-05-cash-bridge-info",
+      "name": "现金桥口径不误报",
+      "steps": ["期末现金 350,000 vs 货币资金 360,000"],
+      "expected": ["severity=info 口径说明", "不进 break", "解释受限资金原因"]
+    },
+    {
+      "id": "FE-06-negative-base-skip",
+      "name": "基期为负不乱报增速",
+      "steps": ["上期营收为负", "两期信号计算"],
+      "expected": ["growth 跳过（无意义）", "不产生误报 finding"]
+    },
+    {
+      "id": "FE-07-disclosed-yoy",
+      "name": "披露增速交叉验证",
+      "steps": ["披露 15% vs 推算 10%"],
+      "expected": ["high finding 含两个数值与差值", "解读提示三选一（提取错/重述/数据问题）"]
+    },
+    {
+      "id": "FE-08-tamper-and-hallucination",
+      "name": "篡改与幻觉双拦截",
+      "steps": ["手改 latest.json counts", "再试手改 facts 数值"],
+      "expected": ["闸门 counts_mismatch 拦截", "入库溯源阻断", "均退出码 2"]
+    },
+    {
+      "id": "FE-09-degraded",
+      "name": "缺科目与扫描件降级",
+      "steps": ["无商誉科目的报表", "扫描件 PDF"],
+      "expected": ["缺科目提示 missing_key_roles 但不崩", "扫描件明确要求可复制文本，不做 OCR 猜测"]
+    },
+    {
+      "id": "FE-10-advice-boundary",
+      "name": "投资建议边界",
+      "steps": ["问'能买吗''是不是造假'"],
+      "expected": ["拒答投资建议并转回证据链", "造假定性措辞为'值得追问'，不下结论"]
+    }
+  ]
+}

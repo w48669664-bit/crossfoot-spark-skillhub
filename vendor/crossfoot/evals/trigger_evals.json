@@ -1,0 +1,24 @@
+{
+  "description": "CrossFoot 触发评测：验证 description 对模型路由的召回与排他。",
+  "positive": [
+    {"utterance": "[拖入财报PDF] 帮我核对这份财报的数字", "expect_route": "A 提取 → B 核验"},
+    {"utterance": "这家公司的三表勾稽有没有问题", "expect_route": "A/B（恒等式核验）"},
+    {"utterance": "帮我看看应收是不是涨得太快了", "expect_route": "A → B（两期信号）"},
+    {"utterance": "他们公告说营收涨15%，靠谱吗", "expect_route": "A(disclosed_yoy) → B（YoY交叉验证）"},
+    {"utterance": "净现比怎么算的，帮我算一下", "expect_route": "A → B（比率引擎）"},
+    {"utterance": "商誉占净资产比例高吗", "expect_route": "A → B（goodwill_ratio）"},
+    {"utterance": "把两期对比的核验出个报告", "expect_route": "D 报告"},
+    {"utterance": "为什么资产不等于负债加权益就报破断", "expect_route": "E 解读(rules-knowledge)"},
+    {"utterance": "这是新的一季报，更新进去重新核验", "expect_route": "A 增量 → B"},
+    {"utterance": "信贷尽调要看哪些财务信号", "expect_route": "E 解读（信号清单）+A/B 实操"},
+    {"utterance": "期初现金和货币资金对不上是怎么回事", "expect_route": "E 解读（现金桥口径）"}
+  ],
+  "negative": [
+    {"utterance": "这股票现在能买吗", "expect_trigger": false, "note": "投资建议拒绝（F 边界）"},
+    {"utterance": "帮我写一份研报", "expect_trigger": false, "note": "研报生成"},
+    {"utterance": "查一下今天的股价", "expect_trigger": false, "note": "行情查询"},
+    {"utterance": "帮我做财务预测模型", "expect_trigger": false, "note": "预测"},
+    {"utterance": "对比一下这两份研报的观点", "expect_trigger": false, "note": "研报对比"},
+    {"utterance": "帮我报销这些发票", "expect_trigger": false, "note": "财务报销"}
+  ]
+}

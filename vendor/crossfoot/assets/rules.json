@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0",
+  "note": "CrossFoot 核验规则库（单一事实来源）：会计恒等式/容差/比率口径/两期信号阈值。verify_statements.py 按此执行，改规则只改本文件。",
+  "severity": {
+    "break": {"label": "勾稽破断", "color": "#c0392b", "desc": "会计恒等式不成立：要么提取错误（先走自校验重提取），要么数据本身有问题"},
+    "high": {"label": "高风险信号", "color": "#e67e22", "desc": "教科书级的风险/造假信号命中，需要解释或回避"},
+    "medium": {"label": "关注信号", "color": "#b9770e", "desc": "常见风险征兆，结合行业判断"},
+    "info": {"label": "说明", "color": "#2d5a4a", "desc": "口径差异说明或无法核验项"}
+  },
+  "tolerance": {
+    "identity_relative": 0.0001,
+    "identity_abs_yuan": 2,
+    "note": "恒等式容差：相对 0.01% 且绝对 2 元（吸收单位换算与四舍五入；报表本身应当精确咬合）"
+  },
+  "identities": [
+    {"id": "bs_equation", "name": "资产 = 负债 + 所有者权益",
+     "formula": "total_assets == total_liabilities + total_equity", "severity": "break"},
+    {"id": "cf_sum", "name": "经营+投资+筹资净额 = 现金净增加额",
+     "formula": "ocf + icf + fcf == net_increase", "severity": "break"},
+    {"id": "cf_roll", "name": "期初现金 + 净增加额 = 期末现金",
+     "formula": "cash_begin + net_increase == cash_end", "severity": "break"},
+    {"id": "cash_bridge", "name": "现金流量表期末现金 vs 资产负债表货币资金",
+     "formula": "cash_end ~= cash", "severity": "info",
+     "note": "两者本可不相等（货币资金含受限资金而现金等价物不含），差异大时输出说明而非破断"}
+  ],
+  "ratios": {
+    "debt_ratio": {"name": "资产负债率", "formula": "total_liabilities / total_assets", "unit": "pct"},
+    "current_ratio": {"name": "流动比率", "formula": "current_assets / current_liabilities", "unit": "x"},
+    "gross_margin": {"name": "毛利率", "formula": "(revenue - cost) / revenue", "unit": "pct"},
+    "net_margin": {"name": "净利率", "formula": "net_profit / revenue", "unit": "pct"},
+    "roe": {"name": "ROE(期末口径)", "formula": "net_profit / total_equity", "unit": "pct",
+            "note": "简化为期末净资产口径，非年化加权，仅供快速比较"},
+    "ocf_np": {"name": "净现比(经营现金流/净利润)", "formula": "ocf / net_profit", "unit": "x"},
+    "cash_rev": {"name": "收现比(销售收现/营业收入)", "formula": "cash_from_sales / revenue", "unit": "x"}
+  },
+  "signals": {
+    "ar_gt_rev": {"severity": "high", "threshold_pp": 10,
+                  "title": "应收增速远超营收增速",
+                  "desc": "应收账款同比增速比营收增速高 {diff}pp：收入增长靠赊销堆出来的典型形态，关注客户结构与坏账计提"},
+    "np_pos_ocf_neg": {"severity": "high",
+                       "title": "盈利但经营现金流为负",
+                       "desc": "净利润为正而经营现金流为负：账面利润没有现金支撑，盈利质量告警"},
+    "ocf_np_low": {"severity": "medium", "threshold": 0.5,
+                   "title": "净现比偏低",
+                   "desc": "净现比 {value}（<0.5）：利润的现金含量不足"},
+    "goodwill_ratio": {"severity_medium_pp": 30, "severity_high_pp": 50,
+                       "title": "商誉占净资产比例偏高",
+                       "desc": "商誉/净资产 = {value}%：商誉减值可能显著侵蚀净资产"},
+    "gross_margin_shift": {"severity": "medium", "threshold_pp": 5,
+                           "title": "毛利率大幅变动",
+                           "desc": "毛利率较上期变动 {diff}pp：需结合行业价格/成本解释"},
+    "debt_surge": {"severity": "medium", "threshold_pp": 10,
+                   "title": "资产负债率快速抬升",
+                   "desc": "资产负债率较上期 +{diff}pp：杠杆扩张速度值得关注"},
+    "yoy_disclosed_mismatch": {"severity": "high", "threshold_pp": 0.5,
+                               "title": "披露增速与两期数据推算不一致",
+                               "desc": "公告披露 {metric} 同比 {disclosed}%，按两期数字推算为 {computed}%：先复核提取，再怀疑口径（调整/重述）"}
+  },
+  "disclaimer": "本报告由本地确定性脚本对提取数字做勾稽与信号核验，输出为风险提示与研究线索，不构成投资建议；勾稽破断项应先完成提取复核再下结论。"
+}

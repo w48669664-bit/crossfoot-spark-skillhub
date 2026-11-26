@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "registry": "https://skill.xfyun.cn",
+  "namespace": "global",
+  "slug": "crossfoot",
+  "version": "1.0.1",
+  "versionId": 28995,
+  "fingerprint": "sha256:3bd26e3060da1f6aecf6b62edc8ca16c0dc55be713fa43dffb81310e678fcb6d",
+  "files": {
+    "README.md": "87263ba8c5d5d8fe74b6ccc6f1f2178778c1bc8a391c6521cef7031c828e228a",
+    "SKILL.md": "72843033c892ac5473e07187da1a97d03ace607627ed553dca125648cb1f7d8f",
+    "assets/rules.json": "38950df0649737a13020ad51672c93ac8ba7861223f7537c8a15a0b2c8705dbc",
+    "evals/functional_evals.json": "1493a9a19f39eb16d956ba9ec275687e2324583a87a0a5c7b84b5bd206f6a8d3",
+    "evals/trigger_evals.json": "d9a850c090a88f030be67775abc44605637eaffa5aa6bd55385a7323186acc9d",
+    "references/extraction-playbook.md": "5009e8f20e6ffb6eaaa6b6dacc55172997f5b38bc72a3b1f0047bd767fbd811e",
+    "references/privacy.md": "d522c007ff7cba1a4e21aa94e614b7de52a0fe0f6c52b3ce6fa8611753747ea2",
+    "references/rules-knowledge.md": "d1360e8c25fbb71b6ca04da6c695a3600dfc2e3265e1a79ee91c8545db8bf2c5",
+    "references/tone.md": "5863a93dda0c226c1b00db9e6fcf20720f7e9b8fc778f9619701cd9995667ee0",
+    "scripts/check_delivery.py": "81fe618c26054d77eadfaf8b577beb8929915ab8a341b45f3d73c33fe05065b8",
+    "scripts/common.py": "f8d37fe53515b0c1dcbaca51e9c1553f30af5140d519fe7ba51b213bc5c90946",
+    "scripts/facts_write.py": "e451af968ccd51f2505e9ed1a2b3cef53ab38c031ac6f7c157ce4217236303f9",
+    "scripts/fin_numbers.py": "8fd3b1562825ecdaed0440c6d06e52f64e8313a96c7b1becdf76c3be8d24074a",
+    "scripts/render_report.py": "d56ef3ea90bb4394027c1b71753f7e271c76c8469add8c866907eab91c786a36",
+    "scripts/schema.py": "2a658476b1b84add0511dab844c9b8c00bf3649e8a62a0902d92f01f88de34dd",
+    "scripts/verify_statements.py": "a180f5ec568f68bbef23f876589b7441349ed973a15f25db0f9d5fc32132251d",
+    "templates/report.html": "f963ed8bb5ba7eb74a23f46a26f60c0086d5370a2bf271abcd8a2526153283f5"
+  },
+  "source": "skillhub",
+  "agent": "custom",
+  "installedAt": "2026-11-26T09:21:49.017Z"
+}
