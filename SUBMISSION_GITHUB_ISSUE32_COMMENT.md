@@ -1,0 +1,14 @@
+HER Hack-Astron #8 submission — **CrossFoot-Local · 三表验真台** (Documents and extraction / Finance Audit)
+
+- **Complete project, 6-step illustrated walkthrough & local Spark-X2.6-4B execution evidence (HF Discussion):** `<PASTE_HF_DISCUSSION_URL_HERE>`
+- **Public repository (pre-committed gold labels `527ac63`, raw local Spark traces, 11 offline unit tests, 10 official HTML reports & interactive workbench):** https://github.com/w48669664-bit/crossfoot-spark-skillhub
+- **Individual entry:** Sheffett (GitHub: [@w48669664-bit](https://github.com/w48669664-bit) · Hugging Face: [sheffett](https://huggingface.co/sheffett))
+- **SkillHub skill used:** `global/crossfoot` `v1.0.1` (https://skill.xfyun.cn/space/global/crossfoot · `versionId: 28995`, 17/17 files SHA-256 verified against `.skillhub/metadata.json`, running unmodified `facts_write.py`, `verify_statements.py`, `render_report.py`, and `check_delivery.py`)
+- **Local model & hardware:** `XHToken/Spark-X2.6-4B-GGUF` (`Spark-X2.6-4B-Q4_K_M.gguf`, HF rev `9d716770ac7477776de5f891f70cdf98b003a5cd`, SHA-256 `91cb2811...f5cbd9`) running 100% locally on Apple M4 24GB via `llama.cpp 1.0.0 (b12359)` Metal GPU (~25–26 tok/s, `temp=0`).
+- **Key verified results (10 pre-committed 2-period cases, 398 gold fields):**
+  - `baseline_off` (generic prompt, no SkillHub playbook): **73.12%** (291/398) exact Yuan match, **5/10** verdicts, **3/10** exact rule sets, **6/10** `check_delivery.py PASS`.
+  - `crossfoot_off` (v2, SkillHub playbook + source-verbatim gate + Phase C self-verify): **89.45%** (356/398), **9/10** verdicts, **9/10** exact rule sets, **9/10** `check_delivery.py PASS`, **0** hallucinated absent roles.
+  - `crossfoot_v2_1_full` (v2.1 currency-prefix & verified-section hardening on C01/C05/C09): **94.97%** (378/398, 9/10 cases at 100%), **10/10** verdicts, **10/10** exact rule sets, **10/10** `check_delivery.py PASS`.
+  - **Phase C Self-Verification evidence:** On `C06` (FX-impact cash-flow boundary) and `C07` (5,000 万元 printed Balance Sheet imbalance), local `Spark-X2.6-4B` independently calculated the exact discrepancies (`1,850 万元` FX line; `5,000 万元` BS error) and refused to tamper with printed numbers, holding `BREAK` for human CPA review.
+  - **Honest limitations documented:** Unbounded thinking loop on 20-field Round-1 extraction (`ablation_thinking_unbounded_c04`, corroborating Spark-X2.6 FAQ #13), `global/crossfoot v1.0.1` missing `fx_effect` role on `C06`, and bilingual role-enum collapse on `C09 2025年报` (caught fail-closed by our allowlist gate).
+- **AI disclosure:** Antigravity (Google DeepMind coding assistant) assisted with code scaffolding, benchmark fixtures, unit tests, and write-up; it is not an additional human participant. All local `Spark-X2.6-4B` inference traces and `global/crossfoot` runs were executed on the entrant's local Mac.
