@@ -83,37 +83,37 @@ All 6 consecutive screenshots below are captured directly from our live SkillHub
 
 We install `global/crossfoot` (`v1.0.1`) from Astron SkillHub and verify all 17 files against `.skillhub/metadata.json` (`tests/test_deterministic.py`).
 
-![Step 1: Astron SkillHub registry page for global/crossfoot v1.0.1](https://raw.githubusercontent.com/w48669664-bit/crossfoot-spark-skillhub/__COMMIT_SHA__/demo/screenshots/00_skillhub_crossfoot_registry.png)
+![Step 1: Astron SkillHub registry page for global/crossfoot v1.0.1](https://raw.githubusercontent.com/w48669664-bit/crossfoot-spark-skillhub/5dde9c38b3de88a1e6936bee54a65a05742146ab/demo/screenshots/00_skillhub_crossfoot_registry.png)
 
 ### Step 2 — Real Input → Local Spark Extraction → Verbatim Highlight & YoY Discrepancy Caught (`C04 启航云科股份`)
 
 On `C04`, executive highlights report revenue in **`亿元`** claiming **`同比增长 22.50%`**, while formal statements report in **`千元`** (`1,860,000.00` vs `1,650,000.00`). Local `Spark-X2.6-4B` extracts all **40/40 fields** in `千元` without pre-converting units, attaches `"disclosed_yoy": "22.50%"` to `revenue`, and passes our double verbatim quote gate. Clicking `revenue` highlights its exact verbatim source line on the left, while `verify_statements.py` deterministically flags **`RISK: yoy_disclosed_mismatch` (`22.50%` disclosed vs `12.73%` computed, diff `9.77pp`)** and passes `check_delivery.py PASS`.
 
-![Step 2: C04 mixed-unit & YoY discrepancy workbench with live verbatim source quote highlight](https://raw.githubusercontent.com/w48669664-bit/crossfoot-spark-skillhub/__COMMIT_SHA__/demo/screenshots/01_c04_workbench_evidence_highlight.png)
+![Step 2: C04 mixed-unit & YoY discrepancy workbench with live verbatim source quote highlight](https://raw.githubusercontent.com/w48669664-bit/crossfoot-spark-skillhub/5dde9c38b3de88a1e6936bee54a65a05742146ab/demo/screenshots/01_c04_workbench_evidence_highlight.png)
 
 ### Step 3 — Raw Spark Trace & Phase C Self-Verification Diagnosing an FX-Impact Boundary Case (`C06 瑞安冷链物流`)
 
 On `C06`, the cash flow statement contains Unicode minus signs (`−19,500.00`, `−12,500.00`) AND an FX-impact line (`汇率变动对现金及现金等价物的影响: 1,850.00 万元`). Because `global/crossfoot v1.0.1` checks `ocf + icf + fcf == net_increase`, Phase B emits `cf_sum BREAK`. Phase C automatically invokes local `Spark-X2.6-4B` (`thinking=low`) to re-read the 4 suspect lines. **Spark independently verifies all 4 figures, computes `44,000.00 + (−19,500.00) + (−12,500.00) = 12,000.00` vs `13,850.00`, pinpoints the exact `1,850.00 万元` FX line as the root cause, and refuses to tamper with the printed numbers (`confirmed_source_break_needs_human_review`)!**
 
-![Step 3: C06 raw Spark-X2.6-4B trace and Phase C Round-2 self-verification diagnosing 1,850 万元 FX gap](https://raw.githubusercontent.com/w48669664-bit/crossfoot-spark-skillhub/__COMMIT_SHA__/demo/screenshots/02_c06_phase_c_fx_boundary_break.png)
+![Step 3: C06 raw Spark-X2.6-4B trace and Phase C Round-2 self-verification diagnosing 1,850 万元 FX gap](https://raw.githubusercontent.com/w48669664-bit/crossfoot-spark-skillhub/5dde9c38b3de88a1e6936bee54a65a05742146ab/demo/screenshots/02_c06_phase_c_fx_boundary_break.png)
 
 ### Step 4 — Genuine Source-Table Balance Sheet Error & Explicit Human Auditor Escalation (`C07 华芯微电子`)
 
 On `C07`, the printed draft Balance Sheet has a genuine 5,000 万元 imbalance (`资产总计 425,000.00 ≠ 180,000.00 + 240,000.00`). Local Spark extracts `425,000.00` faithfully in Round 1 and re-confirms in Round 2 without fabricating `420,000.00`. The human auditor reviews the highlighted source line and records an explicit **`ESCALATED_CPA`** decision with a mandatory non-empty audit note (nothing is auto-approved).
 
-![Step 4: C07 genuine 5,000 万元 Balance Sheet break held for explicit human CPA escalation](https://raw.githubusercontent.com/w48669664-bit/crossfoot-spark-skillhub/__COMMIT_SHA__/demo/screenshots/03_c07_true_bs_break_human_escalation.png)
+![Step 4: C07 genuine 5,000 万元 Balance Sheet break held for explicit human CPA escalation](https://raw.githubusercontent.com/w48669664-bit/crossfoot-spark-skillhub/5dde9c38b3de88a1e6936bee54a65a05742146ab/demo/screenshots/03_c07_true_bs_break_human_escalation.png)
 
 ### Step 5 — Full 10-Case Ablation Benchmark Dashboard (Baseline vs SkillHub v2 vs Hardened v2.1)
 
 Across all 10 pre-committed cases (398 gold fields), SkillHub `global/crossfoot` guidance lifts exact Yuan field match from **73.12% → 89.45% → 94.97%**, verdict accuracy from **5/10 → 9/10 → 10/10**, exact rule-set match from **3/10 → 9/10 → 10/10**, and official `check_delivery.py PASS` from **6/10 → 9/10 → 10/10**, with **0 hallucinated extra roles**.
 
-![Step 5: 10-case ablation dashboard comparing baseline_off, crossfoot_off, and crossfoot_v2_1_full](https://raw.githubusercontent.com/w48669664-bit/crossfoot-spark-skillhub/__COMMIT_SHA__/demo/screenshots/04_ablation_benchmark_10cases.png)
+![Step 5: 10-case ablation dashboard comparing baseline_off, crossfoot_off, and crossfoot_v2_1_full](https://raw.githubusercontent.com/w48669664-bit/crossfoot-spark-skillhub/5dde9c38b3de88a1e6936bee54a65a05742146ab/demo/screenshots/04_ablation_benchmark_10cases.png)
 
 ### Step 6 — Unmodified SkillHub Official HTML Audit Report (`render_report.py` + `check_delivery.py PASS`)
 
 Every passing run outputs the unmodified SkillHub `global/crossfoot` printable HTML report containing two-period ratios, evidence-backed traffic-light findings, and the mandatory compliance disclaimer.
 
-![Step 6: Unmodified SkillHub global/crossfoot official HTML report for C04 verified by check_delivery.py PASS](https://raw.githubusercontent.com/w48669664-bit/crossfoot-spark-skillhub/__COMMIT_SHA__/demo/screenshots/05_official_crossfoot_html_report.png)
+![Step 6: Unmodified SkillHub global/crossfoot official HTML report for C04 verified by check_delivery.py PASS](https://raw.githubusercontent.com/w48669664-bit/crossfoot-spark-skillhub/5dde9c38b3de88a1e6936bee54a65a05742146ab/demo/screenshots/05_official_crossfoot_html_report.png)
 
 ### Concrete End-to-End Trace Summary (`C04 启航云科股份`)
 - **Actual input (`data/cases.json#C04`)**: Executive summary in `亿元` (`营业收入 18.60 亿元（同比增长 22.50%）`) + 3 consolidated financial tables in `千元` (`2025: 1,860,000.00`, `2024: 1,650,000.00`).
