@@ -1,6 +1,6 @@
 HER Hack-Astron #8 submission — **CrossFoot-Local · 三表验真台** (Documents and extraction / Finance Audit)
 
-- **Complete project, 6-step illustrated walkthrough & local Spark-X2.6-4B execution evidence (HF Discussion):** `<PASTE_HF_DISCUSSION_URL_HERE>`
+- **Complete project, 6-step illustrated walkthrough & local Spark-X2.6-4B execution evidence (HF Discussion):** https://huggingface.co/XHToken/Spark-X2.6-4B/discussions/57
 - **Public repository (pre-committed gold labels `527ac63`, raw local Spark traces, 11 offline unit tests, 10 official HTML reports & interactive workbench):** https://github.com/w48669664-bit/crossfoot-spark-skillhub
 - **Individual entry:** Sheffett (GitHub: [@w48669664-bit](https://github.com/w48669664-bit) · Hugging Face: [sheffett](https://huggingface.co/sheffett))
 - **SkillHub skill used:** `global/crossfoot` `v1.0.1` (https://skill.xfyun.cn/space/global/crossfoot · `versionId: 28995`, 17/17 files SHA-256 verified against `.skillhub/metadata.json`, running unmodified `facts_write.py`, `verify_statements.py`, `render_report.py`, and `check_delivery.py`)
