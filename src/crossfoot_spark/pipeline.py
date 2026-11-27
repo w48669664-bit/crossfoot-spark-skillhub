@@ -183,6 +183,7 @@ def run_case(
     if not v1["ok"]:
         trace["self_verify_outcome"] = "verify_failed_no_facts"
         trace["verify_final"] = v1
+        trace["final_facts"] = cleaned_drafts
         return trace
 
     r1_counts = (v1["output"] or {}).get("data", {}).get("counts", {})

@@ -1,0 +1,66 @@
+{
+  "run_name": "smoke_crossfoot_c04",
+  "generated_at": "2026-11-27T09:48:11",
+  "mode": "crossfoot",
+  "thinking": "off",
+  "enable_self_verify": true,
+  "skill_integrity": {
+    "ok": true,
+    "slug": "global/crossfoot",
+    "version": "1.0.1",
+    "versionId": 28995,
+    "fingerprint": "sha256:3bd26e3060da1f6aecf6b62edc8ca16c0dc55be713fa43dffb81310e678fcb6d",
+    "files_checked": 17,
+    "total_files": 17,
+    "mismatches": []
+  },
+  "summary": {
+    "cases": 1,
+    "total_gold_fields": 40,
+    "exact_yuan_matches": 39,
+    "overall_field_accuracy_pct": 97.5,
+    "hallucinated_extra_roles": 0,
+    "verdict_accuracy": "0/1",
+    "verdict_accuracy_pct": 0.0,
+    "checks_exact_match": "0/1",
+    "delivery_gate_pass": "1/1",
+    "self_corrected_breaks": 0,
+    "confirmed_source_breaks": 0,
+    "mean_elapsed_sec_per_case": 177.16
+  },
+  "cases": [
+    {
+      "case_id": "C04",
+      "company": "启航云科股份",
+      "mode": "crossfoot",
+      "thinking": "off",
+      "total_gold_fields": 40,
+      "exact_yuan_matches": 39,
+      "field_accuracy_pct": 97.5,
+      "missing_fields": 0,
+      "wrong_value_or_unit": 1,
+      "hallucinated_extra_roles": 0,
+      "source_gate_rejections": 0,
+      "gold_verdict": "RISK",
+      "pred_verdict": "PASS",
+      "verdict_match": false,
+      "gold_checks": [
+        "yoy_disclosed_mismatch"
+      ],
+      "pred_checks": [],
+      "checks_exact_match": false,
+      "delivery_gate_pass": true,
+      "self_verify_outcome": "no_break_needed",
+      "elapsed_sec": 177.156,
+      "field_diffs": [
+        {
+          "period": "2025年报",
+          "role": "revenue",
+          "kind": "disclosed_yoy_mismatch",
+          "predicted": null,
+          "gold": "22.50%"
+        }
+      ]
+    }
+  ]
+}
