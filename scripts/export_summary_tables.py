@@ -11,7 +11,7 @@ REPO_ROOT = Path(__file__).resolve().parents[1]
 
 def main() -> None:
     runs_dir = REPO_ROOT / "runs"
-    run_order = ["baseline_off", "crossfoot_off", "crossfoot_low"]
+    run_order = ["baseline_off", "crossfoot_off", "crossfoot_v2_1_subset", "crossfoot_v2_1_full"]
     summaries = {}
     for rn in run_order:
         p = runs_dir / rn / "summary.json"

@@ -1,0 +1,1129 @@
+{
+  "trace": {
+    "case_id": "C10",
+    "company": "恒信供应链",
+    "mode": "crossfoot",
+    "thinking": "off",
+    "enable_self_verify": true,
+    "round1": {
+      "2024年报": {
+        "period_label": "2024年报",
+        "period_end": "2024-12-31",
+        "spark_response": {
+          "ok": true,
+          "raw_content": "{\"schema_version\":\"1.0\",\"company\":\"恒信供应链\",\"period_label\":\"2024年报\",\"period_end\":\"2024-12-31\",\"unit\":\"三张正式表单位\",\"source\":\"财报原文-合并报表2024年报列\",\"facts\":[{\"label\":\"货币资金\",\"role\":\"cash\",\"value_text\":\"862,110,500.00\",\"unit\":\"元\",\"quote\":\"| 货币资金 | 985,420,100.00 | 862,110,500.00 |\",\"section\":\"合并资产负债表\"},{\"label\":\"应收账款\",\"role\":\"accounts_receivable\",\"value_text\":\"980,000,000.00\",\"unit\":\"元\",\"quote\":\"| 应收账款 | 1,420,600,000.00 | 980,000,000.00 |\",\"section\":\"合并资产负债表\"},{\"label\":\"存货\",\"role\":\"inventory\",\"value_text\":\"540,200,000.00\",\"unit\":\"元\",\"quote\":\"| 存货 | 610,300,000.00 | 540,200,000.00 |\",\"section\":\"合并资产负债表\"},{\"label\":\"流动资产合计\",\"role\":\"current_assets\",\"value_text\":\"2,620,000,000.00\",\"unit\":\"元\",\"quote\":\"| 流动资产合计 | 3,250,000,000.00 | 2,620,000,000.00 |\",\"section\":\"合并资产负债表\"},{\"label\":\"商誉\",\"role\":\"goodwill\",\"value_text\":\"320,000,000.00\",\"unit\":\"元\",\"quote\":\"| 商誉 | 320,000,000.00 | 320,000,000.00 |\",\"section\":\"合并资产负债表\"},{\"label\":\"资产总计\",\"role\":\"total_assets\",\"value_text\":\"6,120,300,150.25\",\"unit\":\"元\",\"quote\":\"| 资产总计 | 6,840,500,250.50 | 6,120,300,150.25 |\",\"section\":\"合并资产负债表\"},{\"label\":\"流动负债合计\",\"role\":\"current_liabilities\",\"value_text\":\"1,890,000,000.00\",\"unit\":\"元\",\"quote\":\"| 流动负债合计 | 2,180,000,000.00 | 1,890,000,000.00 |\",\"section\":\"合并资产负债表\"},{\"label\":\"负债合计\",\"role\":\"total_liabilities\",\"value_text\":\"3,220,300,150.25\",\"unit\":\"元\",\"quote\":\"| 负债合计 | 3,740,500,250.50 | 3,220,300,150.25 |\",\"section\":\"合并资产负债表\"},{\"label\":\"所有者权益合计\",\"role\":\"total_equity\",\"value_text\":\"2,900,000,000.00\",\"unit\":\"元\",\"quote\":\"| 所有者权益合计 | 3,100,000,000.00 | 2,900,000,000.00 |\",\"section\":\"合并资产负债表\"},{\"label\":\"营业收入\",\"role\":\"revenue\",\"value_text\":\"4,350,000,000.00\",\"unit\":\"元\",\"quote\":\"| 营业收入 | 4,826,319,450.28 | 4,350,000,000.00 |\",\"section\":\"合并利润表\"},{\"label\":\"营业成本\",\"role\":\"cost\",\"value_text\":\"3,306,000,000.00\",\"unit\":\"元\",\"quote\":\"| 营业成本 | 3,619,739,587.71 | 3,306,000,000.00 |\",\"section\":\"合并利润表\"},{\"label\":\"净利润\",\"role\":\"net_profit\",\"value_text\":\"320,000,000.00\",\"unit\":\"元\",\"quote\":\"| 净利润 | 350,080,000.00 | 320,000,000.00 |\",\"section\":\"合并利润表\"},{\"label\":\"归属于母公司股东的净利润\",\"role\":\"net_profit_parent\",\"value_text\":\"308,000,000.00\",\"unit\":\"元\",\"quote\":\"| 归属于母公司股东的净利润 | 336,500,000.00 | 308,000,000.00 |\",\"section\":\"合并利润表\"},{\"label\":\"销售商品、提供劳务收到的现金\",\"role\":\"cash_from_sales\",\"value_text\":\"4,190,000,000.00\",\"unit\":\"元\",\"quote\":\"| 销售商品、提供劳务收到的现金 | 4,210,500,000.00 | 4,190,000,000.00 |\",\"section\":\"合并现金流量表\"},{\"label\":\"经营活动产生的现金流量净额\",\"role\":\"ocf\",\"value_text\":\"310,000,000.00\",\"unit\":\"元\",\"quote\":\"| 经营活动产生的现金流量净额 | 142,309,600.00 | 310,000,000.00 |\",\"section\":\"合并现金流量表\"},{\"label\":\"投资活动产生的现金流量净额\",\"role\":\"icf\",\"value_text\":\"-180,000,000.00\",\"unit\":\"元\",\"quote\":\"| 投资活动产生的现金流量净额 | -215,000,000.00 | -180,000,000.00 |\",\"section\":\"合并现金流量表\"},{\"label\":\"筹资活动产生的现金流量净额\",\"role\":\"fcf\",\"value_text\":\"-45,000,000.00\",\"unit\":\"元\",\"quote\":\"| 筹资活动产生的现金流量净额 | 196,000,000.00 | -45,000,000.00 |\",\"section\":\"合并现金流量表\"},{\"label\":\"现金及现金等价物净增加额\",\"role\":\"net_increase\",\"value_text\":\"85,000,000.00\",\"unit\":\"元\",\"quote\":\"| 现金及现金等价物净增加额 | 123,309,600.00 | 85,000,000.00 |\",\"section\":\"合并现金流量表\"},{\"label\":\"期初现金及现金等价物余额\",\"role\":\"cash_begin\",\"value_text\":\"777,110,500.00\",\"unit\":\"元\",\"quote\":\"| 期初现金及现金等价物余额 | 862,110,500.00 | 777,110,500.00 |\",\"section\":\"合并现金流量表\"},{\"label\":\"期末现金及现金等价物余额\",\"role\":\"cash_end\",\"value_text\":\"862,110,500.00\",\"unit\":\"元\",\"quote\":\"| 期末现金及现金等价物余额 | 985,420,100.00 | 862,110,500.00 |\",\"section\":\"合并现金流量表\"}]}",
+          "reasoning_content": "",
+          "parsed_json": {
+            "schema_version": "1.0",
+            "company": "恒信供应链",
+            "period_label": "2024年报",
+            "period_end": "2024-12-31",
+            "unit": "三张正式表单位",
+            "source": "财报原文-合并报表2024年报列",
+            "facts": [
+              {
+                "label": "货币资金",
+                "role": "cash",
+                "value_text": "862,110,500.00",
+                "unit": "元",
+                "quote": "| 货币资金 | 985,420,100.00 | 862,110,500.00 |",
+                "section": "合并资产负债表"
+              },
+              {
+                "label": "应收账款",
+                "role": "accounts_receivable",
+                "value_text": "980,000,000.00",
+                "unit": "元",
+                "quote": "| 应收账款 | 1,420,600,000.00 | 980,000,000.00 |",
+                "section": "合并资产负债表"
+              },
+              {
+                "label": "存货",
+                "role": "inventory",
+                "value_text": "540,200,000.00",
+                "unit": "元",
+                "quote": "| 存货 | 610,300,000.00 | 540,200,000.00 |",
+                "section": "合并资产负债表"
+              },
+              {
+                "label": "流动资产合计",
+                "role": "current_assets",
+                "value_text": "2,620,000,000.00",
+                "unit": "元",
+                "quote": "| 流动资产合计 | 3,250,000,000.00 | 2,620,000,000.00 |",
+                "section": "合并资产负债表"
+              },
+              {
+                "label": "商誉",
+                "role": "goodwill",
+                "value_text": "320,000,000.00",
+                "unit": "元",
+                "quote": "| 商誉 | 320,000,000.00 | 320,000,000.00 |",
+                "section": "合并资产负债表"
+              },
+              {
+                "label": "资产总计",
+                "role": "total_assets",
+                "value_text": "6,120,300,150.25",
+                "unit": "元",
+                "quote": "| 资产总计 | 6,840,500,250.50 | 6,120,300,150.25 |",
+                "section": "合并资产负债表"
+              },
+              {
+                "label": "流动负债合计",
+                "role": "current_liabilities",
+                "value_text": "1,890,000,000.00",
+                "unit": "元",
+                "quote": "| 流动负债合计 | 2,180,000,000.00 | 1,890,000,000.00 |",
+                "section": "合并资产负债表"
+              },
+              {
+                "label": "负债合计",
+                "role": "total_liabilities",
+                "value_text": "3,220,300,150.25",
+                "unit": "元",
+                "quote": "| 负债合计 | 3,740,500,250.50 | 3,220,300,150.25 |",
+                "section": "合并资产负债表"
+              },
+              {
+                "label": "所有者权益合计",
+                "role": "total_equity",
+                "value_text": "2,900,000,000.00",
+                "unit": "元",
+                "quote": "| 所有者权益合计 | 3,100,000,000.00 | 2,900,000,000.00 |",
+                "section": "合并资产负债表"
+              },
+              {
+                "label": "营业收入",
+                "role": "revenue",
+                "value_text": "4,350,000,000.00",
+                "unit": "元",
+                "quote": "| 营业收入 | 4,826,319,450.28 | 4,350,000,000.00 |",
+                "section": "合并利润表"
+              },
+              {
+                "label": "营业成本",
+                "role": "cost",
+                "value_text": "3,306,000,000.00",
+                "unit": "元",
+                "quote": "| 营业成本 | 3,619,739,587.71 | 3,306,000,000.00 |",
+                "section": "合并利润表"
+              },
+              {
+                "label": "净利润",
+                "role": "net_profit",
+                "value_text": "320,000,000.00",
+                "unit": "元",
+                "quote": "| 净利润 | 350,080,000.00 | 320,000,000.00 |",
+                "section": "合并利润表"
+              },
+              {
+                "label": "归属于母公司股东的净利润",
+                "role": "net_profit_parent",
+                "value_text": "308,000,000.00",
+                "unit": "元",
+                "quote": "| 归属于母公司股东的净利润 | 336,500,000.00 | 308,000,000.00 |",
+                "section": "合并利润表"
+              },
+              {
+                "label": "销售商品、提供劳务收到的现金",
+                "role": "cash_from_sales",
+                "value_text": "4,190,000,000.00",
+                "unit": "元",
+                "quote": "| 销售商品、提供劳务收到的现金 | 4,210,500,000.00 | 4,190,000,000.00 |",
+                "section": "合并现金流量表"
+              },
+              {
+                "label": "经营活动产生的现金流量净额",
+                "role": "ocf",
+                "value_text": "310,000,000.00",
+                "unit": "元",
+                "quote": "| 经营活动产生的现金流量净额 | 142,309,600.00 | 310,000,000.00 |",
+                "section": "合并现金流量表"
+              },
+              {
+                "label": "投资活动产生的现金流量净额",
+                "role": "icf",
+                "value_text": "-180,000,000.00",
+                "unit": "元",
+                "quote": "| 投资活动产生的现金流量净额 | -215,000,000.00 | -180,000,000.00 |",
+                "section": "合并现金流量表"
+              },
+              {
+                "label": "筹资活动产生的现金流量净额",
+                "role": "fcf",
+                "value_text": "-45,000,000.00",
+                "unit": "元",
+                "quote": "| 筹资活动产生的现金流量净额 | 196,000,000.00 | -45,000,000.00 |",
+                "section": "合并现金流量表"
+              },
+              {
+                "label": "现金及现金等价物净增加额",
+                "role": "net_increase",
+                "value_text": "85,000,000.00",
+                "unit": "元",
+                "quote": "| 现金及现金等价物净增加额 | 123,309,600.00 | 85,000,000.00 |",
+                "section": "合并现金流量表"
+              },
+              {
+                "label": "期初现金及现金等价物余额",
+                "role": "cash_begin",
+                "value_text": "777,110,500.00",
+                "unit": "元",
+                "quote": "| 期初现金及现金等价物余额 | 862,110,500.00 | 777,110,500.00 |",
+                "section": "合并现金流量表"
+              },
+              {
+                "label": "期末现金及现金等价物余额",
+                "role": "cash_end",
+                "value_text": "862,110,500.00",
+                "unit": "元",
+                "quote": "| 期末现金及现金等价物余额 | 985,420,100.00 | 862,110,500.00 |",
+                "section": "合并现金流量表"
+              }
+            ]
+          },
+          "parse_error": null,
+          "elapsed_sec": 71.904,
+          "prompt_tokens": 2223,
+          "completion_tokens": 1770,
+          "tokens_per_sec": 27.09,
+          "finish_reason": "stop",
+          "model_name": "Spark-X2.6-4B-Q4_K_M",
+          "request_params": {
+            "thinking": "off",
+            "enable_thinking": false,
+            "reasoning_budget": 0,
+            "temperature": 0.0,
+            "max_tokens": 4096,
+            "seed": 42
+          }
+        },
+        "source_gate": {
+          "accepted_count": 20,
+          "rejected_count": 0,
+          "rejected": [],
+          "enforced": true
+        },
+        "facts_write": {
+          "script": "facts_write.py",
+          "exit_code": 0,
+          "ok": true,
+          "output": {
+            "ok": true,
+            "data": {
+              "written": true,
+              "path": "/Users/sheffett/Desktop/crossfoot-spark-skillhub/tmp_work/crossfoot_off/C10/facts/恒信供应链_2024年报.json",
+              "company": "恒信供应链",
+              "period_label": "2024年报",
+              "facts": 20,
+              "roles": [
+                "accounts_receivable",
+                "cash",
+                "cash_begin",
+                "cash_end",
+                "cash_from_sales",
+                "cost",
+                "current_assets",
+                "current_liabilities",
+                "fcf",
+                "goodwill",
+                "icf",
+                "inventory",
+                "net_increase",
+                "net_profit",
+                "net_profit_parent",
+                "ocf",
+                "revenue",
+                "total_assets",
+                "total_equity",
+                "total_liabilities"
+              ],
+              "missing_key_roles": null,
+              "warnings": null,
+              "next": "两期都已入库后运行 verify_statements.py 做勾稽+两期信号核验"
+            }
+          },
+          "stderr": null
+        }
+      },
+      "2025年报": {
+        "period_label": "2025年报",
+        "period_end": "2025-12-31",
+        "spark_response": {
+          "ok": true,
+          "raw_content": "{\"schema_version\":\"1.0\",\"company\":\"恒信供应链\",\"period_label\":\"2025年报\",\"period_end\":\"2025-12-31\",\"unit\":\"三张正式表单位\",\"source\":\"2025年年度财务报告摘录\",\"facts\":[{\"label\":\"货币资金\",\"role\":\"cash\",\"value_text\":\"985,420,100.00\",\"unit\":\"元\",\"quote\":\"| 货币资金 | 985,420,100.00 | 862,110,500.00 |\",\"section\":\"合并资产负债表\",\"disclosed_yoy\":\"\"},{\"label\":\"应收账款\",\"role\":\"accounts_receivable\",\"value_text\":\"1,420,600,000.00\",\"unit\":\"元\",\"quote\":\"| 应收账款 | 1,420,600,000.00 | 980,000,000.00 |\",\"section\":\"合并资产负债表\",\"disclosed_yoy\":\"\"},{\"label\":\"存货\",\"role\":\"inventory\",\"value_text\":\"610,300,000.00\",\"unit\":\"元\",\"quote\":\"| 存货 | 610,300,000.00 | 540,200,000.00 |\",\"section\":\"合并资产负债表\",\"disclosed_yoy\":\"\"},{\"label\":\"流动资产合计\",\"role\":\"current_assets\",\"value_text\":\"3,250,000,000.00\",\"unit\":\"元\",\"quote\":\"| 流动资产合计 | 3,250,000,000.00 | 2,620,000,000.00 |\",\"section\":\"合并资产负债表\",\"disclosed_yoy\":\"\"},{\"label\":\"商誉\",\"role\":\"goodwill\",\"value_text\":\"320,000,000.00\",\"unit\":\"元\",\"quote\":\"| 商誉 | 320,000,000.00 | 320,000,000.00 |\",\"section\":\"合并资产负债表\",\"disclosed_yoy\":\"\"},{\"label\":\"资产总计\",\"role\":\"total_assets\",\"value_text\":\"6,840,500,250.50\",\"unit\":\"元\",\"quote\":\"| 资产总计 | 6,840,500,250.50 | 6,120,300,150.25 |\",\"section\":\"合并资产负债表\",\"disclosed_yoy\":\"\"},{\"label\":\"流动负债合计\",\"role\":\"current_liabilities\",\"value_text\":\"2,180,000,000.00\",\"unit\":\"元\",\"quote\":\"| 流动负债合计 | 2,180,000,000.00 | 1,890,000,000.00 |\",\"section\":\"合并资产负债表\",\"disclosed_yoy\":\"\"},{\"label\":\"负债合计\",\"role\":\"total_liabilities\",\"value_text\":\"3,740,500,250.50\",\"unit\":\"元\",\"quote\":\"| 负债合计 | 3,740,500,250.50 | 3,220,300,150.25 |\",\"section\":\"合并资产负债表\",\"disclosed_yoy\":\"\"},{\"label\":\"所有者权益合计\",\"role\":\"total_equity\",\"value_text\":\"3,100,000,000.00\",\"unit\":\"元\",\"quote\":\"| 所有者权益合计 | 3,100,000,000.00 | 2,900,000,000.00 |\",\"section\":\"合并资产负债表\",\"disclosed_yoy\":\"\"},{\"label\":\"营业收入\",\"role\":\"revenue\",\"value_text\":\"4,826,319,450.28\",\"unit\":\"元\",\"quote\":\"| 营业收入 | 4,826,319,450.28 | 4,350,000,000.00 |\",\"section\":\"合并利润表\",\"disclosed_yoy\":\"16.80%\"},{\"label\":\"营业成本\",\"role\":\"cost\",\"value_text\":\"3,619,739,587.71\",\"unit\":\"元\",\"quote\":\"| 营业成本 | 3,619,739,587.71 | 3,306,000,000.00 |\",\"section\":\"合并利润表\",\"disclosed_yoy\":\"\"},{\"label\":\"净利润\",\"role\":\"net_profit\",\"value_text\":\"350,080,000.00\",\"unit\":\"元\",\"quote\":\"| 净利润 | 350,080,000.00 | 320,000,000.00 |\",\"section\":\"合并利润表\",\"disclosed_yoy\":\"16.80%\"},{\"label\":\"归属于母公司股东的净利润\",\"role\":\"net_profit_parent\",\"value_text\":\"336,500,000.00\",\"unit\":\"元\",\"quote\":\"| 归属于母公司股东的净利润 | 336,500,000.00 | 308,000,000.00 |\",\"section\":\"合并利润表\",\"disclosed_yoy\":\"\"},{\"label\":\"销售商品、提供劳务收到的现金\",\"role\":\"cash_from_sales\",\"value_text\":\"4,210,500,000.00\",\"unit\":\"元\",\"quote\":\"| 销售商品、提供劳务收到的现金 | 4,210,500,000.00 | 4,190,000,000.00 |\",\"section\":\"合并现金流量表\",\"disclosed_yoy\":\"\"},{\"label\":\"经营活动产生的现金流量净额\",\"role\":\"ocf\",\"value_text\":\"142,309,600.00\",\"unit\":\"元\",\"quote\":\"| 经营活动产生的现金流量净额 | 142,309,600.00 | 310,000,000.00 |\",\"section\":\"合并现金流量表\",\"disclosed_yoy\":\"\"},{\"label\":\"投资活动产生的现金流量净额\",\"role\":\"icf\",\"value_text\":\"-215,000,000.00\",\"unit\":\"元\",\"quote\":\"| 投资活动产生的现金流量净额 | -215,000,000.00 | -180,000,000.00 |\",\"section\":\"合并现金流量表\",\"disclosed_yoy\":\"\"},{\"label\":\"筹资活动产生的现金流量净额\",\"role\":\"fcf\",\"value_text\":\"196,000,000.00\",\"unit\":\"元\",\"quote\":\"| 筹资活动产生的现金流量净额 | 196,000,000.00 | -45,000,000.00 |\",\"section\":\"合并现金流量表\",\"disclosed_yoy\":\"\"},{\"label\":\"现金及现金等价物净增加额\",\"role\":\"net_increase\",\"value_text\":\"123,309,600.00\",\"unit\":\"元\",\"quote\":\"| 现金及现金等价物净增加额 | 123,309,600.00 | 85,000,000.00 |\",\"section\":\"合并现金流量表\",\"disclosed_yoy\":\"\"},{\"label\":\"期初现金及现金等价物余额\",\"role\":\"cash_begin\",\"value_text\":\"862,110,500.00\",\"unit\":\"元\",\"quote\":\"| 期初现金及现金等价物余额 | 862,110,500.00 | 777,110,500.00 |\",\"section\":\"合并现金流量表\",\"disclosed_yoy\":\"\"},{\"label\":\"期末现金及现金等价物余额\",\"role\":\"cash_end\",\"value_text\":\"985,420,100.00\",\"unit\":\"元\",\"quote\":\"| 期末现金及现金等价物余额 | 985,420,100.00 | 862,110,500.00 |\",\"section\":\"合并现金流量表\",\"disclosed_yoy\":\"\"}]}",
+          "reasoning_content": "",
+          "parsed_json": {
+            "schema_version": "1.0",
+            "company": "恒信供应链",
+            "period_label": "2025年报",
+            "period_end": "2025-12-31",
+            "unit": "三张正式表单位",
+            "source": "2025年年度财务报告摘录",
+            "facts": [
+              {
+                "label": "货币资金",
+                "role": "cash",
+                "value_text": "985,420,100.00",
+                "unit": "元",
+                "quote": "| 货币资金 | 985,420,100.00 | 862,110,500.00 |",
+                "section": "合并资产负债表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "应收账款",
+                "role": "accounts_receivable",
+                "value_text": "1,420,600,000.00",
+                "unit": "元",
+                "quote": "| 应收账款 | 1,420,600,000.00 | 980,000,000.00 |",
+                "section": "合并资产负债表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "存货",
+                "role": "inventory",
+                "value_text": "610,300,000.00",
+                "unit": "元",
+                "quote": "| 存货 | 610,300,000.00 | 540,200,000.00 |",
+                "section": "合并资产负债表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "流动资产合计",
+                "role": "current_assets",
+                "value_text": "3,250,000,000.00",
+                "unit": "元",
+                "quote": "| 流动资产合计 | 3,250,000,000.00 | 2,620,000,000.00 |",
+                "section": "合并资产负债表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "商誉",
+                "role": "goodwill",
+                "value_text": "320,000,000.00",
+                "unit": "元",
+                "quote": "| 商誉 | 320,000,000.00 | 320,000,000.00 |",
+                "section": "合并资产负债表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "资产总计",
+                "role": "total_assets",
+                "value_text": "6,840,500,250.50",
+                "unit": "元",
+                "quote": "| 资产总计 | 6,840,500,250.50 | 6,120,300,150.25 |",
+                "section": "合并资产负债表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "流动负债合计",
+                "role": "current_liabilities",
+                "value_text": "2,180,000,000.00",
+                "unit": "元",
+                "quote": "| 流动负债合计 | 2,180,000,000.00 | 1,890,000,000.00 |",
+                "section": "合并资产负债表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "负债合计",
+                "role": "total_liabilities",
+                "value_text": "3,740,500,250.50",
+                "unit": "元",
+                "quote": "| 负债合计 | 3,740,500,250.50 | 3,220,300,150.25 |",
+                "section": "合并资产负债表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "所有者权益合计",
+                "role": "total_equity",
+                "value_text": "3,100,000,000.00",
+                "unit": "元",
+                "quote": "| 所有者权益合计 | 3,100,000,000.00 | 2,900,000,000.00 |",
+                "section": "合并资产负债表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "营业收入",
+                "role": "revenue",
+                "value_text": "4,826,319,450.28",
+                "unit": "元",
+                "quote": "| 营业收入 | 4,826,319,450.28 | 4,350,000,000.00 |",
+                "section": "合并利润表",
+                "disclosed_yoy": "16.80%"
+              },
+              {
+                "label": "营业成本",
+                "role": "cost",
+                "value_text": "3,619,739,587.71",
+                "unit": "元",
+                "quote": "| 营业成本 | 3,619,739,587.71 | 3,306,000,000.00 |",
+                "section": "合并利润表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "净利润",
+                "role": "net_profit",
+                "value_text": "350,080,000.00",
+                "unit": "元",
+                "quote": "| 净利润 | 350,080,000.00 | 320,000,000.00 |",
+                "section": "合并利润表",
+                "disclosed_yoy": "16.80%"
+              },
+              {
+                "label": "归属于母公司股东的净利润",
+                "role": "net_profit_parent",
+                "value_text": "336,500,000.00",
+                "unit": "元",
+                "quote": "| 归属于母公司股东的净利润 | 336,500,000.00 | 308,000,000.00 |",
+                "section": "合并利润表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "销售商品、提供劳务收到的现金",
+                "role": "cash_from_sales",
+                "value_text": "4,210,500,000.00",
+                "unit": "元",
+                "quote": "| 销售商品、提供劳务收到的现金 | 4,210,500,000.00 | 4,190,000,000.00 |",
+                "section": "合并现金流量表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "经营活动产生的现金流量净额",
+                "role": "ocf",
+                "value_text": "142,309,600.00",
+                "unit": "元",
+                "quote": "| 经营活动产生的现金流量净额 | 142,309,600.00 | 310,000,000.00 |",
+                "section": "合并现金流量表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "投资活动产生的现金流量净额",
+                "role": "icf",
+                "value_text": "-215,000,000.00",
+                "unit": "元",
+                "quote": "| 投资活动产生的现金流量净额 | -215,000,000.00 | -180,000,000.00 |",
+                "section": "合并现金流量表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "筹资活动产生的现金流量净额",
+                "role": "fcf",
+                "value_text": "196,000,000.00",
+                "unit": "元",
+                "quote": "| 筹资活动产生的现金流量净额 | 196,000,000.00 | -45,000,000.00 |",
+                "section": "合并现金流量表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "现金及现金等价物净增加额",
+                "role": "net_increase",
+                "value_text": "123,309,600.00",
+                "unit": "元",
+                "quote": "| 现金及现金等价物净增加额 | 123,309,600.00 | 85,000,000.00 |",
+                "section": "合并现金流量表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "期初现金及现金等价物余额",
+                "role": "cash_begin",
+                "value_text": "862,110,500.00",
+                "unit": "元",
+                "quote": "| 期初现金及现金等价物余额 | 862,110,500.00 | 777,110,500.00 |",
+                "section": "合并现金流量表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "期末现金及现金等价物余额",
+                "role": "cash_end",
+                "value_text": "985,420,100.00",
+                "unit": "元",
+                "quote": "| 期末现金及现金等价物余额 | 985,420,100.00 | 862,110,500.00 |",
+                "section": "合并现金流量表",
+                "disclosed_yoy": ""
+              }
+            ]
+          },
+          "parse_error": null,
+          "elapsed_sec": 82.045,
+          "prompt_tokens": 2361,
+          "completion_tokens": 1903,
+          "tokens_per_sec": 25.35,
+          "finish_reason": "stop",
+          "model_name": "Spark-X2.6-4B-Q4_K_M",
+          "request_params": {
+            "thinking": "off",
+            "enable_thinking": false,
+            "reasoning_budget": 0,
+            "temperature": 0.0,
+            "max_tokens": 4096,
+            "seed": 42
+          }
+        },
+        "source_gate": {
+          "accepted_count": 20,
+          "rejected_count": 0,
+          "rejected": [],
+          "enforced": true
+        },
+        "facts_write": {
+          "script": "facts_write.py",
+          "exit_code": 0,
+          "ok": true,
+          "output": {
+            "ok": true,
+            "data": {
+              "written": true,
+              "path": "/Users/sheffett/Desktop/crossfoot-spark-skillhub/tmp_work/crossfoot_off/C10/facts/恒信供应链_2025年报.json",
+              "company": "恒信供应链",
+              "period_label": "2025年报",
+              "facts": 20,
+              "roles": [
+                "accounts_receivable",
+                "cash",
+                "cash_begin",
+                "cash_end",
+                "cash_from_sales",
+                "cost",
+                "current_assets",
+                "current_liabilities",
+                "fcf",
+                "goodwill",
+                "icf",
+                "inventory",
+                "net_increase",
+                "net_profit",
+                "net_profit_parent",
+                "ocf",
+                "revenue",
+                "total_assets",
+                "total_equity",
+                "total_liabilities"
+              ],
+              "missing_key_roles": null,
+              "warnings": null,
+              "next": "两期都已入库后运行 verify_statements.py 做勾稽+两期信号核验"
+            }
+          },
+          "stderr": null
+        }
+      }
+    },
+    "round2_self_verify": [],
+    "verify_round1": {
+      "script": "verify_statements.py",
+      "exit_code": 0,
+      "ok": true,
+      "output": {
+        "ok": true,
+        "data": {
+          "saved_to": "/Users/sheffett/Desktop/crossfoot-spark-skillhub/tmp_work/crossfoot_off/C10/checks/latest.json",
+          "company": "恒信供应链",
+          "periods": {
+            "current": "2025年报",
+            "previous": "2024年报"
+          },
+          "counts": {
+            "break": 0,
+            "high": 3,
+            "medium": 1,
+            "info": 0
+          },
+          "verdict": "RISK 无勾稽破断，但存在高风险信号，逐条核对证据与解释",
+          "ratios": {
+            "current": {
+              "debt_ratio": "54.68",
+              "current_ratio": "1.49",
+              "gross_margin": "25.00",
+              "net_margin": "7.25",
+              "roe": "11.29",
+              "ocf_np": "0.41",
+              "cash_rev": "0.87"
+            },
+            "previous": {
+              "debt_ratio": "52.62",
+              "current_ratio": "1.39",
+              "gross_margin": "24.00",
+              "net_margin": "7.36",
+              "roe": "11.03",
+              "ocf_np": "0.97",
+              "cash_rev": "0.96"
+            }
+          },
+          "findings": [
+            {
+              "id": "F_002",
+              "check": "ar_gt_rev",
+              "severity": "high",
+              "title": "应收增速远超营收增速",
+              "detail": "应收增速 44.96% vs 营收增速 10.95%（高 34.01pp）",
+              "evidence": [
+                "[f_002] 合并资产负债表｜应收账款：| 应收账款 | 1,420,600,000.00 | 980,000,000.00 |",
+                "[f_002] 合并资产负债表｜应收账款：| 应收账款 | 1,420,600,000.00 | 980,000,000.00 |",
+                "[f_010] 合并利润表｜营业收入：| 营业收入 | 4,826,319,450.28 | 4,350,000,000.00 |",
+                "[f_010] 合并利润表｜营业收入：| 营业收入 | 4,826,319,450.28 | 4,350,000,000.00 |"
+              ],
+              "period": "2025年报"
+            },
+            {
+              "id": "F_003",
+              "check": "yoy_disclosed_mismatch",
+              "severity": "high",
+              "title": "披露增速与两期数据推算不一致",
+              "detail": "披露：营业收入 同比 16.80%；按两期数字推算：10.95%（差 5.85pp）",
+              "evidence": [
+                "[f_010] 合并利润表｜营业收入：| 营业收入 | 4,826,319,450.28 | 4,350,000,000.00 |",
+                "[f_010] 合并利润表｜营业收入：| 营业收入 | 4,826,319,450.28 | 4,350,000,000.00 |"
+              ],
+              "period": "2025年报"
+            },
+            {
+              "id": "F_004",
+              "check": "yoy_disclosed_mismatch",
+              "severity": "high",
+              "title": "披露增速与两期数据推算不一致",
+              "detail": "披露：净利润 同比 16.80%；按两期数字推算：9.40%（差 7.40pp）",
+              "evidence": [
+                "[f_012] 合并利润表｜净利润：| 净利润 | 350,080,000.00 | 320,000,000.00 |",
+                "[f_012] 合并利润表｜净利润：| 净利润 | 350,080,000.00 | 320,000,000.00 |"
+              ],
+              "period": "2025年报"
+            },
+            {
+              "id": "F_001",
+              "check": "ocf_np_low",
+              "severity": "medium",
+              "title": "净现比偏低",
+              "detail": "净现比 0.41（< 0.5）",
+              "evidence": [
+                "[f_015] 合并现金流量表｜经营活动产生的现金流量净额：| 经营活动产生的现金流量净额 | 142,309,600.00 | 310,000,000.00 |",
+                "[f_012] 合并利润表｜净利润：| 净利润 | 350,080,000.00 | 320,000,000.00 |"
+              ],
+              "period": "2025年报"
+            }
+          ],
+          "generated_at": "2026-11-27T10:15:30"
+        }
+      },
+      "stderr": null
+    },
+    "verify_final": {
+      "script": "verify_statements.py",
+      "exit_code": 0,
+      "ok": true,
+      "output": {
+        "ok": true,
+        "data": {
+          "saved_to": "/Users/sheffett/Desktop/crossfoot-spark-skillhub/tmp_work/crossfoot_off/C10/checks/latest.json",
+          "company": "恒信供应链",
+          "periods": {
+            "current": "2025年报",
+            "previous": "2024年报"
+          },
+          "counts": {
+            "break": 0,
+            "high": 3,
+            "medium": 1,
+            "info": 0
+          },
+          "verdict": "RISK 无勾稽破断，但存在高风险信号，逐条核对证据与解释",
+          "ratios": {
+            "current": {
+              "debt_ratio": "54.68",
+              "current_ratio": "1.49",
+              "gross_margin": "25.00",
+              "net_margin": "7.25",
+              "roe": "11.29",
+              "ocf_np": "0.41",
+              "cash_rev": "0.87"
+            },
+            "previous": {
+              "debt_ratio": "52.62",
+              "current_ratio": "1.39",
+              "gross_margin": "24.00",
+              "net_margin": "7.36",
+              "roe": "11.03",
+              "ocf_np": "0.97",
+              "cash_rev": "0.96"
+            }
+          },
+          "findings": [
+            {
+              "id": "F_002",
+              "check": "ar_gt_rev",
+              "severity": "high",
+              "title": "应收增速远超营收增速",
+              "detail": "应收增速 44.96% vs 营收增速 10.95%（高 34.01pp）",
+              "evidence": [
+                "[f_002] 合并资产负债表｜应收账款：| 应收账款 | 1,420,600,000.00 | 980,000,000.00 |",
+                "[f_002] 合并资产负债表｜应收账款：| 应收账款 | 1,420,600,000.00 | 980,000,000.00 |",
+                "[f_010] 合并利润表｜营业收入：| 营业收入 | 4,826,319,450.28 | 4,350,000,000.00 |",
+                "[f_010] 合并利润表｜营业收入：| 营业收入 | 4,826,319,450.28 | 4,350,000,000.00 |"
+              ],
+              "period": "2025年报"
+            },
+            {
+              "id": "F_003",
+              "check": "yoy_disclosed_mismatch",
+              "severity": "high",
+              "title": "披露增速与两期数据推算不一致",
+              "detail": "披露：营业收入 同比 16.80%；按两期数字推算：10.95%（差 5.85pp）",
+              "evidence": [
+                "[f_010] 合并利润表｜营业收入：| 营业收入 | 4,826,319,450.28 | 4,350,000,000.00 |",
+                "[f_010] 合并利润表｜营业收入：| 营业收入 | 4,826,319,450.28 | 4,350,000,000.00 |"
+              ],
+              "period": "2025年报"
+            },
+            {
+              "id": "F_004",
+              "check": "yoy_disclosed_mismatch",
+              "severity": "high",
+              "title": "披露增速与两期数据推算不一致",
+              "detail": "披露：净利润 同比 16.80%；按两期数字推算：9.40%（差 7.40pp）",
+              "evidence": [
+                "[f_012] 合并利润表｜净利润：| 净利润 | 350,080,000.00 | 320,000,000.00 |",
+                "[f_012] 合并利润表｜净利润：| 净利润 | 350,080,000.00 | 320,000,000.00 |"
+              ],
+              "period": "2025年报"
+            },
+            {
+              "id": "F_001",
+              "check": "ocf_np_low",
+              "severity": "medium",
+              "title": "净现比偏低",
+              "detail": "净现比 0.41（< 0.5）",
+              "evidence": [
+                "[f_015] 合并现金流量表｜经营活动产生的现金流量净额：| 经营活动产生的现金流量净额 | 142,309,600.00 | 310,000,000.00 |",
+                "[f_012] 合并利润表｜净利润：| 净利润 | 350,080,000.00 | 320,000,000.00 |"
+              ],
+              "period": "2025年报"
+            }
+          ],
+          "generated_at": "2026-11-27T10:15:30"
+        }
+      },
+      "stderr": null
+    },
+    "render_report": {
+      "script": "render_report.py",
+      "exit_code": 0,
+      "ok": true,
+      "output": {
+        "ok": true,
+        "data": {
+          "path": "/Users/sheffett/Desktop/crossfoot-spark-skillhub/tmp_work/crossfoot_off/C10/reports/crossfoot_恒信供应链_2025年报.html",
+          "verdict": "RISK 无勾稽破断，但存在高风险信号，逐条核对证据与解释"
+        }
+      },
+      "stderr": null
+    },
+    "check_delivery": {
+      "script": "check_delivery.py",
+      "exit_code": 0,
+      "ok": true,
+      "output": {
+        "ok": true,
+        "data": {
+          "checks": [
+            {
+              "check": "facts",
+              "ok": true,
+              "issues": null
+            },
+            {
+              "check": "result",
+              "ok": true,
+              "issues": null
+            },
+            {
+              "check": "report",
+              "ok": true,
+              "issues": null
+            }
+          ],
+          "verdict": "PASS 可以交付"
+        }
+      },
+      "stderr": null
+    },
+    "self_verify_outcome": "no_break_needed",
+    "total_elapsed_sec": 153.949,
+    "total_prompt_tokens": 4584,
+    "total_completion_tokens": 3673,
+    "final_facts": {
+      "2024年报": {
+        "schema_version": "1.0",
+        "company": "恒信供应链",
+        "period_label": "2024年报",
+        "period_end": "2024-12-31",
+        "unit": "元",
+        "source": "财报原文-合并报表2024年报列",
+        "facts": [
+          {
+            "label": "货币资金",
+            "role": "cash",
+            "value_text": "862,110,500.00",
+            "unit": "元",
+            "quote": "| 货币资金 | 985,420,100.00 | 862,110,500.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "应收账款",
+            "role": "accounts_receivable",
+            "value_text": "980,000,000.00",
+            "unit": "元",
+            "quote": "| 应收账款 | 1,420,600,000.00 | 980,000,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "存货",
+            "role": "inventory",
+            "value_text": "540,200,000.00",
+            "unit": "元",
+            "quote": "| 存货 | 610,300,000.00 | 540,200,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "流动资产合计",
+            "role": "current_assets",
+            "value_text": "2,620,000,000.00",
+            "unit": "元",
+            "quote": "| 流动资产合计 | 3,250,000,000.00 | 2,620,000,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "商誉",
+            "role": "goodwill",
+            "value_text": "320,000,000.00",
+            "unit": "元",
+            "quote": "| 商誉 | 320,000,000.00 | 320,000,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "资产总计",
+            "role": "total_assets",
+            "value_text": "6,120,300,150.25",
+            "unit": "元",
+            "quote": "| 资产总计 | 6,840,500,250.50 | 6,120,300,150.25 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "流动负债合计",
+            "role": "current_liabilities",
+            "value_text": "1,890,000,000.00",
+            "unit": "元",
+            "quote": "| 流动负债合计 | 2,180,000,000.00 | 1,890,000,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "负债合计",
+            "role": "total_liabilities",
+            "value_text": "3,220,300,150.25",
+            "unit": "元",
+            "quote": "| 负债合计 | 3,740,500,250.50 | 3,220,300,150.25 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "所有者权益合计",
+            "role": "total_equity",
+            "value_text": "2,900,000,000.00",
+            "unit": "元",
+            "quote": "| 所有者权益合计 | 3,100,000,000.00 | 2,900,000,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "营业收入",
+            "role": "revenue",
+            "value_text": "4,350,000,000.00",
+            "unit": "元",
+            "quote": "| 营业收入 | 4,826,319,450.28 | 4,350,000,000.00 |",
+            "section": "合并利润表"
+          },
+          {
+            "label": "营业成本",
+            "role": "cost",
+            "value_text": "3,306,000,000.00",
+            "unit": "元",
+            "quote": "| 营业成本 | 3,619,739,587.71 | 3,306,000,000.00 |",
+            "section": "合并利润表"
+          },
+          {
+            "label": "净利润",
+            "role": "net_profit",
+            "value_text": "320,000,000.00",
+            "unit": "元",
+            "quote": "| 净利润 | 350,080,000.00 | 320,000,000.00 |",
+            "section": "合并利润表"
+          },
+          {
+            "label": "归属于母公司股东的净利润",
+            "role": "net_profit_parent",
+            "value_text": "308,000,000.00",
+            "unit": "元",
+            "quote": "| 归属于母公司股东的净利润 | 336,500,000.00 | 308,000,000.00 |",
+            "section": "合并利润表"
+          },
+          {
+            "label": "销售商品、提供劳务收到的现金",
+            "role": "cash_from_sales",
+            "value_text": "4,190,000,000.00",
+            "unit": "元",
+            "quote": "| 销售商品、提供劳务收到的现金 | 4,210,500,000.00 | 4,190,000,000.00 |",
+            "section": "合并现金流量表"
+          },
+          {
+            "label": "经营活动产生的现金流量净额",
+            "role": "ocf",
+            "value_text": "310,000,000.00",
+            "unit": "元",
+            "quote": "| 经营活动产生的现金流量净额 | 142,309,600.00 | 310,000,000.00 |",
+            "section": "合并现金流量表"
+          },
+          {
+            "label": "投资活动产生的现金流量净额",
+            "role": "icf",
+            "value_text": "-180,000,000.00",
+            "unit": "元",
+            "quote": "| 投资活动产生的现金流量净额 | -215,000,000.00 | -180,000,000.00 |",
+            "section": "合并现金流量表"
+          },
+          {
+            "label": "筹资活动产生的现金流量净额",
+            "role": "fcf",
+            "value_text": "-45,000,000.00",
+            "unit": "元",
+            "quote": "| 筹资活动产生的现金流量净额 | 196,000,000.00 | -45,000,000.00 |",
+            "section": "合并现金流量表"
+          },
+          {
+            "label": "现金及现金等价物净增加额",
+            "role": "net_increase",
+            "value_text": "85,000,000.00",
+            "unit": "元",
+            "quote": "| 现金及现金等价物净增加额 | 123,309,600.00 | 85,000,000.00 |",
+            "section": "合并现金流量表"
+          },
+          {
+            "label": "期初现金及现金等价物余额",
+            "role": "cash_begin",
+            "value_text": "777,110,500.00",
+            "unit": "元",
+            "quote": "| 期初现金及现金等价物余额 | 862,110,500.00 | 777,110,500.00 |",
+            "section": "合并现金流量表"
+          },
+          {
+            "label": "期末现金及现金等价物余额",
+            "role": "cash_end",
+            "value_text": "862,110,500.00",
+            "unit": "元",
+            "quote": "| 期末现金及现金等价物余额 | 985,420,100.00 | 862,110,500.00 |",
+            "section": "合并现金流量表"
+          }
+        ]
+      },
+      "2025年报": {
+        "schema_version": "1.0",
+        "company": "恒信供应链",
+        "period_label": "2025年报",
+        "period_end": "2025-12-31",
+        "unit": "元",
+        "source": "2025年年度财务报告摘录",
+        "facts": [
+          {
+            "label": "货币资金",
+            "role": "cash",
+            "value_text": "985,420,100.00",
+            "unit": "元",
+            "quote": "| 货币资金 | 985,420,100.00 | 862,110,500.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "应收账款",
+            "role": "accounts_receivable",
+            "value_text": "1,420,600,000.00",
+            "unit": "元",
+            "quote": "| 应收账款 | 1,420,600,000.00 | 980,000,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "存货",
+            "role": "inventory",
+            "value_text": "610,300,000.00",
+            "unit": "元",
+            "quote": "| 存货 | 610,300,000.00 | 540,200,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "流动资产合计",
+            "role": "current_assets",
+            "value_text": "3,250,000,000.00",
+            "unit": "元",
+            "quote": "| 流动资产合计 | 3,250,000,000.00 | 2,620,000,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "商誉",
+            "role": "goodwill",
+            "value_text": "320,000,000.00",
+            "unit": "元",
+            "quote": "| 商誉 | 320,000,000.00 | 320,000,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "资产总计",
+            "role": "total_assets",
+            "value_text": "6,840,500,250.50",
+            "unit": "元",
+            "quote": "| 资产总计 | 6,840,500,250.50 | 6,120,300,150.25 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "流动负债合计",
+            "role": "current_liabilities",
+            "value_text": "2,180,000,000.00",
+            "unit": "元",
+            "quote": "| 流动负债合计 | 2,180,000,000.00 | 1,890,000,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "负债合计",
+            "role": "total_liabilities",
+            "value_text": "3,740,500,250.50",
+            "unit": "元",
+            "quote": "| 负债合计 | 3,740,500,250.50 | 3,220,300,150.25 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "所有者权益合计",
+            "role": "total_equity",
+            "value_text": "3,100,000,000.00",
+            "unit": "元",
+            "quote": "| 所有者权益合计 | 3,100,000,000.00 | 2,900,000,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "营业收入",
+            "role": "revenue",
+            "value_text": "4,826,319,450.28",
+            "unit": "元",
+            "quote": "| 营业收入 | 4,826,319,450.28 | 4,350,000,000.00 |",
+            "section": "合并利润表",
+            "disclosed_yoy": "16.80%"
+          },
+          {
+            "label": "营业成本",
+            "role": "cost",
+            "value_text": "3,619,739,587.71",
+            "unit": "元",
+            "quote": "| 营业成本 | 3,619,739,587.71 | 3,306,000,000.00 |",
+            "section": "合并利润表"
+          },
+          {
+            "label": "净利润",
+            "role": "net_profit",
+            "value_text": "350,080,000.00",
+            "unit": "元",
+            "quote": "| 净利润 | 350,080,000.00 | 320,000,000.00 |",
+            "section": "合并利润表",
+            "disclosed_yoy": "16.80%"
+          },
+          {
+            "label": "归属于母公司股东的净利润",
+            "role": "net_profit_parent",
+            "value_text": "336,500,000.00",
+            "unit": "元",
+            "quote": "| 归属于母公司股东的净利润 | 336,500,000.00 | 308,000,000.00 |",
+            "section": "合并利润表"
+          },
+          {
+            "label": "销售商品、提供劳务收到的现金",
+            "role": "cash_from_sales",
+            "value_text": "4,210,500,000.00",
+            "unit": "元",
+            "quote": "| 销售商品、提供劳务收到的现金 | 4,210,500,000.00 | 4,190,000,000.00 |",
+            "section": "合并现金流量表"
+          },
+          {
+            "label": "经营活动产生的现金流量净额",
+            "role": "ocf",
+            "value_text": "142,309,600.00",
+            "unit": "元",
+            "quote": "| 经营活动产生的现金流量净额 | 142,309,600.00 | 310,000,000.00 |",
+            "section": "合并现金流量表"
+          },
+          {
+            "label": "投资活动产生的现金流量净额",
+            "role": "icf",
+            "value_text": "-215,000,000.00",
+            "unit": "元",
+            "quote": "| 投资活动产生的现金流量净额 | -215,000,000.00 | -180,000,000.00 |",
+            "section": "合并现金流量表"
+          },
+          {
+            "label": "筹资活动产生的现金流量净额",
+            "role": "fcf",
+            "value_text": "196,000,000.00",
+            "unit": "元",
+            "quote": "| 筹资活动产生的现金流量净额 | 196,000,000.00 | -45,000,000.00 |",
+            "section": "合并现金流量表"
+          },
+          {
+            "label": "现金及现金等价物净增加额",
+            "role": "net_increase",
+            "value_text": "123,309,600.00",
+            "unit": "元",
+            "quote": "| 现金及现金等价物净增加额 | 123,309,600.00 | 85,000,000.00 |",
+            "section": "合并现金流量表"
+          },
+          {
+            "label": "期初现金及现金等价物余额",
+            "role": "cash_begin",
+            "value_text": "862,110,500.00",
+            "unit": "元",
+            "quote": "| 期初现金及现金等价物余额 | 862,110,500.00 | 777,110,500.00 |",
+            "section": "合并现金流量表"
+          },
+          {
+            "label": "期末现金及现金等价物余额",
+            "role": "cash_end",
+            "value_text": "985,420,100.00",
+            "unit": "元",
+            "quote": "| 期末现金及现金等价物余额 | 985,420,100.00 | 862,110,500.00 |",
+            "section": "合并现金流量表"
+          }
+        ]
+      }
+    }
+  },
+  "evaluation": {
+    "case_id": "C10",
+    "company": "恒信供应链",
+    "mode": "crossfoot",
+    "thinking": "off",
+    "total_gold_fields": 40,
+    "exact_yuan_matches": 40,
+    "field_accuracy_pct": 100.0,
+    "missing_fields": 0,
+    "wrong_value_or_unit": 0,
+    "hallucinated_extra_roles": 0,
+    "source_gate_rejections": 0,
+    "gold_verdict": "RISK",
+    "pred_verdict": "RISK",
+    "verdict_match": true,
+    "gold_checks": [
+      "ar_gt_rev",
+      "ocf_np_low",
+      "yoy_disclosed_mismatch"
+    ],
+    "pred_checks": [
+      "ar_gt_rev",
+      "ocf_np_low",
+      "yoy_disclosed_mismatch"
+    ],
+    "checks_exact_match": true,
+    "delivery_gate_pass": true,
+    "self_verify_outcome": "no_break_needed",
+    "elapsed_sec": 153.949,
+    "field_diffs": []
+  }
+}

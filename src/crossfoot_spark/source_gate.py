@@ -70,6 +70,28 @@ def quote_in_source(quote: str, source_text: str) -> bool:
     return len(q_nopipe) >= 4 and q_nopipe in src_nopipe
 
 
+_CURRENCY_PREFIX_RE = re.compile(r"^(?:RMB|CNY|HKD|USD|人民币)\s*", flags=re.IGNORECASE)
+_STMT_DEFAULT_SECTION = {
+    "bs": "合并资产负债表",
+    "is": "合并利润表",
+    "cf": "合并现金流量表",
+}
+
+
+def normalize_unit(unit: str) -> str:
+    """Normalize currency-prefixed unit labels (e.g. 'RMB 百万元' -> '百万元') ONLY when the
+    stripped unit is an exact supported key in global/crossfoot fin_numbers.UNIT_MULTIPLIERS.
+    Never invents or converts scale.
+    """
+    u = str(unit or "").strip()
+    if fin_numbers.unit_multiplier(u) is not None:
+        return u
+    stripped = _CURRENCY_PREFIX_RE.sub("", u).strip()
+    if stripped and fin_numbers.unit_multiplier(stripped) is not None:
+        return stripped
+    return u
+
+
 def filter_and_audit_draft(draft: dict[str, Any], source_text: str) -> dict[str, Any]:
     """Audit an LLM-produced facts_draft against BOTH:
     1. Source-document verbatim quote check (blocks fabricated quotes), and
@@ -79,8 +101,10 @@ def filter_and_audit_draft(draft: dict[str, Any], source_text: str) -> dict[str,
     """
     accepted: list[dict[str, Any]] = []
     rejected: list[dict[str, Any]] = []
+    normalizations: list[dict[str, Any]] = []
     seen_roles: set[str] = set()
-    default_unit = str(draft.get("unit") or "").strip()
+    default_unit_raw = str(draft.get("unit") or "").strip()
+    default_unit = normalize_unit(default_unit_raw)
 
     raw_facts = draft.get("facts") if isinstance(draft, dict) else []
     if not isinstance(raw_facts, list):
@@ -101,13 +125,14 @@ def filter_and_audit_draft(draft: dict[str, Any], source_text: str) -> dict[str,
         value_text = str(f.get("value_text") or "").strip()
         quote = str(f.get("quote") or "").strip()
         section = str(f.get("section") or "").strip()
-        unit = str(f.get("unit") or default_unit).strip()
+        unit_raw = str(f.get("unit") or default_unit_raw).strip()
+        unit = normalize_unit(unit_raw)
 
-        if not value_text or not quote or not section:
+        if not value_text or not quote:
             rejected.append({"index": idx, "role": role_n, "reason": "missing_required_fields", "item": f})
             continue
         if fin_numbers.unit_multiplier(unit) is None:
-            rejected.append({"index": idx, "role": role_n, "reason": f"unsupported_unit:{unit}", "item": f})
+            rejected.append({"index": idx, "role": role_n, "reason": f"unsupported_unit:{unit_raw}", "item": f})
             continue
         if fin_numbers.parse_amount(value_text) is None:
             rejected.append({"index": idx, "role": role_n, "reason": f"unparseable_number:{value_text}", "item": f})
@@ -118,6 +143,12 @@ def filter_and_audit_draft(draft: dict[str, Any], source_text: str) -> dict[str,
         if not quote_in_source(quote, source_text):
             rejected.append({"index": idx, "role": role_n, "reason": "quote_not_in_source_document", "item": f})
             continue
+
+        if unit != unit_raw:
+            normalizations.append({"role": role_n, "field": "unit", "from": unit_raw, "to": unit})
+        if not section:
+            section = _STMT_DEFAULT_SECTION[schema.ROLES[role_n][0]]
+            normalizations.append({"role": role_n, "field": "section", "from": "", "to": section})
 
         clean_item: dict[str, Any] = {
             "label": str(f.get("label") or schema.ROLES[role_n][1]).strip(),
@@ -156,6 +187,7 @@ def filter_and_audit_draft(draft: dict[str, Any], source_text: str) -> dict[str,
         "accepted_count": len(accepted),
         "rejected_count": len(rejected),
         "rejected": rejected,
+        "normalizations": normalizations,
     }
 
 

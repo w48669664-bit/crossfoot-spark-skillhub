@@ -305,3 +305,55 @@ def test_phase_c_confirms_true_source_break_without_tampering(tmp_path: Path):
     assert ev["verdict_match"] is True
     assert ev["checks_exact_match"] is True
     assert summarize_suite([ev])["confirmed_source_breaks"] == 1
+
+
+def test_v2_1_currency_prefix_unit_normalization_and_verified_section_fallback():
+    """v2.1 hardening: strip 'RMB ' currency prefix ONLY when suffix is a valid crossfoot unit,
+    and infer canonical section ONLY after quote_in_source and number_in_quote pass."""
+    source = "| Cash at end of year / 期末现金及现金等价物余额 | 920.00 | 760.00 |"
+    draft = {
+        "company": "华南跨境电商集团",
+        "period_label": "2025年报",
+        "period_end": "2025-12-31",
+        "unit": "RMB 百万元",
+        "facts": [
+            {
+                "label": "Cash at end of year / 期末现金及现金等价物余额",
+                "role": "cash_end",
+                "value_text": "920.00",
+                "unit": "RMB 百万元",
+                "quote": source,
+                # Deliberately omitted section to verify deterministic fallback
+            }
+        ],
+    }
+    res = filter_and_audit_draft(draft, source)
+    assert res["accepted_count"] == 1
+    assert res["rejected_count"] == 0
+    item = res["cleaned_draft"]["facts"][0]
+    assert item["unit"] == "百万元"
+    assert item["section"] == "合并现金流量表"
+    assert len(res["normalizations"]) == 2
+
+
+def test_v2_1_still_rejects_ungrounded_quote_even_with_missing_section():
+    """Verify section fallback NEVER weakens source-document verbatim provenance."""
+    source = "| 期末现金及现金等价物余额 | 920.00 | 760.00 |"
+    draft = {
+        "company": "测试公司",
+        "period_label": "2025年报",
+        "period_end": "2025-12-31",
+        "unit": "百万元",
+        "facts": [
+            {
+                "label": "期末现金及现金等价物余额",
+                "role": "cash_end",
+                "value_text": "999.00",
+                "unit": "百万元",
+                "quote": "| 期末现金及现金等价物余额 | 999.00 | 760.00 |",
+            }
+        ],
+    }
+    res = filter_and_audit_draft(draft, source)
+    assert res["accepted_count"] == 0
+    assert res["rejected"][0]["reason"] == "quote_not_in_source_document"

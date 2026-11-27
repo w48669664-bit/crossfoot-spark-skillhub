@@ -1,0 +1,255 @@
+{
+  "run_name": "crossfoot_v2_1_subset",
+  "generated_at": "2026-11-27T16:39:43",
+  "mode": "crossfoot",
+  "thinking": "off",
+  "enable_self_verify": true,
+  "skill_integrity": {
+    "ok": true,
+    "slug": "global/crossfoot",
+    "version": "1.0.1",
+    "versionId": 28995,
+    "fingerprint": "sha256:3bd26e3060da1f6aecf6b62edc8ca16c0dc55be713fa43dffb81310e678fcb6d",
+    "files_checked": 17,
+    "total_files": 17,
+    "mismatches": []
+  },
+  "summary": {
+    "cases": 3,
+    "total_gold_fields": 120,
+    "exact_yuan_matches": 100,
+    "overall_field_accuracy_pct": 83.33,
+    "hallucinated_extra_roles": 0,
+    "verdict_accuracy": "3/3",
+    "verdict_accuracy_pct": 100.0,
+    "checks_exact_match": "3/3",
+    "delivery_gate_pass": "3/3",
+    "self_corrected_breaks": 0,
+    "confirmed_source_breaks": 0,
+    "mean_elapsed_sec_per_case": 135.31
+  },
+  "cases": [
+    {
+      "case_id": "C01",
+      "company": "康泰精密制造",
+      "mode": "crossfoot",
+      "thinking": "off",
+      "total_gold_fields": 40,
+      "exact_yuan_matches": 40,
+      "field_accuracy_pct": 100.0,
+      "missing_fields": 0,
+      "wrong_value_or_unit": 0,
+      "hallucinated_extra_roles": 0,
+      "source_gate_rejections": 0,
+      "gold_verdict": "PASS",
+      "pred_verdict": "PASS",
+      "verdict_match": true,
+      "gold_checks": [
+        "cash_bridge"
+      ],
+      "pred_checks": [
+        "cash_bridge"
+      ],
+      "checks_exact_match": true,
+      "delivery_gate_pass": true,
+      "self_verify_outcome": "no_break_needed",
+      "elapsed_sec": 131.714,
+      "field_diffs": []
+    },
+    {
+      "case_id": "C05",
+      "company": "东海远洋航运",
+      "mode": "crossfoot",
+      "thinking": "off",
+      "total_gold_fields": 40,
+      "exact_yuan_matches": 40,
+      "field_accuracy_pct": 100.0,
+      "missing_fields": 0,
+      "wrong_value_or_unit": 0,
+      "hallucinated_extra_roles": 0,
+      "source_gate_rejections": 0,
+      "gold_verdict": "WATCH",
+      "pred_verdict": "WATCH",
+      "verdict_match": true,
+      "gold_checks": [
+        "gross_margin_shift"
+      ],
+      "pred_checks": [
+        "gross_margin_shift"
+      ],
+      "checks_exact_match": true,
+      "delivery_gate_pass": true,
+      "self_verify_outcome": "no_break_needed",
+      "elapsed_sec": 136.892,
+      "field_diffs": []
+    },
+    {
+      "case_id": "C09",
+      "company": "华南跨境电商集团",
+      "mode": "crossfoot",
+      "thinking": "off",
+      "total_gold_fields": 40,
+      "exact_yuan_matches": 20,
+      "field_accuracy_pct": 50.0,
+      "missing_fields": 20,
+      "wrong_value_or_unit": 0,
+      "hallucinated_extra_roles": 0,
+      "source_gate_rejections": 20,
+      "gold_verdict": "PASS",
+      "pred_verdict": "PASS",
+      "verdict_match": true,
+      "gold_checks": [
+        "cash_bridge"
+      ],
+      "pred_checks": [
+        "cash_bridge"
+      ],
+      "checks_exact_match": true,
+      "delivery_gate_pass": true,
+      "self_verify_outcome": "no_break_needed",
+      "elapsed_sec": 137.312,
+      "field_diffs": [
+        {
+          "period": "2025年报",
+          "role": "cash",
+          "kind": "missing",
+          "predicted": null,
+          "gold": "1,280.00 百万元"
+        },
+        {
+          "period": "2025年报",
+          "role": "accounts_receivable",
+          "kind": "missing",
+          "predicted": null,
+          "gold": "520.00 百万元"
+        },
+        {
+          "period": "2025年报",
+          "role": "inventory",
+          "kind": "missing",
+          "predicted": null,
+          "gold": "640.00 百万元"
+        },
+        {
+          "period": "2025年报",
+          "role": "current_assets",
+          "kind": "missing",
+          "predicted": null,
+          "gold": "2,650.00 百万元"
+        },
+        {
+          "period": "2025年报",
+          "role": "goodwill",
+          "kind": "missing",
+          "predicted": null,
+          "gold": "180.00 百万元"
+        },
+        {
+          "period": "2025年报",
+          "role": "total_assets",
+          "kind": "missing",
+          "predicted": null,
+          "gold": "5,400.00 百万元"
+        },
+        {
+          "period": "2025年报",
+          "role": "current_liabilities",
+          "kind": "missing",
+          "predicted": null,
+          "gold": "1,420.00 百万元"
+        },
+        {
+          "period": "2025年报",
+          "role": "total_liabilities",
+          "kind": "missing",
+          "predicted": null,
+          "gold": "2,300.00 百万元"
+        },
+        {
+          "period": "2025年报",
+          "role": "total_equity",
+          "kind": "missing",
+          "predicted": null,
+          "gold": "3,100.00 百万元"
+        },
+        {
+          "period": "2025年报",
+          "role": "revenue",
+          "kind": "missing",
+          "predicted": null,
+          "gold": "4,200.00 百万元"
+        },
+        {
+          "period": "2025年报",
+          "role": "cost",
+          "kind": "missing",
+          "predicted": null,
+          "gold": "2,688.00 百万元"
+        },
+        {
+          "period": "2025年报",
+          "role": "net_profit",
+          "kind": "missing",
+          "predicted": null,
+          "gold": "460.00 百万元"
+        },
+        {
+          "period": "2025年报",
+          "role": "net_profit_parent",
+          "kind": "missing",
+          "predicted": null,
+          "gold": "438.00 百万元"
+        },
+        {
+          "period": "2025年报",
+          "role": "cash_from_sales",
+          "kind": "missing",
+          "predicted": null,
+          "gold": "4,310.00 百万元"
+        },
+        {
+          "period": "2025年报",
+          "role": "ocf",
+          "kind": "missing",
+          "predicted": null,
+          "gold": "510.00 百万元"
+        },
+        {
+          "period": "2025年报",
+          "role": "icf",
+          "kind": "missing",
+          "predicted": null,
+          "gold": "(230.00) 百万元"
+        },
+        {
+          "period": "2025年报",
+          "role": "fcf",
+          "kind": "missing",
+          "predicted": null,
+          "gold": "(120.00) 百万元"
+        },
+        {
+          "period": "2025年报",
+          "role": "net_increase",
+          "kind": "missing",
+          "predicted": null,
+          "gold": "160.00 百万元"
+        },
+        {
+          "period": "2025年报",
+          "role": "cash_begin",
+          "kind": "missing",
+          "predicted": null,
+          "gold": "760.00 百万元"
+        },
+        {
+          "period": "2025年报",
+          "role": "cash_end",
+          "kind": "missing",
+          "predicted": null,
+          "gold": "920.00 百万元"
+        }
+      ]
+    }
+  ]
+}

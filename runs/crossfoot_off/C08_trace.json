@@ -1,0 +1,1016 @@
+{
+  "trace": {
+    "case_id": "C08",
+    "company": "碧水环境工程",
+    "mode": "crossfoot",
+    "thinking": "off",
+    "enable_self_verify": true,
+    "round1": {
+      "2024年报": {
+        "period_label": "2024年报",
+        "period_end": "2024-12-31",
+        "spark_response": {
+          "ok": true,
+          "raw_content": "{\"schema_version\":\"1.0\",\"company\":\"碧水环境工程\",\"period_label\":\"2024年报\",\"period_end\":\"2024-12-31\",\"unit\":\"三张正式表单位\",\"source\":\"财报原文合并报表\",\"facts\":[{\"label\":\"货币资金\",\"role\":\"cash\",\"value_text\":\"26,000.00\",\"unit\":\"万元\",\"quote\":\"| 货币资金 | 32,000.00 | 26,000.00 |\",\"section\":\"合并资产负债表\"},{\"label\":\"应收账款\",\"role\":\"accounts_receivable\",\"value_text\":\"24,000.00\",\"unit\":\"万元\",\"quote\":\"| 应收账款 | 25,000.00 | 24,000.00 |\",\"section\":\"合并资产负债表\"},{\"label\":\"存货\",\"role\":\"inventory\",\"value_text\":\"18,000.00\",\"unit\":\"万元\",\"quote\":\"| 存货 | 19,000.00 | 18,000.00 |\",\"section\":\"合并资产负债表\"},{\"label\":\"流动资产合计\",\"role\":\"current_assets\",\"value_text\":\"76,000.00\",\"unit\":\"万元\",\"quote\":\"| 流动资产合计 | 85,000.00 | 76,000.00 |\",\"section\":\"合并资产负债表\"},{\"label\":\"资产总计\",\"role\":\"total_assets\",\"value_text\":\"225,000.00\",\"unit\":\"万元\",\"quote\":\"| 资产总计 | 240,000.00 | 225,000.00 |\",\"section\":\"合并资产负债表\"},{\"label\":\"流动负债合计\",\"role\":\"current_liabilities\",\"value_text\":\"52,000.00\",\"unit\":\"万元\",\"quote\":\"| 流动负债合计 | 54,000.00 | 52,000.00 |\",\"section\":\"合并资产负债表\"},{\"label\":\"负债合计\",\"role\":\"total_liabilities\",\"value_text\":\"105,000.00\",\"unit\":\"万元\",\"quote\":\"| 负债合计 | 110,000.00 | 105,000.00 |\",\"section\":\"合并资产负债表\"},{\"label\":\"所有者权益合计\",\"role\":\"total_equity\",\"value_text\":\"120,000.00\",\"unit\":\"万元\",\"quote\":\"| 所有者权益合计 | 130,000.00 | 120,000.00 |\",\"section\":\"合并资产负债表\"},{\"label\":\"营业收入\",\"role\":\"revenue\",\"value_text\":\"150,000.00\",\"unit\":\"万元\",\"quote\":\"| 营业收入 | 160,000.00 | 150,000.00 |\",\"section\":\"合并利润表\"},{\"label\":\"营业成本\",\"role\":\"cost\",\"value_text\":\"102,000.00\",\"unit\":\"万元\",\"quote\":\"| 营业成本 | 123,200.00 | 102,000.00 |\",\"section\":\"合并利润表\"},{\"label\":\"净利润\",\"role\":\"net_profit\",\"value_text\":\"-4,500.00\",\"unit\":\"万元\",\"quote\":\"| 净利润 | 12,000.00 | -4,500.00 |\",\"section\":\"合并利润表\"},{\"label\":\"归属于母公司股东的净利润\",\"role\":\"net_profit_parent\",\"value_text\":\"-4,800.00\",\"unit\":\"万元\",\"quote\":\"| 归属于母公司股东的净利润 | 11,500.00 | -4,800.00 |\",\"section\":\"合并利润表\"},{\"label\":\"销售商品、提供劳务收到的现金\",\"role\":\"cash_from_sales\",\"value_text\":\"148,000.00\",\"unit\":\"万元\",\"quote\":\"| 销售商品、提供劳务收到的现金 | 164,000.00 | 148,000.00 |\",\"section\":\"合并现金流量表\"},{\"label\":\"经营活动产生的现金流量净额\",\"role\":\"ocf\",\"value_text\":\"9,000.00\",\"unit\":\"万元\",\"quote\":\"| 经营活动产生的现金流量净额 | 16,000.00 | 9,000.00 |\",\"section\":\"合并现金流量表\"},{\"label\":\"投资活动产生的现金流量净额\",\"role\":\"icf\",\"value_text\":\"-5,000.00\",\"unit\":\"万元\",\"quote\":\"| 投资活动产生的现金流量净额 | -6,000.00 | -5,000.00 |\",\"section\":\"合并现金流量表\"},{\"label\":\"筹资活动产生的现金流量净额\",\"role\":\"fcf\",\"value_text\":\"-2,000.00\",\"unit\":\"万元\",\"quote\":\"| 筹资活动产生的现金流量净额 | -4,000.00 | -2,000.00 |\",\"section\":\"合并现金流量表\"},{\"label\":\"现金及现金等价物净增加额\",\"role\":\"net_increase\",\"value_text\":\"2,000.00\",\"unit\":\"万元\",\"quote\":\"| 现金及现金等价物净增加额 | 6,000.00 | 2,000.00 |\",\"section\":\"合并现金流量表\"},{\"label\":\"期初现金及现金等价物余额\",\"role\":\"cash_begin\",\"value_text\":\"24,000.00\",\"unit\":\"万元\",\"quote\":\"| 期初现金及现金等价物余额 | 26,000.00 | 24,000.00 |\",\"section\":\"合并现金流量表\"},{\"label\":\"期末现金及现金等价物余额\",\"role\":\"cash_end\",\"value_text\":\"26,000.00\",\"unit\":\"万元\",\"quote\":\"| 期末现金及现金等价物余额 | 32,000.00 | 26,000.00 |\",\"section\":\"合并现金流量表\"}]}",
+          "reasoning_content": "",
+          "parsed_json": {
+            "schema_version": "1.0",
+            "company": "碧水环境工程",
+            "period_label": "2024年报",
+            "period_end": "2024-12-31",
+            "unit": "三张正式表单位",
+            "source": "财报原文合并报表",
+            "facts": [
+              {
+                "label": "货币资金",
+                "role": "cash",
+                "value_text": "26,000.00",
+                "unit": "万元",
+                "quote": "| 货币资金 | 32,000.00 | 26,000.00 |",
+                "section": "合并资产负债表"
+              },
+              {
+                "label": "应收账款",
+                "role": "accounts_receivable",
+                "value_text": "24,000.00",
+                "unit": "万元",
+                "quote": "| 应收账款 | 25,000.00 | 24,000.00 |",
+                "section": "合并资产负债表"
+              },
+              {
+                "label": "存货",
+                "role": "inventory",
+                "value_text": "18,000.00",
+                "unit": "万元",
+                "quote": "| 存货 | 19,000.00 | 18,000.00 |",
+                "section": "合并资产负债表"
+              },
+              {
+                "label": "流动资产合计",
+                "role": "current_assets",
+                "value_text": "76,000.00",
+                "unit": "万元",
+                "quote": "| 流动资产合计 | 85,000.00 | 76,000.00 |",
+                "section": "合并资产负债表"
+              },
+              {
+                "label": "资产总计",
+                "role": "total_assets",
+                "value_text": "225,000.00",
+                "unit": "万元",
+                "quote": "| 资产总计 | 240,000.00 | 225,000.00 |",
+                "section": "合并资产负债表"
+              },
+              {
+                "label": "流动负债合计",
+                "role": "current_liabilities",
+                "value_text": "52,000.00",
+                "unit": "万元",
+                "quote": "| 流动负债合计 | 54,000.00 | 52,000.00 |",
+                "section": "合并资产负债表"
+              },
+              {
+                "label": "负债合计",
+                "role": "total_liabilities",
+                "value_text": "105,000.00",
+                "unit": "万元",
+                "quote": "| 负债合计 | 110,000.00 | 105,000.00 |",
+                "section": "合并资产负债表"
+              },
+              {
+                "label": "所有者权益合计",
+                "role": "total_equity",
+                "value_text": "120,000.00",
+                "unit": "万元",
+                "quote": "| 所有者权益合计 | 130,000.00 | 120,000.00 |",
+                "section": "合并资产负债表"
+              },
+              {
+                "label": "营业收入",
+                "role": "revenue",
+                "value_text": "150,000.00",
+                "unit": "万元",
+                "quote": "| 营业收入 | 160,000.00 | 150,000.00 |",
+                "section": "合并利润表"
+              },
+              {
+                "label": "营业成本",
+                "role": "cost",
+                "value_text": "102,000.00",
+                "unit": "万元",
+                "quote": "| 营业成本 | 123,200.00 | 102,000.00 |",
+                "section": "合并利润表"
+              },
+              {
+                "label": "净利润",
+                "role": "net_profit",
+                "value_text": "-4,500.00",
+                "unit": "万元",
+                "quote": "| 净利润 | 12,000.00 | -4,500.00 |",
+                "section": "合并利润表"
+              },
+              {
+                "label": "归属于母公司股东的净利润",
+                "role": "net_profit_parent",
+                "value_text": "-4,800.00",
+                "unit": "万元",
+                "quote": "| 归属于母公司股东的净利润 | 11,500.00 | -4,800.00 |",
+                "section": "合并利润表"
+              },
+              {
+                "label": "销售商品、提供劳务收到的现金",
+                "role": "cash_from_sales",
+                "value_text": "148,000.00",
+                "unit": "万元",
+                "quote": "| 销售商品、提供劳务收到的现金 | 164,000.00 | 148,000.00 |",
+                "section": "合并现金流量表"
+              },
+              {
+                "label": "经营活动产生的现金流量净额",
+                "role": "ocf",
+                "value_text": "9,000.00",
+                "unit": "万元",
+                "quote": "| 经营活动产生的现金流量净额 | 16,000.00 | 9,000.00 |",
+                "section": "合并现金流量表"
+              },
+              {
+                "label": "投资活动产生的现金流量净额",
+                "role": "icf",
+                "value_text": "-5,000.00",
+                "unit": "万元",
+                "quote": "| 投资活动产生的现金流量净额 | -6,000.00 | -5,000.00 |",
+                "section": "合并现金流量表"
+              },
+              {
+                "label": "筹资活动产生的现金流量净额",
+                "role": "fcf",
+                "value_text": "-2,000.00",
+                "unit": "万元",
+                "quote": "| 筹资活动产生的现金流量净额 | -4,000.00 | -2,000.00 |",
+                "section": "合并现金流量表"
+              },
+              {
+                "label": "现金及现金等价物净增加额",
+                "role": "net_increase",
+                "value_text": "2,000.00",
+                "unit": "万元",
+                "quote": "| 现金及现金等价物净增加额 | 6,000.00 | 2,000.00 |",
+                "section": "合并现金流量表"
+              },
+              {
+                "label": "期初现金及现金等价物余额",
+                "role": "cash_begin",
+                "value_text": "24,000.00",
+                "unit": "万元",
+                "quote": "| 期初现金及现金等价物余额 | 26,000.00 | 24,000.00 |",
+                "section": "合并现金流量表"
+              },
+              {
+                "label": "期末现金及现金等价物余额",
+                "role": "cash_end",
+                "value_text": "26,000.00",
+                "unit": "万元",
+                "quote": "| 期末现金及现金等价物余额 | 32,000.00 | 26,000.00 |",
+                "section": "合并现金流量表"
+              }
+            ]
+          },
+          "parse_error": null,
+          "elapsed_sec": 55.389,
+          "prompt_tokens": 1959,
+          "completion_tokens": 1360,
+          "tokens_per_sec": 27.42,
+          "finish_reason": "stop",
+          "model_name": "Spark-X2.6-4B-Q4_K_M",
+          "request_params": {
+            "thinking": "off",
+            "enable_thinking": false,
+            "reasoning_budget": 0,
+            "temperature": 0.0,
+            "max_tokens": 4096,
+            "seed": 42
+          }
+        },
+        "source_gate": {
+          "accepted_count": 19,
+          "rejected_count": 0,
+          "rejected": [],
+          "enforced": true
+        },
+        "facts_write": {
+          "script": "facts_write.py",
+          "exit_code": 0,
+          "ok": true,
+          "output": {
+            "ok": true,
+            "data": {
+              "written": true,
+              "path": "/Users/sheffett/Desktop/crossfoot-spark-skillhub/tmp_work/crossfoot_off/C08/facts/碧水环境工程_2024年报.json",
+              "company": "碧水环境工程",
+              "period_label": "2024年报",
+              "facts": 19,
+              "roles": [
+                "accounts_receivable",
+                "cash",
+                "cash_begin",
+                "cash_end",
+                "cash_from_sales",
+                "cost",
+                "current_assets",
+                "current_liabilities",
+                "fcf",
+                "icf",
+                "inventory",
+                "net_increase",
+                "net_profit",
+                "net_profit_parent",
+                "ocf",
+                "revenue",
+                "total_assets",
+                "total_equity",
+                "total_liabilities"
+              ],
+              "missing_key_roles": null,
+              "warnings": null,
+              "next": "两期都已入库后运行 verify_statements.py 做勾稽+两期信号核验"
+            }
+          },
+          "stderr": null
+        }
+      },
+      "2025年报": {
+        "period_label": "2025年报",
+        "period_end": "2025-12-31",
+        "spark_response": {
+          "ok": true,
+          "raw_content": "{\"schema_version\":\"1.0\",\"company\":\"碧水环境工程\",\"period_label\":\"2025年报\",\"period_end\":\"2025-12-31\",\"unit\":\"三张正式表单位\",\"source\":\"2025年年度财务报告摘录\",\"facts\":[{\"label\":\"货币资金\",\"role\":\"cash\",\"value_text\":\"32,000.00\",\"unit\":\"万元\",\"quote\":\"| 货币资金 | 32,000.00 | 26,000.00 |\",\"section\":\"合并资产负债表\",\"disclosed_yoy\":\"\"},{\"label\":\"应收账款\",\"role\":\"accounts_receivable\",\"value_text\":\"25,000.00\",\"unit\":\"万元\",\"quote\":\"| 应收账款 | 25,000.00 | 24,000.00 |\",\"section\":\"合并资产负债表\",\"disclosed_yoy\":\"\"},{\"label\":\"存货\",\"role\":\"inventory\",\"value_text\":\"19,000.00\",\"unit\":\"万元\",\"quote\":\"| 存货 | 19,000.00 | 18,000.00 |\",\"section\":\"合并资产负债表\",\"disclosed_yoy\":\"\"},{\"label\":\"流动资产合计\",\"role\":\"current_assets\",\"value_text\":\"85,000.00\",\"unit\":\"万元\",\"quote\":\"| 流动资产合计 | 85,000.00 | 76,000.00 |\",\"section\":\"合并资产负债表\",\"disclosed_yoy\":\"\"},{\"label\":\"资产总计\",\"role\":\"total_assets\",\"value_text\":\"240,000.00\",\"unit\":\"万元\",\"quote\":\"| 资产总计 | 240,000.00 | 225,000.00 |\",\"section\":\"合并资产负债表\",\"disclosed_yoy\":\"\"},{\"label\":\"流动负债合计\",\"role\":\"current_liabilities\",\"value_text\":\"54,000.00\",\"unit\":\"万元\",\"quote\":\"| 流动负债合计 | 54,000.00 | 52,000.00 |\",\"section\":\"合并资产负债表\",\"disclosed_yoy\":\"\"},{\"label\":\"负债合计\",\"role\":\"total_liabilities\",\"value_text\":\"110,000.00\",\"unit\":\"万元\",\"quote\":\"| 负债合计 | 110,000.00 | 105,000.00 |\",\"section\":\"合并资产负债表\",\"disclosed_yoy\":\"\"},{\"label\":\"所有者权益合计\",\"role\":\"total_equity\",\"value_text\":\"130,000.00\",\"unit\":\"万元\",\"quote\":\"| 所有者权益合计 | 130,000.00 | 120,000.00 |\",\"section\":\"合并资产负债表\",\"disclosed_yoy\":\"\"},{\"label\":\"营业收入\",\"role\":\"revenue\",\"value_text\":\"160,000.00\",\"unit\":\"万元\",\"quote\":\"| 营业收入 | 160,000.00 | 150,000.00 |\",\"section\":\"合并利润表\",\"disclosed_yoy\":\"\"},{\"label\":\"营业成本\",\"role\":\"cost\",\"value_text\":\"123,200.00\",\"unit\":\"万元\",\"quote\":\"| 营业成本 | 123,200.00 | 102,000.00 |\",\"section\":\"合并利润表\",\"disclosed_yoy\":\"\"},{\"label\":\"净利润\",\"role\":\"net_profit\",\"value_text\":\"12,000.00\",\"unit\":\"万元\",\"quote\":\"| 净利润 | 12,000.00 | -4,500.00 |\",\"section\":\"合并利润表\",\"disclosed_yoy\":\"\"},{\"label\":\"归属于母公司股东的净利润\",\"role\":\"net_profit_parent\",\"value_text\":\"11,500.00\",\"unit\":\"万元\",\"quote\":\"| 归属于母公司股东的净利润 | 11,500.00 | -4,800.00 |\",\"section\":\"合并利润表\",\"disclosed_yoy\":\"\"},{\"label\":\"销售商品、提供劳务收到的现金\",\"role\":\"cash_from_sales\",\"value_text\":\"164,000.00\",\"unit\":\"万元\",\"quote\":\"| 销售商品、提供劳务收到的现金 | 164,000.00 | 148,000.00 |\",\"section\":\"合并现金流量表\",\"disclosed_yoy\":\"\"},{\"label\":\"经营活动产生的现金流量净额\",\"role\":\"ocf\",\"value_text\":\"16,000.00\",\"unit\":\"万元\",\"quote\":\"| 经营活动产生的现金流量净额 | 16,000.00 | 9,000.00 |\",\"section\":\"合并现金流量表\",\"disclosed_yoy\":\"\"},{\"label\":\"投资活动产生的现金流量净额\",\"role\":\"icf\",\"value_text\":\"-6,000.00\",\"unit\":\"万元\",\"quote\":\"| 投资活动产生的现金流量净额 | -6,000.00 | -5,000.00 |\",\"section\":\"合并现金流量表\",\"disclosed_yoy\":\"\"},{\"label\":\"筹资活动产生的现金流量净额\",\"role\":\"fcf\",\"value_text\":\"-4,000.00\",\"unit\":\"万元\",\"quote\":\"| 筹资活动产生的现金流量净额 | -4,000.00 | -2,000.00 |\",\"section\":\"合并现金流量表\",\"disclosed_yoy\":\"\"},{\"label\":\"现金及现金等价物净增加额\",\"role\":\"net_increase\",\"value_text\":\"6,000.00\",\"unit\":\"万元\",\"quote\":\"| 现金及现金等价物净增加额 | 6,000.00 | 2,000.00 |\",\"section\":\"合并现金流量表\",\"disclosed_yoy\":\"\"},{\"label\":\"期初现金及现金等价物余额\",\"role\":\"cash_begin\",\"value_text\":\"26,000.00\",\"unit\":\"万元\",\"quote\":\"| 期初现金及现金等价物余额 | 26,000.00 | 24,000.00 |\",\"section\":\"合并现金流量表\",\"disclosed_yoy\":\"\"},{\"label\":\"期末现金及现金等价物余额\",\"role\":\"cash_end\",\"value_text\":\"32,000.00\",\"unit\":\"万元\",\"quote\":\"| 期末现金及现金等价物余额 | 32,000.00 | 26,000.00 |\",\"section\":\"合并现金流量表\",\"disclosed_yoy\":\"\"}]}",
+          "reasoning_content": "",
+          "parsed_json": {
+            "schema_version": "1.0",
+            "company": "碧水环境工程",
+            "period_label": "2025年报",
+            "period_end": "2025-12-31",
+            "unit": "三张正式表单位",
+            "source": "2025年年度财务报告摘录",
+            "facts": [
+              {
+                "label": "货币资金",
+                "role": "cash",
+                "value_text": "32,000.00",
+                "unit": "万元",
+                "quote": "| 货币资金 | 32,000.00 | 26,000.00 |",
+                "section": "合并资产负债表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "应收账款",
+                "role": "accounts_receivable",
+                "value_text": "25,000.00",
+                "unit": "万元",
+                "quote": "| 应收账款 | 25,000.00 | 24,000.00 |",
+                "section": "合并资产负债表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "存货",
+                "role": "inventory",
+                "value_text": "19,000.00",
+                "unit": "万元",
+                "quote": "| 存货 | 19,000.00 | 18,000.00 |",
+                "section": "合并资产负债表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "流动资产合计",
+                "role": "current_assets",
+                "value_text": "85,000.00",
+                "unit": "万元",
+                "quote": "| 流动资产合计 | 85,000.00 | 76,000.00 |",
+                "section": "合并资产负债表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "资产总计",
+                "role": "total_assets",
+                "value_text": "240,000.00",
+                "unit": "万元",
+                "quote": "| 资产总计 | 240,000.00 | 225,000.00 |",
+                "section": "合并资产负债表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "流动负债合计",
+                "role": "current_liabilities",
+                "value_text": "54,000.00",
+                "unit": "万元",
+                "quote": "| 流动负债合计 | 54,000.00 | 52,000.00 |",
+                "section": "合并资产负债表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "负债合计",
+                "role": "total_liabilities",
+                "value_text": "110,000.00",
+                "unit": "万元",
+                "quote": "| 负债合计 | 110,000.00 | 105,000.00 |",
+                "section": "合并资产负债表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "所有者权益合计",
+                "role": "total_equity",
+                "value_text": "130,000.00",
+                "unit": "万元",
+                "quote": "| 所有者权益合计 | 130,000.00 | 120,000.00 |",
+                "section": "合并资产负债表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "营业收入",
+                "role": "revenue",
+                "value_text": "160,000.00",
+                "unit": "万元",
+                "quote": "| 营业收入 | 160,000.00 | 150,000.00 |",
+                "section": "合并利润表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "营业成本",
+                "role": "cost",
+                "value_text": "123,200.00",
+                "unit": "万元",
+                "quote": "| 营业成本 | 123,200.00 | 102,000.00 |",
+                "section": "合并利润表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "净利润",
+                "role": "net_profit",
+                "value_text": "12,000.00",
+                "unit": "万元",
+                "quote": "| 净利润 | 12,000.00 | -4,500.00 |",
+                "section": "合并利润表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "归属于母公司股东的净利润",
+                "role": "net_profit_parent",
+                "value_text": "11,500.00",
+                "unit": "万元",
+                "quote": "| 归属于母公司股东的净利润 | 11,500.00 | -4,800.00 |",
+                "section": "合并利润表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "销售商品、提供劳务收到的现金",
+                "role": "cash_from_sales",
+                "value_text": "164,000.00",
+                "unit": "万元",
+                "quote": "| 销售商品、提供劳务收到的现金 | 164,000.00 | 148,000.00 |",
+                "section": "合并现金流量表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "经营活动产生的现金流量净额",
+                "role": "ocf",
+                "value_text": "16,000.00",
+                "unit": "万元",
+                "quote": "| 经营活动产生的现金流量净额 | 16,000.00 | 9,000.00 |",
+                "section": "合并现金流量表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "投资活动产生的现金流量净额",
+                "role": "icf",
+                "value_text": "-6,000.00",
+                "unit": "万元",
+                "quote": "| 投资活动产生的现金流量净额 | -6,000.00 | -5,000.00 |",
+                "section": "合并现金流量表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "筹资活动产生的现金流量净额",
+                "role": "fcf",
+                "value_text": "-4,000.00",
+                "unit": "万元",
+                "quote": "| 筹资活动产生的现金流量净额 | -4,000.00 | -2,000.00 |",
+                "section": "合并现金流量表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "现金及现金等价物净增加额",
+                "role": "net_increase",
+                "value_text": "6,000.00",
+                "unit": "万元",
+                "quote": "| 现金及现金等价物净增加额 | 6,000.00 | 2,000.00 |",
+                "section": "合并现金流量表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "期初现金及现金等价物余额",
+                "role": "cash_begin",
+                "value_text": "26,000.00",
+                "unit": "万元",
+                "quote": "| 期初现金及现金等价物余额 | 26,000.00 | 24,000.00 |",
+                "section": "合并现金流量表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "期末现金及现金等价物余额",
+                "role": "cash_end",
+                "value_text": "32,000.00",
+                "unit": "万元",
+                "quote": "| 期末现金及现金等价物余额 | 32,000.00 | 26,000.00 |",
+                "section": "合并现金流量表",
+                "disclosed_yoy": ""
+              }
+            ]
+          },
+          "parse_error": null,
+          "elapsed_sec": 60.377,
+          "prompt_tokens": 2097,
+          "completion_tokens": 1480,
+          "tokens_per_sec": 27.29,
+          "finish_reason": "stop",
+          "model_name": "Spark-X2.6-4B-Q4_K_M",
+          "request_params": {
+            "thinking": "off",
+            "enable_thinking": false,
+            "reasoning_budget": 0,
+            "temperature": 0.0,
+            "max_tokens": 4096,
+            "seed": 42
+          }
+        },
+        "source_gate": {
+          "accepted_count": 19,
+          "rejected_count": 0,
+          "rejected": [],
+          "enforced": true
+        },
+        "facts_write": {
+          "script": "facts_write.py",
+          "exit_code": 0,
+          "ok": true,
+          "output": {
+            "ok": true,
+            "data": {
+              "written": true,
+              "path": "/Users/sheffett/Desktop/crossfoot-spark-skillhub/tmp_work/crossfoot_off/C08/facts/碧水环境工程_2025年报.json",
+              "company": "碧水环境工程",
+              "period_label": "2025年报",
+              "facts": 19,
+              "roles": [
+                "accounts_receivable",
+                "cash",
+                "cash_begin",
+                "cash_end",
+                "cash_from_sales",
+                "cost",
+                "current_assets",
+                "current_liabilities",
+                "fcf",
+                "icf",
+                "inventory",
+                "net_increase",
+                "net_profit",
+                "net_profit_parent",
+                "ocf",
+                "revenue",
+                "total_assets",
+                "total_equity",
+                "total_liabilities"
+              ],
+              "missing_key_roles": null,
+              "warnings": null,
+              "next": "两期都已入库后运行 verify_statements.py 做勾稽+两期信号核验"
+            }
+          },
+          "stderr": null
+        }
+      }
+    },
+    "round2_self_verify": [],
+    "verify_round1": {
+      "script": "verify_statements.py",
+      "exit_code": 0,
+      "ok": true,
+      "output": {
+        "ok": true,
+        "data": {
+          "saved_to": "/Users/sheffett/Desktop/crossfoot-spark-skillhub/tmp_work/crossfoot_off/C08/checks/latest.json",
+          "company": "碧水环境工程",
+          "periods": {
+            "current": "2025年报",
+            "previous": "2024年报"
+          },
+          "counts": {
+            "break": 0,
+            "high": 0,
+            "medium": 1,
+            "info": 0
+          },
+          "verdict": "WATCH 无破断与高风险，存在关注级信号",
+          "ratios": {
+            "current": {
+              "debt_ratio": "45.83",
+              "current_ratio": "1.57",
+              "gross_margin": "23.00",
+              "net_margin": "7.50",
+              "roe": "9.23",
+              "ocf_np": "1.33",
+              "cash_rev": "1.02"
+            },
+            "previous": {
+              "debt_ratio": "46.67",
+              "current_ratio": "1.46",
+              "gross_margin": "32.00",
+              "net_margin": "-3.00",
+              "roe": "-3.75",
+              "ocf_np": "-2.00",
+              "cash_rev": "0.99"
+            }
+          },
+          "findings": [
+            {
+              "id": "F_001",
+              "check": "gross_margin_shift",
+              "severity": "medium",
+              "title": "毛利率大幅变动",
+              "detail": "2024年报 32.00% → 2025年报 23.00%（|Δ|=9.00pp）",
+              "evidence": [
+                "[f_009] 合并利润表｜营业收入：| 营业收入 | 160,000.00 | 150,000.00 |",
+                "[f_010] 合并利润表｜营业成本：| 营业成本 | 123,200.00 | 102,000.00 |",
+                "[f_009] 合并利润表｜营业收入：| 营业收入 | 160,000.00 | 150,000.00 |",
+                "[f_010] 合并利润表｜营业成本：| 营业成本 | 123,200.00 | 102,000.00 |"
+              ],
+              "period": "2025年报"
+            }
+          ],
+          "generated_at": "2026-11-27T10:10:41"
+        }
+      },
+      "stderr": null
+    },
+    "verify_final": {
+      "script": "verify_statements.py",
+      "exit_code": 0,
+      "ok": true,
+      "output": {
+        "ok": true,
+        "data": {
+          "saved_to": "/Users/sheffett/Desktop/crossfoot-spark-skillhub/tmp_work/crossfoot_off/C08/checks/latest.json",
+          "company": "碧水环境工程",
+          "periods": {
+            "current": "2025年报",
+            "previous": "2024年报"
+          },
+          "counts": {
+            "break": 0,
+            "high": 0,
+            "medium": 1,
+            "info": 0
+          },
+          "verdict": "WATCH 无破断与高风险，存在关注级信号",
+          "ratios": {
+            "current": {
+              "debt_ratio": "45.83",
+              "current_ratio": "1.57",
+              "gross_margin": "23.00",
+              "net_margin": "7.50",
+              "roe": "9.23",
+              "ocf_np": "1.33",
+              "cash_rev": "1.02"
+            },
+            "previous": {
+              "debt_ratio": "46.67",
+              "current_ratio": "1.46",
+              "gross_margin": "32.00",
+              "net_margin": "-3.00",
+              "roe": "-3.75",
+              "ocf_np": "-2.00",
+              "cash_rev": "0.99"
+            }
+          },
+          "findings": [
+            {
+              "id": "F_001",
+              "check": "gross_margin_shift",
+              "severity": "medium",
+              "title": "毛利率大幅变动",
+              "detail": "2024年报 32.00% → 2025年报 23.00%（|Δ|=9.00pp）",
+              "evidence": [
+                "[f_009] 合并利润表｜营业收入：| 营业收入 | 160,000.00 | 150,000.00 |",
+                "[f_010] 合并利润表｜营业成本：| 营业成本 | 123,200.00 | 102,000.00 |",
+                "[f_009] 合并利润表｜营业收入：| 营业收入 | 160,000.00 | 150,000.00 |",
+                "[f_010] 合并利润表｜营业成本：| 营业成本 | 123,200.00 | 102,000.00 |"
+              ],
+              "period": "2025年报"
+            }
+          ],
+          "generated_at": "2026-11-27T10:10:41"
+        }
+      },
+      "stderr": null
+    },
+    "render_report": {
+      "script": "render_report.py",
+      "exit_code": 0,
+      "ok": true,
+      "output": {
+        "ok": true,
+        "data": {
+          "path": "/Users/sheffett/Desktop/crossfoot-spark-skillhub/tmp_work/crossfoot_off/C08/reports/crossfoot_碧水环境工程_2025年报.html",
+          "verdict": "WATCH 无破断与高风险，存在关注级信号"
+        }
+      },
+      "stderr": null
+    },
+    "check_delivery": {
+      "script": "check_delivery.py",
+      "exit_code": 0,
+      "ok": true,
+      "output": {
+        "ok": true,
+        "data": {
+          "checks": [
+            {
+              "check": "facts",
+              "ok": true,
+              "issues": null
+            },
+            {
+              "check": "result",
+              "ok": true,
+              "issues": null
+            },
+            {
+              "check": "report",
+              "ok": true,
+              "issues": null
+            }
+          ],
+          "verdict": "PASS 可以交付"
+        }
+      },
+      "stderr": null
+    },
+    "self_verify_outcome": "no_break_needed",
+    "total_elapsed_sec": 115.766,
+    "total_prompt_tokens": 4056,
+    "total_completion_tokens": 2840,
+    "final_facts": {
+      "2024年报": {
+        "schema_version": "1.0",
+        "company": "碧水环境工程",
+        "period_label": "2024年报",
+        "period_end": "2024-12-31",
+        "unit": "万元",
+        "source": "财报原文合并报表",
+        "facts": [
+          {
+            "label": "货币资金",
+            "role": "cash",
+            "value_text": "26,000.00",
+            "unit": "万元",
+            "quote": "| 货币资金 | 32,000.00 | 26,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "应收账款",
+            "role": "accounts_receivable",
+            "value_text": "24,000.00",
+            "unit": "万元",
+            "quote": "| 应收账款 | 25,000.00 | 24,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "存货",
+            "role": "inventory",
+            "value_text": "18,000.00",
+            "unit": "万元",
+            "quote": "| 存货 | 19,000.00 | 18,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "流动资产合计",
+            "role": "current_assets",
+            "value_text": "76,000.00",
+            "unit": "万元",
+            "quote": "| 流动资产合计 | 85,000.00 | 76,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "资产总计",
+            "role": "total_assets",
+            "value_text": "225,000.00",
+            "unit": "万元",
+            "quote": "| 资产总计 | 240,000.00 | 225,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "流动负债合计",
+            "role": "current_liabilities",
+            "value_text": "52,000.00",
+            "unit": "万元",
+            "quote": "| 流动负债合计 | 54,000.00 | 52,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "负债合计",
+            "role": "total_liabilities",
+            "value_text": "105,000.00",
+            "unit": "万元",
+            "quote": "| 负债合计 | 110,000.00 | 105,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "所有者权益合计",
+            "role": "total_equity",
+            "value_text": "120,000.00",
+            "unit": "万元",
+            "quote": "| 所有者权益合计 | 130,000.00 | 120,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "营业收入",
+            "role": "revenue",
+            "value_text": "150,000.00",
+            "unit": "万元",
+            "quote": "| 营业收入 | 160,000.00 | 150,000.00 |",
+            "section": "合并利润表"
+          },
+          {
+            "label": "营业成本",
+            "role": "cost",
+            "value_text": "102,000.00",
+            "unit": "万元",
+            "quote": "| 营业成本 | 123,200.00 | 102,000.00 |",
+            "section": "合并利润表"
+          },
+          {
+            "label": "净利润",
+            "role": "net_profit",
+            "value_text": "-4,500.00",
+            "unit": "万元",
+            "quote": "| 净利润 | 12,000.00 | -4,500.00 |",
+            "section": "合并利润表"
+          },
+          {
+            "label": "归属于母公司股东的净利润",
+            "role": "net_profit_parent",
+            "value_text": "-4,800.00",
+            "unit": "万元",
+            "quote": "| 归属于母公司股东的净利润 | 11,500.00 | -4,800.00 |",
+            "section": "合并利润表"
+          },
+          {
+            "label": "销售商品、提供劳务收到的现金",
+            "role": "cash_from_sales",
+            "value_text": "148,000.00",
+            "unit": "万元",
+            "quote": "| 销售商品、提供劳务收到的现金 | 164,000.00 | 148,000.00 |",
+            "section": "合并现金流量表"
+          },
+          {
+            "label": "经营活动产生的现金流量净额",
+            "role": "ocf",
+            "value_text": "9,000.00",
+            "unit": "万元",
+            "quote": "| 经营活动产生的现金流量净额 | 16,000.00 | 9,000.00 |",
+            "section": "合并现金流量表"
+          },
+          {
+            "label": "投资活动产生的现金流量净额",
+            "role": "icf",
+            "value_text": "-5,000.00",
+            "unit": "万元",
+            "quote": "| 投资活动产生的现金流量净额 | -6,000.00 | -5,000.00 |",
+            "section": "合并现金流量表"
+          },
+          {
+            "label": "筹资活动产生的现金流量净额",
+            "role": "fcf",
+            "value_text": "-2,000.00",
+            "unit": "万元",
+            "quote": "| 筹资活动产生的现金流量净额 | -4,000.00 | -2,000.00 |",
+            "section": "合并现金流量表"
+          },
+          {
+            "label": "现金及现金等价物净增加额",
+            "role": "net_increase",
+            "value_text": "2,000.00",
+            "unit": "万元",
+            "quote": "| 现金及现金等价物净增加额 | 6,000.00 | 2,000.00 |",
+            "section": "合并现金流量表"
+          },
+          {
+            "label": "期初现金及现金等价物余额",
+            "role": "cash_begin",
+            "value_text": "24,000.00",
+            "unit": "万元",
+            "quote": "| 期初现金及现金等价物余额 | 26,000.00 | 24,000.00 |",
+            "section": "合并现金流量表"
+          },
+          {
+            "label": "期末现金及现金等价物余额",
+            "role": "cash_end",
+            "value_text": "26,000.00",
+            "unit": "万元",
+            "quote": "| 期末现金及现金等价物余额 | 32,000.00 | 26,000.00 |",
+            "section": "合并现金流量表"
+          }
+        ]
+      },
+      "2025年报": {
+        "schema_version": "1.0",
+        "company": "碧水环境工程",
+        "period_label": "2025年报",
+        "period_end": "2025-12-31",
+        "unit": "万元",
+        "source": "2025年年度财务报告摘录",
+        "facts": [
+          {
+            "label": "货币资金",
+            "role": "cash",
+            "value_text": "32,000.00",
+            "unit": "万元",
+            "quote": "| 货币资金 | 32,000.00 | 26,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "应收账款",
+            "role": "accounts_receivable",
+            "value_text": "25,000.00",
+            "unit": "万元",
+            "quote": "| 应收账款 | 25,000.00 | 24,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "存货",
+            "role": "inventory",
+            "value_text": "19,000.00",
+            "unit": "万元",
+            "quote": "| 存货 | 19,000.00 | 18,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "流动资产合计",
+            "role": "current_assets",
+            "value_text": "85,000.00",
+            "unit": "万元",
+            "quote": "| 流动资产合计 | 85,000.00 | 76,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "资产总计",
+            "role": "total_assets",
+            "value_text": "240,000.00",
+            "unit": "万元",
+            "quote": "| 资产总计 | 240,000.00 | 225,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "流动负债合计",
+            "role": "current_liabilities",
+            "value_text": "54,000.00",
+            "unit": "万元",
+            "quote": "| 流动负债合计 | 54,000.00 | 52,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "负债合计",
+            "role": "total_liabilities",
+            "value_text": "110,000.00",
+            "unit": "万元",
+            "quote": "| 负债合计 | 110,000.00 | 105,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "所有者权益合计",
+            "role": "total_equity",
+            "value_text": "130,000.00",
+            "unit": "万元",
+            "quote": "| 所有者权益合计 | 130,000.00 | 120,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "营业收入",
+            "role": "revenue",
+            "value_text": "160,000.00",
+            "unit": "万元",
+            "quote": "| 营业收入 | 160,000.00 | 150,000.00 |",
+            "section": "合并利润表"
+          },
+          {
+            "label": "营业成本",
+            "role": "cost",
+            "value_text": "123,200.00",
+            "unit": "万元",
+            "quote": "| 营业成本 | 123,200.00 | 102,000.00 |",
+            "section": "合并利润表"
+          },
+          {
+            "label": "净利润",
+            "role": "net_profit",
+            "value_text": "12,000.00",
+            "unit": "万元",
+            "quote": "| 净利润 | 12,000.00 | -4,500.00 |",
+            "section": "合并利润表"
+          },
+          {
+            "label": "归属于母公司股东的净利润",
+            "role": "net_profit_parent",
+            "value_text": "11,500.00",
+            "unit": "万元",
+            "quote": "| 归属于母公司股东的净利润 | 11,500.00 | -4,800.00 |",
+            "section": "合并利润表"
+          },
+          {
+            "label": "销售商品、提供劳务收到的现金",
+            "role": "cash_from_sales",
+            "value_text": "164,000.00",
+            "unit": "万元",
+            "quote": "| 销售商品、提供劳务收到的现金 | 164,000.00 | 148,000.00 |",
+            "section": "合并现金流量表"
+          },
+          {
+            "label": "经营活动产生的现金流量净额",
+            "role": "ocf",
+            "value_text": "16,000.00",
+            "unit": "万元",
+            "quote": "| 经营活动产生的现金流量净额 | 16,000.00 | 9,000.00 |",
+            "section": "合并现金流量表"
+          },
+          {
+            "label": "投资活动产生的现金流量净额",
+            "role": "icf",
+            "value_text": "-6,000.00",
+            "unit": "万元",
+            "quote": "| 投资活动产生的现金流量净额 | -6,000.00 | -5,000.00 |",
+            "section": "合并现金流量表"
+          },
+          {
+            "label": "筹资活动产生的现金流量净额",
+            "role": "fcf",
+            "value_text": "-4,000.00",
+            "unit": "万元",
+            "quote": "| 筹资活动产生的现金流量净额 | -4,000.00 | -2,000.00 |",
+            "section": "合并现金流量表"
+          },
+          {
+            "label": "现金及现金等价物净增加额",
+            "role": "net_increase",
+            "value_text": "6,000.00",
+            "unit": "万元",
+            "quote": "| 现金及现金等价物净增加额 | 6,000.00 | 2,000.00 |",
+            "section": "合并现金流量表"
+          },
+          {
+            "label": "期初现金及现金等价物余额",
+            "role": "cash_begin",
+            "value_text": "26,000.00",
+            "unit": "万元",
+            "quote": "| 期初现金及现金等价物余额 | 26,000.00 | 24,000.00 |",
+            "section": "合并现金流量表"
+          },
+          {
+            "label": "期末现金及现金等价物余额",
+            "role": "cash_end",
+            "value_text": "32,000.00",
+            "unit": "万元",
+            "quote": "| 期末现金及现金等价物余额 | 32,000.00 | 26,000.00 |",
+            "section": "合并现金流量表"
+          }
+        ]
+      }
+    }
+  },
+  "evaluation": {
+    "case_id": "C08",
+    "company": "碧水环境工程",
+    "mode": "crossfoot",
+    "thinking": "off",
+    "total_gold_fields": 38,
+    "exact_yuan_matches": 38,
+    "field_accuracy_pct": 100.0,
+    "missing_fields": 0,
+    "wrong_value_or_unit": 0,
+    "hallucinated_extra_roles": 0,
+    "source_gate_rejections": 0,
+    "gold_verdict": "WATCH",
+    "pred_verdict": "WATCH",
+    "verdict_match": true,
+    "gold_checks": [
+      "gross_margin_shift"
+    ],
+    "pred_checks": [
+      "gross_margin_shift"
+    ],
+    "checks_exact_match": true,
+    "delivery_gate_pass": true,
+    "self_verify_outcome": "no_break_needed",
+    "elapsed_sec": 115.766,
+    "field_diffs": []
+  }
+}

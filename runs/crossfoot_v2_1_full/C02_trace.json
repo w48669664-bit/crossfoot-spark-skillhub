@@ -1,0 +1,1077 @@
+{
+  "trace": {
+    "case_id": "C02",
+    "company": "宏远新能源装备",
+    "mode": "crossfoot",
+    "thinking": "off",
+    "enable_self_verify": true,
+    "round1": {
+      "2024年报": {
+        "period_label": "2024年报",
+        "period_end": "2024-12-31",
+        "spark_response": {
+          "ok": true,
+          "raw_content": "{\"schema_version\":\"1.0\",\"company\":\"宏远新能源装备\",\"period_label\":\"2024年报\",\"period_end\":\"2024-12-31\",\"unit\":\"三张正式表单位\",\"source\":\"2025年年度财务报告摘录（含2024年同期对比列）\",\"facts\":[{\"label\":\"货币资金\",\"role\":\"cash\",\"value_text\":\"52,000.00\",\"unit\":\"万元\",\"quote\":\"| 货币资金 | 38,000.00 | 52,000.00 |\",\"section\":\"合并资产负债表\"},{\"label\":\"应收账款\",\"role\":\"accounts_receivable\",\"value_text\":\"80,000.00\",\"unit\":\"万元\",\"quote\":\"| 应收账款 | 130,000.00 | 80,000.00 |\",\"section\":\"合并资产负债表\"},{\"label\":\"存货\",\"role\":\"inventory\",\"value_text\":\"78,000.00\",\"unit\":\"万元\",\"quote\":\"| 存货 | 95,000.00 | 78,000.00 |\",\"section\":\"合并资产负债表\"},{\"label\":\"流动资产合计\",\"role\":\"current_assets\",\"value_text\":\"225,000.00\",\"unit\":\"万元\",\"quote\":\"| 流动资产合计 | 280,000.00 | 225,000.00 |\",\"section\":\"合并资产负债表\"},{\"label\":\"商誉\",\"role\":\"goodwill\",\"value_text\":\"15,000.00\",\"unit\":\"万元\",\"quote\":\"| 商誉 | 15,000.00 | 15,000.00 |\",\"section\":\"合并资产负债表\"},{\"label\":\"资产总计\",\"role\":\"total_assets\",\"value_text\":\"550,000.00\",\"unit\":\"万元\",\"quote\":\"| 资产总计 | 640,000.00 | 550,000.00 |\",\"section\":\"合并资产负债表\"},{\"label\":\"流动负债合计\",\"role\":\"current_liabilities\",\"value_text\":\"175,000.00\",\"unit\":\"万元\",\"quote\":\"| 流动负债合计 | 220,000.00 | 175,000.00 |\",\"section\":\"合并资产负债表\"},{\"label\":\"负债合计\",\"role\":\"total_liabilities\",\"value_text\":\"300,000.00\",\"unit\":\"万元\",\"quote\":\"| 负债合计 | 360,000.00 | 300,000.00 |\",\"section\":\"合并资产负债表\"},{\"label\":\"所有者权益合计\",\"role\":\"total_equity\",\"value_text\":\"250,000.00\",\"unit\":\"万元\",\"quote\":\"| 所有者权益合计 | 280,000.00 | 250,000.00 |\",\"section\":\"合并资产负债表\"},{\"label\":\"营业收入\",\"role\":\"revenue\",\"value_text\":\"350,000.00\",\"unit\":\"万元\",\"quote\":\"| 营业收入 | 400,000.00 | 350,000.00 |\",\"section\":\"合并利润表\"},{\"label\":\"营业成本\",\"role\":\"cost\",\"value_text\":\"238,000.00\",\"unit\":\"万元\",\"quote\":\"| 营业成本 | 272,000.00 | 238,000.00 |\",\"section\":\"合并利润表\"},{\"label\":\"净利润\",\"role\":\"net_profit\",\"value_text\":\"28,000.00\",\"unit\":\"万元\",\"quote\":\"| 净利润 | 32,000.00 | 28,000.00 |\",\"section\":\"合并利润表\"},{\"label\":\"归属于母公司股东的净利润\",\"role\":\"net_profit_parent\",\"value_text\":\"26,800.00\",\"unit\":\"万元\",\"quote\":\"| 归属于母公司股东的净利润 | 30,500.00 | 26,800.00 |\",\"section\":\"合并利润表\"},{\"label\":\"销售商品、提供劳务收到的现金\",\"role\":\"cash_from_sales\",\"value_text\":\"330,000.00\",\"unit\":\"万元\",\"quote\":\"| 销售商品、提供劳务收到的现金 | 310,000.00 | 330,000.00 |\",\"section\":\"合并现金流量表\"},{\"label\":\"经营活动产生的现金流量净额\",\"role\":\"ocf\",\"value_text\":\"31,000.00\",\"unit\":\"万元\",\"quote\":\"| 经营活动产生的现金流量净额 | (28,450.00) | 31,000.00 |\",\"section\":\"合并现金流量表\"},{\"label\":\"投资活动产生的现金流量净额\",\"role\":\"icf\",\"value_text\":\"(35,000.00)\",\"unit\":\"万元\",\"quote\":\"| 投资活动产生的现金流量净额 | (41,200.00) | (35,000.00) |\",\"section\":\"合并现金流量表\"},{\"label\":\"筹资活动产生的现金流量净额\",\"role\":\"fcf\",\"value_text\":\"12,000.00\",\"unit\":\"万元\",\"quote\":\"| 筹资活动产生的现金流量净额 | 55,650.00 | 12,000.00 |\",\"section\":\"合并现金流量表\"},{\"label\":\"现金及现金等价物净增加额\",\"role\":\"net_increase\",\"value_text\":\"8,000.00\",\"unit\":\"万元\",\"quote\":\"| 现金及现金等价物净增加额 | (14,000.00) | 8,000.00 |\",\"section\":\"合并现金流量表\"},{\"label\":\"期初现金及现金等价物余额\",\"role\":\"cash_begin\",\"value_text\":\"44,000.00\",\"unit\":\"万元\",\"quote\":\"| 期初现金及现金等价物余额 | 52,000.00 | 44,000.00 |\",\"section\":\"合并现金流量表\"},{\"label\":\"期末现金及现金等价物余额\",\"role\":\"cash_end\",\"value_text\":\"52,000.00\",\"unit\":\"万元\",\"quote\":\"| 期末现金及现金等价物余额 | 38,000.00 | 52,000.00 |\",\"section\":\"合并现金流量表\"}]}",
+          "reasoning_content": "",
+          "parsed_json": {
+            "schema_version": "1.0",
+            "company": "宏远新能源装备",
+            "period_label": "2024年报",
+            "period_end": "2024-12-31",
+            "unit": "三张正式表单位",
+            "source": "2025年年度财务报告摘录（含2024年同期对比列）",
+            "facts": [
+              {
+                "label": "货币资金",
+                "role": "cash",
+                "value_text": "52,000.00",
+                "unit": "万元",
+                "quote": "| 货币资金 | 38,000.00 | 52,000.00 |",
+                "section": "合并资产负债表"
+              },
+              {
+                "label": "应收账款",
+                "role": "accounts_receivable",
+                "value_text": "80,000.00",
+                "unit": "万元",
+                "quote": "| 应收账款 | 130,000.00 | 80,000.00 |",
+                "section": "合并资产负债表"
+              },
+              {
+                "label": "存货",
+                "role": "inventory",
+                "value_text": "78,000.00",
+                "unit": "万元",
+                "quote": "| 存货 | 95,000.00 | 78,000.00 |",
+                "section": "合并资产负债表"
+              },
+              {
+                "label": "流动资产合计",
+                "role": "current_assets",
+                "value_text": "225,000.00",
+                "unit": "万元",
+                "quote": "| 流动资产合计 | 280,000.00 | 225,000.00 |",
+                "section": "合并资产负债表"
+              },
+              {
+                "label": "商誉",
+                "role": "goodwill",
+                "value_text": "15,000.00",
+                "unit": "万元",
+                "quote": "| 商誉 | 15,000.00 | 15,000.00 |",
+                "section": "合并资产负债表"
+              },
+              {
+                "label": "资产总计",
+                "role": "total_assets",
+                "value_text": "550,000.00",
+                "unit": "万元",
+                "quote": "| 资产总计 | 640,000.00 | 550,000.00 |",
+                "section": "合并资产负债表"
+              },
+              {
+                "label": "流动负债合计",
+                "role": "current_liabilities",
+                "value_text": "175,000.00",
+                "unit": "万元",
+                "quote": "| 流动负债合计 | 220,000.00 | 175,000.00 |",
+                "section": "合并资产负债表"
+              },
+              {
+                "label": "负债合计",
+                "role": "total_liabilities",
+                "value_text": "300,000.00",
+                "unit": "万元",
+                "quote": "| 负债合计 | 360,000.00 | 300,000.00 |",
+                "section": "合并资产负债表"
+              },
+              {
+                "label": "所有者权益合计",
+                "role": "total_equity",
+                "value_text": "250,000.00",
+                "unit": "万元",
+                "quote": "| 所有者权益合计 | 280,000.00 | 250,000.00 |",
+                "section": "合并资产负债表"
+              },
+              {
+                "label": "营业收入",
+                "role": "revenue",
+                "value_text": "350,000.00",
+                "unit": "万元",
+                "quote": "| 营业收入 | 400,000.00 | 350,000.00 |",
+                "section": "合并利润表"
+              },
+              {
+                "label": "营业成本",
+                "role": "cost",
+                "value_text": "238,000.00",
+                "unit": "万元",
+                "quote": "| 营业成本 | 272,000.00 | 238,000.00 |",
+                "section": "合并利润表"
+              },
+              {
+                "label": "净利润",
+                "role": "net_profit",
+                "value_text": "28,000.00",
+                "unit": "万元",
+                "quote": "| 净利润 | 32,000.00 | 28,000.00 |",
+                "section": "合并利润表"
+              },
+              {
+                "label": "归属于母公司股东的净利润",
+                "role": "net_profit_parent",
+                "value_text": "26,800.00",
+                "unit": "万元",
+                "quote": "| 归属于母公司股东的净利润 | 30,500.00 | 26,800.00 |",
+                "section": "合并利润表"
+              },
+              {
+                "label": "销售商品、提供劳务收到的现金",
+                "role": "cash_from_sales",
+                "value_text": "330,000.00",
+                "unit": "万元",
+                "quote": "| 销售商品、提供劳务收到的现金 | 310,000.00 | 330,000.00 |",
+                "section": "合并现金流量表"
+              },
+              {
+                "label": "经营活动产生的现金流量净额",
+                "role": "ocf",
+                "value_text": "31,000.00",
+                "unit": "万元",
+                "quote": "| 经营活动产生的现金流量净额 | (28,450.00) | 31,000.00 |",
+                "section": "合并现金流量表"
+              },
+              {
+                "label": "投资活动产生的现金流量净额",
+                "role": "icf",
+                "value_text": "(35,000.00)",
+                "unit": "万元",
+                "quote": "| 投资活动产生的现金流量净额 | (41,200.00) | (35,000.00) |",
+                "section": "合并现金流量表"
+              },
+              {
+                "label": "筹资活动产生的现金流量净额",
+                "role": "fcf",
+                "value_text": "12,000.00",
+                "unit": "万元",
+                "quote": "| 筹资活动产生的现金流量净额 | 55,650.00 | 12,000.00 |",
+                "section": "合并现金流量表"
+              },
+              {
+                "label": "现金及现金等价物净增加额",
+                "role": "net_increase",
+                "value_text": "8,000.00",
+                "unit": "万元",
+                "quote": "| 现金及现金等价物净增加额 | (14,000.00) | 8,000.00 |",
+                "section": "合并现金流量表"
+              },
+              {
+                "label": "期初现金及现金等价物余额",
+                "role": "cash_begin",
+                "value_text": "44,000.00",
+                "unit": "万元",
+                "quote": "| 期初现金及现金等价物余额 | 52,000.00 | 44,000.00 |",
+                "section": "合并现金流量表"
+              },
+              {
+                "label": "期末现金及现金等价物余额",
+                "role": "cash_end",
+                "value_text": "52,000.00",
+                "unit": "万元",
+                "quote": "| 期末现金及现金等价物余额 | 38,000.00 | 52,000.00 |",
+                "section": "合并现金流量表"
+              }
+            ]
+          },
+          "parse_error": null,
+          "elapsed_sec": 67.237,
+          "prompt_tokens": 1991,
+          "completion_tokens": 1461,
+          "tokens_per_sec": 24.35,
+          "finish_reason": "stop",
+          "model_name": "Spark-X2.6-4B-Q4_K_M",
+          "request_params": {
+            "thinking": "off",
+            "enable_thinking": false,
+            "reasoning_budget": 0,
+            "temperature": 0.0,
+            "max_tokens": 4096,
+            "seed": 42
+          }
+        },
+        "source_gate": {
+          "accepted_count": 20,
+          "rejected_count": 0,
+          "rejected": [],
+          "enforced": true
+        },
+        "facts_write": {
+          "script": "facts_write.py",
+          "exit_code": 0,
+          "ok": true,
+          "output": {
+            "ok": true,
+            "data": {
+              "written": true,
+              "path": "/Users/sheffett/Desktop/crossfoot-spark-skillhub/tmp_work/crossfoot_off/C02/facts/宏远新能源装备_2024年报.json",
+              "company": "宏远新能源装备",
+              "period_label": "2024年报",
+              "facts": 20,
+              "roles": [
+                "accounts_receivable",
+                "cash",
+                "cash_begin",
+                "cash_end",
+                "cash_from_sales",
+                "cost",
+                "current_assets",
+                "current_liabilities",
+                "fcf",
+                "goodwill",
+                "icf",
+                "inventory",
+                "net_increase",
+                "net_profit",
+                "net_profit_parent",
+                "ocf",
+                "revenue",
+                "total_assets",
+                "total_equity",
+                "total_liabilities"
+              ],
+              "missing_key_roles": null,
+              "warnings": null,
+              "next": "两期都已入库后运行 verify_statements.py 做勾稽+两期信号核验"
+            }
+          },
+          "stderr": null
+        }
+      },
+      "2025年报": {
+        "period_label": "2025年报",
+        "period_end": "2025-12-31",
+        "spark_response": {
+          "ok": true,
+          "raw_content": "{\"schema_version\":\"1.0\",\"company\":\"宏远新能源装备\",\"period_label\":\"2025年报\",\"period_end\":\"2025-12-31\",\"unit\":\"三张正式表单位\",\"source\":\"2025年年度财务报告摘录\",\"facts\":[{\"label\":\"货币资金\",\"role\":\"cash\",\"value_text\":\"38,000.00\",\"unit\":\"万元\",\"quote\":\"| 货币资金 | 38,000.00 | 52,000.00 |\",\"section\":\"合并资产负债表\",\"disclosed_yoy\":null},{\"label\":\"应收账款\",\"role\":\"accounts_receivable\",\"value_text\":\"130,000.00\",\"unit\":\"万元\",\"quote\":\"| 应收账款 | 130,000.00 | 80,000.00 |\",\"section\":\"合并资产负债表\",\"disclosed_yoy\":null},{\"label\":\"存货\",\"role\":\"inventory\",\"value_text\":\"95,000.00\",\"unit\":\"万元\",\"quote\":\"| 存货 | 95,000.00 | 78,000.00 |\",\"section\":\"合并资产负债表\",\"disclosed_yoy\":null},{\"label\":\"流动资产合计\",\"role\":\"current_assets\",\"value_text\":\"280,000.00\",\"unit\":\"万元\",\"quote\":\"| 流动资产合计 | 280,000.00 | 225,000.00 |\",\"section\":\"合并资产负债表\",\"disclosed_yoy\":null},{\"label\":\"商誉\",\"role\":\"goodwill\",\"value_text\":\"15,000.00\",\"unit\":\"万元\",\"quote\":\"| 商誉 | 15,000.00 | 15,000.00 |\",\"section\":\"合并资产负债表\",\"disclosed_yoy\":null},{\"label\":\"资产总计\",\"role\":\"total_assets\",\"value_text\":\"640,000.00\",\"unit\":\"万元\",\"quote\":\"| 资产总计 | 640,000.00 | 550,000.00 |\",\"section\":\"合并资产负债表\",\"disclosed_yoy\":null},{\"label\":\"流动负债合计\",\"role\":\"current_liabilities\",\"value_text\":\"220,000.00\",\"unit\":\"万元\",\"quote\":\"| 流动负债合计 | 220,000.00 | 175,000.00 |\",\"section\":\"合并资产负债表\",\"disclosed_yoy\":null},{\"label\":\"负债合计\",\"role\":\"total_liabilities\",\"value_text\":\"360,000.00\",\"unit\":\"万元\",\"quote\":\"| 负债合计 | 360,000.00 | 300,000.00 |\",\"section\":\"合并资产负债表\",\"disclosed_yoy\":null},{\"label\":\"所有者权益合计\",\"role\":\"total_equity\",\"value_text\":\"280,000.00\",\"unit\":\"万元\",\"quote\":\"| 所有者权益合计 | 280,000.00 | 250,000.00 |\",\"section\":\"合并资产负债表\",\"disclosed_yoy\":null},{\"label\":\"营业收入\",\"role\":\"revenue\",\"value_text\":\"400,000.00\",\"unit\":\"万元\",\"quote\":\"| 营业收入 | 400,000.00 | 350,000.00 |\",\"section\":\"合并利润表\",\"disclosed_yoy\":null},{\"label\":\"营业成本\",\"role\":\"cost\",\"value_text\":\"272,000.00\",\"unit\":\"万元\",\"quote\":\"| 营业成本 | 272,000.00 | 238,000.00 |\",\"section\":\"合并利润表\",\"disclosed_yoy\":null},{\"label\":\"净利润\",\"role\":\"net_profit\",\"value_text\":\"32,000.00\",\"unit\":\"万元\",\"quote\":\"| 净利润 | 32,000.00 | 28,000.00 |\",\"section\":\"合并利润表\",\"disclosed_yoy\":null},{\"label\":\"归属于母公司股东的净利润\",\"role\":\"net_profit_parent\",\"value_text\":\"30,500.00\",\"unit\":\"万元\",\"quote\":\"| 归属于母公司股东的净利润 | 30,500.00 | 26,800.00 |\",\"section\":\"合并利润表\",\"disclosed_yoy\":null},{\"label\":\"销售商品、提供劳务收到的现金\",\"role\":\"cash_from_sales\",\"value_text\":\"310,000.00\",\"unit\":\"万元\",\"quote\":\"| 销售商品、提供劳务收到的现金 | 310,000.00 | 330,000.00 |\",\"section\":\"合并现金流量表\",\"disclosed_yoy\":null},{\"label\":\"经营活动产生的现金流量净额\",\"role\":\"ocf\",\"value_text\":\"(28,450.00)\",\"unit\":\"万元\",\"quote\":\"| 经营活动产生的现金流量净额 | (28,450.00) | 31,000.00 |\",\"section\":\"合并现金流量表\",\"disclosed_yoy\":null},{\"label\":\"投资活动产生的现金流量净额\",\"role\":\"icf\",\"value_text\":\"(41,200.00)\",\"unit\":\"万元\",\"quote\":\"| 投资活动产生的现金流量净额 | (41,200.00) | (35,000.00) |\",\"section\":\"合并现金流量表\",\"disclosed_yoy\":null},{\"label\":\"筹资活动产生的现金流量净额\",\"role\":\"fcf\",\"value_text\":\"55,650.00\",\"unit\":\"万元\",\"quote\":\"| 筹资活动产生的现金流量净额 | 55,650.00 | 12,000.00 |\",\"section\":\"合并现金流量表\",\"disclosed_yoy\":null},{\"label\":\"现金及现金等价物净增加额\",\"role\":\"net_increase\",\"value_text\":\"(14,000.00)\",\"unit\":\"万元\",\"quote\":\"| 现金及现金等价物净增加额 | (14,000.00) | 8,000.00 |\",\"section\":\"合并现金流量表\",\"disclosed_yoy\":null},{\"label\":\"期初现金及现金等价物余额\",\"role\":\"cash_begin\",\"value_text\":\"52,000.00\",\"unit\":\"万元\",\"quote\":\"| 期初现金及现金等价物余额 | 52,000.00 | 44,000.00 |\",\"section\":\"合并现金流量表\",\"disclosed_yoy\":null},{\"label\":\"期末现金及现金等价物余额\",\"role\":\"cash_end\",\"value_text\":\"38,000.00\",\"unit\":\"万元\",\"quote\":\"| 期末现金及现金等价物余额 | 38,000.00 | 52,000.00 |\",\"section\":\"合并现金流量表\",\"disclosed_yoy\":null}]}",
+          "reasoning_content": "",
+          "parsed_json": {
+            "schema_version": "1.0",
+            "company": "宏远新能源装备",
+            "period_label": "2025年报",
+            "period_end": "2025-12-31",
+            "unit": "三张正式表单位",
+            "source": "2025年年度财务报告摘录",
+            "facts": [
+              {
+                "label": "货币资金",
+                "role": "cash",
+                "value_text": "38,000.00",
+                "unit": "万元",
+                "quote": "| 货币资金 | 38,000.00 | 52,000.00 |",
+                "section": "合并资产负债表",
+                "disclosed_yoy": null
+              },
+              {
+                "label": "应收账款",
+                "role": "accounts_receivable",
+                "value_text": "130,000.00",
+                "unit": "万元",
+                "quote": "| 应收账款 | 130,000.00 | 80,000.00 |",
+                "section": "合并资产负债表",
+                "disclosed_yoy": null
+              },
+              {
+                "label": "存货",
+                "role": "inventory",
+                "value_text": "95,000.00",
+                "unit": "万元",
+                "quote": "| 存货 | 95,000.00 | 78,000.00 |",
+                "section": "合并资产负债表",
+                "disclosed_yoy": null
+              },
+              {
+                "label": "流动资产合计",
+                "role": "current_assets",
+                "value_text": "280,000.00",
+                "unit": "万元",
+                "quote": "| 流动资产合计 | 280,000.00 | 225,000.00 |",
+                "section": "合并资产负债表",
+                "disclosed_yoy": null
+              },
+              {
+                "label": "商誉",
+                "role": "goodwill",
+                "value_text": "15,000.00",
+                "unit": "万元",
+                "quote": "| 商誉 | 15,000.00 | 15,000.00 |",
+                "section": "合并资产负债表",
+                "disclosed_yoy": null
+              },
+              {
+                "label": "资产总计",
+                "role": "total_assets",
+                "value_text": "640,000.00",
+                "unit": "万元",
+                "quote": "| 资产总计 | 640,000.00 | 550,000.00 |",
+                "section": "合并资产负债表",
+                "disclosed_yoy": null
+              },
+              {
+                "label": "流动负债合计",
+                "role": "current_liabilities",
+                "value_text": "220,000.00",
+                "unit": "万元",
+                "quote": "| 流动负债合计 | 220,000.00 | 175,000.00 |",
+                "section": "合并资产负债表",
+                "disclosed_yoy": null
+              },
+              {
+                "label": "负债合计",
+                "role": "total_liabilities",
+                "value_text": "360,000.00",
+                "unit": "万元",
+                "quote": "| 负债合计 | 360,000.00 | 300,000.00 |",
+                "section": "合并资产负债表",
+                "disclosed_yoy": null
+              },
+              {
+                "label": "所有者权益合计",
+                "role": "total_equity",
+                "value_text": "280,000.00",
+                "unit": "万元",
+                "quote": "| 所有者权益合计 | 280,000.00 | 250,000.00 |",
+                "section": "合并资产负债表",
+                "disclosed_yoy": null
+              },
+              {
+                "label": "营业收入",
+                "role": "revenue",
+                "value_text": "400,000.00",
+                "unit": "万元",
+                "quote": "| 营业收入 | 400,000.00 | 350,000.00 |",
+                "section": "合并利润表",
+                "disclosed_yoy": null
+              },
+              {
+                "label": "营业成本",
+                "role": "cost",
+                "value_text": "272,000.00",
+                "unit": "万元",
+                "quote": "| 营业成本 | 272,000.00 | 238,000.00 |",
+                "section": "合并利润表",
+                "disclosed_yoy": null
+              },
+              {
+                "label": "净利润",
+                "role": "net_profit",
+                "value_text": "32,000.00",
+                "unit": "万元",
+                "quote": "| 净利润 | 32,000.00 | 28,000.00 |",
+                "section": "合并利润表",
+                "disclosed_yoy": null
+              },
+              {
+                "label": "归属于母公司股东的净利润",
+                "role": "net_profit_parent",
+                "value_text": "30,500.00",
+                "unit": "万元",
+                "quote": "| 归属于母公司股东的净利润 | 30,500.00 | 26,800.00 |",
+                "section": "合并利润表",
+                "disclosed_yoy": null
+              },
+              {
+                "label": "销售商品、提供劳务收到的现金",
+                "role": "cash_from_sales",
+                "value_text": "310,000.00",
+                "unit": "万元",
+                "quote": "| 销售商品、提供劳务收到的现金 | 310,000.00 | 330,000.00 |",
+                "section": "合并现金流量表",
+                "disclosed_yoy": null
+              },
+              {
+                "label": "经营活动产生的现金流量净额",
+                "role": "ocf",
+                "value_text": "(28,450.00)",
+                "unit": "万元",
+                "quote": "| 经营活动产生的现金流量净额 | (28,450.00) | 31,000.00 |",
+                "section": "合并现金流量表",
+                "disclosed_yoy": null
+              },
+              {
+                "label": "投资活动产生的现金流量净额",
+                "role": "icf",
+                "value_text": "(41,200.00)",
+                "unit": "万元",
+                "quote": "| 投资活动产生的现金流量净额 | (41,200.00) | (35,000.00) |",
+                "section": "合并现金流量表",
+                "disclosed_yoy": null
+              },
+              {
+                "label": "筹资活动产生的现金流量净额",
+                "role": "fcf",
+                "value_text": "55,650.00",
+                "unit": "万元",
+                "quote": "| 筹资活动产生的现金流量净额 | 55,650.00 | 12,000.00 |",
+                "section": "合并现金流量表",
+                "disclosed_yoy": null
+              },
+              {
+                "label": "现金及现金等价物净增加额",
+                "role": "net_increase",
+                "value_text": "(14,000.00)",
+                "unit": "万元",
+                "quote": "| 现金及现金等价物净增加额 | (14,000.00) | 8,000.00 |",
+                "section": "合并现金流量表",
+                "disclosed_yoy": null
+              },
+              {
+                "label": "期初现金及现金等价物余额",
+                "role": "cash_begin",
+                "value_text": "52,000.00",
+                "unit": "万元",
+                "quote": "| 期初现金及现金等价物余额 | 52,000.00 | 44,000.00 |",
+                "section": "合并现金流量表",
+                "disclosed_yoy": null
+              },
+              {
+                "label": "期末现金及现金等价物余额",
+                "role": "cash_end",
+                "value_text": "38,000.00",
+                "unit": "万元",
+                "quote": "| 期末现金及现金等价物余额 | 38,000.00 | 52,000.00 |",
+                "section": "合并现金流量表",
+                "disclosed_yoy": null
+              }
+            ]
+          },
+          "parse_error": null,
+          "elapsed_sec": 72.249,
+          "prompt_tokens": 2129,
+          "completion_tokens": 1595,
+          "tokens_per_sec": 24.63,
+          "finish_reason": "stop",
+          "model_name": "Spark-X2.6-4B-Q4_K_M",
+          "request_params": {
+            "thinking": "off",
+            "enable_thinking": false,
+            "reasoning_budget": 0,
+            "temperature": 0.0,
+            "max_tokens": 4096,
+            "seed": 42
+          }
+        },
+        "source_gate": {
+          "accepted_count": 20,
+          "rejected_count": 0,
+          "rejected": [],
+          "enforced": true
+        },
+        "facts_write": {
+          "script": "facts_write.py",
+          "exit_code": 0,
+          "ok": true,
+          "output": {
+            "ok": true,
+            "data": {
+              "written": true,
+              "path": "/Users/sheffett/Desktop/crossfoot-spark-skillhub/tmp_work/crossfoot_off/C02/facts/宏远新能源装备_2025年报.json",
+              "company": "宏远新能源装备",
+              "period_label": "2025年报",
+              "facts": 20,
+              "roles": [
+                "accounts_receivable",
+                "cash",
+                "cash_begin",
+                "cash_end",
+                "cash_from_sales",
+                "cost",
+                "current_assets",
+                "current_liabilities",
+                "fcf",
+                "goodwill",
+                "icf",
+                "inventory",
+                "net_increase",
+                "net_profit",
+                "net_profit_parent",
+                "ocf",
+                "revenue",
+                "total_assets",
+                "total_equity",
+                "total_liabilities"
+              ],
+              "missing_key_roles": null,
+              "warnings": null,
+              "next": "两期都已入库后运行 verify_statements.py 做勾稽+两期信号核验"
+            }
+          },
+          "stderr": null
+        }
+      }
+    },
+    "round2_self_verify": [],
+    "verify_round1": {
+      "script": "verify_statements.py",
+      "exit_code": 0,
+      "ok": true,
+      "output": {
+        "ok": true,
+        "data": {
+          "saved_to": "/Users/sheffett/Desktop/crossfoot-spark-skillhub/tmp_work/crossfoot_off/C02/checks/latest.json",
+          "company": "宏远新能源装备",
+          "periods": {
+            "current": "2025年报",
+            "previous": "2024年报"
+          },
+          "counts": {
+            "break": 0,
+            "high": 2,
+            "medium": 0,
+            "info": 0
+          },
+          "verdict": "RISK 无勾稽破断，但存在高风险信号，逐条核对证据与解释",
+          "ratios": {
+            "current": {
+              "debt_ratio": "56.25",
+              "current_ratio": "1.27",
+              "gross_margin": "32.00",
+              "net_margin": "8.00",
+              "roe": "11.43",
+              "ocf_np": "-0.89",
+              "cash_rev": "0.78"
+            },
+            "previous": {
+              "debt_ratio": "54.55",
+              "current_ratio": "1.29",
+              "gross_margin": "32.00",
+              "net_margin": "8.00",
+              "roe": "11.20",
+              "ocf_np": "1.11",
+              "cash_rev": "0.94"
+            }
+          },
+          "findings": [
+            {
+              "id": "F_002",
+              "check": "ar_gt_rev",
+              "severity": "high",
+              "title": "应收增速远超营收增速",
+              "detail": "应收增速 62.50% vs 营收增速 14.29%（高 48.21pp）",
+              "evidence": [
+                "[f_002] 合并资产负债表｜应收账款：| 应收账款 | 130,000.00 | 80,000.00 |",
+                "[f_002] 合并资产负债表｜应收账款：| 应收账款 | 130,000.00 | 80,000.00 |",
+                "[f_010] 合并利润表｜营业收入：| 营业收入 | 400,000.00 | 350,000.00 |",
+                "[f_010] 合并利润表｜营业收入：| 营业收入 | 400,000.00 | 350,000.00 |"
+              ],
+              "period": "2025年报"
+            },
+            {
+              "id": "F_001",
+              "check": "np_pos_ocf_neg",
+              "severity": "high",
+              "title": "盈利但经营现金流为负",
+              "detail": "净利润 3.20亿 为正，经营现金流净额 -2.84亿 为负",
+              "evidence": [
+                "[f_012] 合并利润表｜净利润：| 净利润 | 32,000.00 | 28,000.00 |",
+                "[f_015] 合并现金流量表｜经营活动产生的现金流量净额：| 经营活动产生的现金流量净额 | (28,450.00) | 31,000.00 |"
+              ],
+              "period": "2025年报"
+            }
+          ],
+          "generated_at": "2026-11-27T09:54:10"
+        }
+      },
+      "stderr": null
+    },
+    "verify_final": {
+      "script": "verify_statements.py",
+      "exit_code": 0,
+      "ok": true,
+      "output": {
+        "ok": true,
+        "data": {
+          "saved_to": "/Users/sheffett/Desktop/crossfoot-spark-skillhub/tmp_work/crossfoot_off/C02/checks/latest.json",
+          "company": "宏远新能源装备",
+          "periods": {
+            "current": "2025年报",
+            "previous": "2024年报"
+          },
+          "counts": {
+            "break": 0,
+            "high": 2,
+            "medium": 0,
+            "info": 0
+          },
+          "verdict": "RISK 无勾稽破断，但存在高风险信号，逐条核对证据与解释",
+          "ratios": {
+            "current": {
+              "debt_ratio": "56.25",
+              "current_ratio": "1.27",
+              "gross_margin": "32.00",
+              "net_margin": "8.00",
+              "roe": "11.43",
+              "ocf_np": "-0.89",
+              "cash_rev": "0.78"
+            },
+            "previous": {
+              "debt_ratio": "54.55",
+              "current_ratio": "1.29",
+              "gross_margin": "32.00",
+              "net_margin": "8.00",
+              "roe": "11.20",
+              "ocf_np": "1.11",
+              "cash_rev": "0.94"
+            }
+          },
+          "findings": [
+            {
+              "id": "F_002",
+              "check": "ar_gt_rev",
+              "severity": "high",
+              "title": "应收增速远超营收增速",
+              "detail": "应收增速 62.50% vs 营收增速 14.29%（高 48.21pp）",
+              "evidence": [
+                "[f_002] 合并资产负债表｜应收账款：| 应收账款 | 130,000.00 | 80,000.00 |",
+                "[f_002] 合并资产负债表｜应收账款：| 应收账款 | 130,000.00 | 80,000.00 |",
+                "[f_010] 合并利润表｜营业收入：| 营业收入 | 400,000.00 | 350,000.00 |",
+                "[f_010] 合并利润表｜营业收入：| 营业收入 | 400,000.00 | 350,000.00 |"
+              ],
+              "period": "2025年报"
+            },
+            {
+              "id": "F_001",
+              "check": "np_pos_ocf_neg",
+              "severity": "high",
+              "title": "盈利但经营现金流为负",
+              "detail": "净利润 3.20亿 为正，经营现金流净额 -2.84亿 为负",
+              "evidence": [
+                "[f_012] 合并利润表｜净利润：| 净利润 | 32,000.00 | 28,000.00 |",
+                "[f_015] 合并现金流量表｜经营活动产生的现金流量净额：| 经营活动产生的现金流量净额 | (28,450.00) | 31,000.00 |"
+              ],
+              "period": "2025年报"
+            }
+          ],
+          "generated_at": "2026-11-27T09:54:10"
+        }
+      },
+      "stderr": null
+    },
+    "render_report": {
+      "script": "render_report.py",
+      "exit_code": 0,
+      "ok": true,
+      "output": {
+        "ok": true,
+        "data": {
+          "path": "/Users/sheffett/Desktop/crossfoot-spark-skillhub/tmp_work/crossfoot_off/C02/reports/crossfoot_宏远新能源装备_2025年报.html",
+          "verdict": "RISK 无勾稽破断，但存在高风险信号，逐条核对证据与解释"
+        }
+      },
+      "stderr": null
+    },
+    "check_delivery": {
+      "script": "check_delivery.py",
+      "exit_code": 0,
+      "ok": true,
+      "output": {
+        "ok": true,
+        "data": {
+          "checks": [
+            {
+              "check": "facts",
+              "ok": true,
+              "issues": null
+            },
+            {
+              "check": "result",
+              "ok": true,
+              "issues": null
+            },
+            {
+              "check": "report",
+              "ok": true,
+              "issues": null
+            }
+          ],
+          "verdict": "PASS 可以交付"
+        }
+      },
+      "stderr": null
+    },
+    "self_verify_outcome": "no_break_needed",
+    "total_elapsed_sec": 139.486,
+    "total_prompt_tokens": 4120,
+    "total_completion_tokens": 3056,
+    "final_facts": {
+      "2024年报": {
+        "schema_version": "1.0",
+        "company": "宏远新能源装备",
+        "period_label": "2024年报",
+        "period_end": "2024-12-31",
+        "unit": "万元",
+        "source": "2025年年度财务报告摘录（含2024年同期对比列）",
+        "facts": [
+          {
+            "label": "货币资金",
+            "role": "cash",
+            "value_text": "52,000.00",
+            "unit": "万元",
+            "quote": "| 货币资金 | 38,000.00 | 52,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "应收账款",
+            "role": "accounts_receivable",
+            "value_text": "80,000.00",
+            "unit": "万元",
+            "quote": "| 应收账款 | 130,000.00 | 80,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "存货",
+            "role": "inventory",
+            "value_text": "78,000.00",
+            "unit": "万元",
+            "quote": "| 存货 | 95,000.00 | 78,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "流动资产合计",
+            "role": "current_assets",
+            "value_text": "225,000.00",
+            "unit": "万元",
+            "quote": "| 流动资产合计 | 280,000.00 | 225,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "商誉",
+            "role": "goodwill",
+            "value_text": "15,000.00",
+            "unit": "万元",
+            "quote": "| 商誉 | 15,000.00 | 15,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "资产总计",
+            "role": "total_assets",
+            "value_text": "550,000.00",
+            "unit": "万元",
+            "quote": "| 资产总计 | 640,000.00 | 550,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "流动负债合计",
+            "role": "current_liabilities",
+            "value_text": "175,000.00",
+            "unit": "万元",
+            "quote": "| 流动负债合计 | 220,000.00 | 175,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "负债合计",
+            "role": "total_liabilities",
+            "value_text": "300,000.00",
+            "unit": "万元",
+            "quote": "| 负债合计 | 360,000.00 | 300,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "所有者权益合计",
+            "role": "total_equity",
+            "value_text": "250,000.00",
+            "unit": "万元",
+            "quote": "| 所有者权益合计 | 280,000.00 | 250,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "营业收入",
+            "role": "revenue",
+            "value_text": "350,000.00",
+            "unit": "万元",
+            "quote": "| 营业收入 | 400,000.00 | 350,000.00 |",
+            "section": "合并利润表"
+          },
+          {
+            "label": "营业成本",
+            "role": "cost",
+            "value_text": "238,000.00",
+            "unit": "万元",
+            "quote": "| 营业成本 | 272,000.00 | 238,000.00 |",
+            "section": "合并利润表"
+          },
+          {
+            "label": "净利润",
+            "role": "net_profit",
+            "value_text": "28,000.00",
+            "unit": "万元",
+            "quote": "| 净利润 | 32,000.00 | 28,000.00 |",
+            "section": "合并利润表"
+          },
+          {
+            "label": "归属于母公司股东的净利润",
+            "role": "net_profit_parent",
+            "value_text": "26,800.00",
+            "unit": "万元",
+            "quote": "| 归属于母公司股东的净利润 | 30,500.00 | 26,800.00 |",
+            "section": "合并利润表"
+          },
+          {
+            "label": "销售商品、提供劳务收到的现金",
+            "role": "cash_from_sales",
+            "value_text": "330,000.00",
+            "unit": "万元",
+            "quote": "| 销售商品、提供劳务收到的现金 | 310,000.00 | 330,000.00 |",
+            "section": "合并现金流量表"
+          },
+          {
+            "label": "经营活动产生的现金流量净额",
+            "role": "ocf",
+            "value_text": "31,000.00",
+            "unit": "万元",
+            "quote": "| 经营活动产生的现金流量净额 | (28,450.00) | 31,000.00 |",
+            "section": "合并现金流量表"
+          },
+          {
+            "label": "投资活动产生的现金流量净额",
+            "role": "icf",
+            "value_text": "(35,000.00)",
+            "unit": "万元",
+            "quote": "| 投资活动产生的现金流量净额 | (41,200.00) | (35,000.00) |",
+            "section": "合并现金流量表"
+          },
+          {
+            "label": "筹资活动产生的现金流量净额",
+            "role": "fcf",
+            "value_text": "12,000.00",
+            "unit": "万元",
+            "quote": "| 筹资活动产生的现金流量净额 | 55,650.00 | 12,000.00 |",
+            "section": "合并现金流量表"
+          },
+          {
+            "label": "现金及现金等价物净增加额",
+            "role": "net_increase",
+            "value_text": "8,000.00",
+            "unit": "万元",
+            "quote": "| 现金及现金等价物净增加额 | (14,000.00) | 8,000.00 |",
+            "section": "合并现金流量表"
+          },
+          {
+            "label": "期初现金及现金等价物余额",
+            "role": "cash_begin",
+            "value_text": "44,000.00",
+            "unit": "万元",
+            "quote": "| 期初现金及现金等价物余额 | 52,000.00 | 44,000.00 |",
+            "section": "合并现金流量表"
+          },
+          {
+            "label": "期末现金及现金等价物余额",
+            "role": "cash_end",
+            "value_text": "52,000.00",
+            "unit": "万元",
+            "quote": "| 期末现金及现金等价物余额 | 38,000.00 | 52,000.00 |",
+            "section": "合并现金流量表"
+          }
+        ]
+      },
+      "2025年报": {
+        "schema_version": "1.0",
+        "company": "宏远新能源装备",
+        "period_label": "2025年报",
+        "period_end": "2025-12-31",
+        "unit": "万元",
+        "source": "2025年年度财务报告摘录",
+        "facts": [
+          {
+            "label": "货币资金",
+            "role": "cash",
+            "value_text": "38,000.00",
+            "unit": "万元",
+            "quote": "| 货币资金 | 38,000.00 | 52,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "应收账款",
+            "role": "accounts_receivable",
+            "value_text": "130,000.00",
+            "unit": "万元",
+            "quote": "| 应收账款 | 130,000.00 | 80,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "存货",
+            "role": "inventory",
+            "value_text": "95,000.00",
+            "unit": "万元",
+            "quote": "| 存货 | 95,000.00 | 78,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "流动资产合计",
+            "role": "current_assets",
+            "value_text": "280,000.00",
+            "unit": "万元",
+            "quote": "| 流动资产合计 | 280,000.00 | 225,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "商誉",
+            "role": "goodwill",
+            "value_text": "15,000.00",
+            "unit": "万元",
+            "quote": "| 商誉 | 15,000.00 | 15,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "资产总计",
+            "role": "total_assets",
+            "value_text": "640,000.00",
+            "unit": "万元",
+            "quote": "| 资产总计 | 640,000.00 | 550,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "流动负债合计",
+            "role": "current_liabilities",
+            "value_text": "220,000.00",
+            "unit": "万元",
+            "quote": "| 流动负债合计 | 220,000.00 | 175,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "负债合计",
+            "role": "total_liabilities",
+            "value_text": "360,000.00",
+            "unit": "万元",
+            "quote": "| 负债合计 | 360,000.00 | 300,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "所有者权益合计",
+            "role": "total_equity",
+            "value_text": "280,000.00",
+            "unit": "万元",
+            "quote": "| 所有者权益合计 | 280,000.00 | 250,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "营业收入",
+            "role": "revenue",
+            "value_text": "400,000.00",
+            "unit": "万元",
+            "quote": "| 营业收入 | 400,000.00 | 350,000.00 |",
+            "section": "合并利润表"
+          },
+          {
+            "label": "营业成本",
+            "role": "cost",
+            "value_text": "272,000.00",
+            "unit": "万元",
+            "quote": "| 营业成本 | 272,000.00 | 238,000.00 |",
+            "section": "合并利润表"
+          },
+          {
+            "label": "净利润",
+            "role": "net_profit",
+            "value_text": "32,000.00",
+            "unit": "万元",
+            "quote": "| 净利润 | 32,000.00 | 28,000.00 |",
+            "section": "合并利润表"
+          },
+          {
+            "label": "归属于母公司股东的净利润",
+            "role": "net_profit_parent",
+            "value_text": "30,500.00",
+            "unit": "万元",
+            "quote": "| 归属于母公司股东的净利润 | 30,500.00 | 26,800.00 |",
+            "section": "合并利润表"
+          },
+          {
+            "label": "销售商品、提供劳务收到的现金",
+            "role": "cash_from_sales",
+            "value_text": "310,000.00",
+            "unit": "万元",
+            "quote": "| 销售商品、提供劳务收到的现金 | 310,000.00 | 330,000.00 |",
+            "section": "合并现金流量表"
+          },
+          {
+            "label": "经营活动产生的现金流量净额",
+            "role": "ocf",
+            "value_text": "(28,450.00)",
+            "unit": "万元",
+            "quote": "| 经营活动产生的现金流量净额 | (28,450.00) | 31,000.00 |",
+            "section": "合并现金流量表"
+          },
+          {
+            "label": "投资活动产生的现金流量净额",
+            "role": "icf",
+            "value_text": "(41,200.00)",
+            "unit": "万元",
+            "quote": "| 投资活动产生的现金流量净额 | (41,200.00) | (35,000.00) |",
+            "section": "合并现金流量表"
+          },
+          {
+            "label": "筹资活动产生的现金流量净额",
+            "role": "fcf",
+            "value_text": "55,650.00",
+            "unit": "万元",
+            "quote": "| 筹资活动产生的现金流量净额 | 55,650.00 | 12,000.00 |",
+            "section": "合并现金流量表"
+          },
+          {
+            "label": "现金及现金等价物净增加额",
+            "role": "net_increase",
+            "value_text": "(14,000.00)",
+            "unit": "万元",
+            "quote": "| 现金及现金等价物净增加额 | (14,000.00) | 8,000.00 |",
+            "section": "合并现金流量表"
+          },
+          {
+            "label": "期初现金及现金等价物余额",
+            "role": "cash_begin",
+            "value_text": "52,000.00",
+            "unit": "万元",
+            "quote": "| 期初现金及现金等价物余额 | 52,000.00 | 44,000.00 |",
+            "section": "合并现金流量表"
+          },
+          {
+            "label": "期末现金及现金等价物余额",
+            "role": "cash_end",
+            "value_text": "38,000.00",
+            "unit": "万元",
+            "quote": "| 期末现金及现金等价物余额 | 38,000.00 | 52,000.00 |",
+            "section": "合并现金流量表"
+          }
+        ]
+      }
+    }
+  },
+  "evaluation": {
+    "case_id": "C02",
+    "company": "宏远新能源装备",
+    "mode": "crossfoot",
+    "thinking": "off",
+    "total_gold_fields": 40,
+    "exact_yuan_matches": 40,
+    "field_accuracy_pct": 100.0,
+    "missing_fields": 0,
+    "wrong_value_or_unit": 0,
+    "hallucinated_extra_roles": 0,
+    "source_gate_rejections": 0,
+    "gold_verdict": "RISK",
+    "pred_verdict": "RISK",
+    "verdict_match": true,
+    "gold_checks": [
+      "ar_gt_rev",
+      "np_pos_ocf_neg"
+    ],
+    "pred_checks": [
+      "ar_gt_rev",
+      "np_pos_ocf_neg"
+    ],
+    "checks_exact_match": true,
+    "delivery_gate_pass": true,
+    "self_verify_outcome": "no_break_needed",
+    "elapsed_sec": 139.486,
+    "field_diffs": []
+  }
+}

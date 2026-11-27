@@ -1,0 +1,1099 @@
+{
+  "trace": {
+    "case_id": "C03",
+    "company": "盛世并购医疗",
+    "mode": "crossfoot",
+    "thinking": "off",
+    "enable_self_verify": true,
+    "round1": {
+      "2024年报": {
+        "period_label": "2024年报",
+        "period_end": "2024-12-31",
+        "spark_response": {
+          "ok": true,
+          "raw_content": "{\"schema_version\":\"1.0\",\"company\":\"盛世并购医疗\",\"period_label\":\"2024年报\",\"period_end\":\"2024-12-31\",\"unit\":\"三张正式表单位\",\"source\":\"2025年年度财务报告摘录（含2024年同期对比列）\",\"facts\":[{\"label\":\"货币资金\",\"role\":\"cash\",\"value_text\":\"40,000.00\",\"unit\":\"万元\",\"quote\":\"| 货币资金 | 45,000.00 | 40,000.00 |\",\"section\":\"合并资产负债表\"},{\"label\":\"应收账款\",\"role\":\"accounts_receivable\",\"value_text\":\"58,000.00\",\"unit\":\"万元\",\"quote\":\"| 应收账款 | 62,000.00 | 58,000.00 |\",\"section\":\"合并资产负债表\"},{\"label\":\"存货\",\"role\":\"inventory\",\"value_text\":\"44,000.00\",\"unit\":\"万元\",\"quote\":\"| 存货 | 48,000.00 | 44,000.00 |\",\"section\":\"合并资产负债表\"},{\"label\":\"流动资产合计\",\"role\":\"current_assets\",\"value_text\":\"155,000.00\",\"unit\":\"万元\",\"quote\":\"| 流动资产合计 | 170,000.00 | 155,000.00 |\",\"section\":\"合并资产负债表\"},{\"label\":\"商誉\",\"role\":\"goodwill\",\"value_text\":\"65,000.00\",\"unit\":\"万元\",\"quote\":\"| 商誉 | 135,000.00 | 65,000.00 |\",\"section\":\"合并资产负债表\"},{\"label\":\"资产总计\",\"role\":\"total_assets\",\"value_text\":\"560,000.00\",\"unit\":\"万元\",\"quote\":\"| 资产总计 | 800,000.00 | 560,000.00 |\",\"section\":\"合并资产负债表\"},{\"label\":\"流动负债合计\",\"role\":\"current_liabilities\",\"value_text\":\"180,000.00\",\"unit\":\"万元\",\"quote\":\"| 流动负债合计 | 290,000.00 | 180,000.00 |\",\"section\":\"合并资产负债表\"},{\"label\":\"负债合计\",\"role\":\"total_liabilities\",\"value_text\":\"315,000.00\",\"unit\":\"万元\",\"quote\":\"| 负债合计 | 550,000.00 | 315,000.00 |\",\"section\":\"合并资产负债表\"},{\"label\":\"所有者权益合计\",\"role\":\"total_equity\",\"value_text\":\"245,000.00\",\"unit\":\"万元\",\"quote\":\"| 所有者权益合计 | 250,000.00 | 245,000.00 |\",\"section\":\"合并资产负债表\"},{\"label\":\"营业收入\",\"role\":\"revenue\",\"value_text\":\"285,000.00\",\"unit\":\"万元\",\"quote\":\"| 营业收入 | 310,000.00 | 285,000.00 |\",\"section\":\"合并利润表\"},{\"label\":\"营业成本\",\"role\":\"cost\",\"value_text\":\"159,600.00\",\"unit\":\"万元\",\"quote\":\"| 营业成本 | 170,500.00 | 159,600.00 |\",\"section\":\"合并利润表\"},{\"label\":\"净利润\",\"role\":\"net_profit\",\"value_text\":\"38,000.00\",\"unit\":\"万元\",\"quote\":\"| 净利润 | 42,000.00 | 38,000.00 |\",\"section\":\"合并利润表\"},{\"label\":\"归属于母公司股东的净利润\",\"role\":\"net_profit_parent\",\"value_text\":\"35,500.00\",\"unit\":\"万元\",\"quote\":\"| 归属于母公司股东的净利润 | 39,000.00 | 35,500.00 |\",\"section\":\"合并利润表\"},{\"label\":\"销售商品、提供劳务收到的现金\",\"role\":\"cash_from_sales\",\"value_text\":\"280,000.00\",\"unit\":\"万元\",\"quote\":\"| 销售商品、提供劳务收到的现金 | 295,000.00 | 280,000.00 |\",\"section\":\"合并现金流量表\"},{\"label\":\"经营活动产生的现金流量净额\",\"role\":\"ocf\",\"value_text\":\"34,000.00\",\"unit\":\"万元\",\"quote\":\"| 经营活动产生的现金流量净额 | 14,280.00 | 34,000.00 |\",\"section\":\"合并现金流量表\"},{\"label\":\"投资活动产生的现金流量净额\",\"role\":\"icf\",\"value_text\":\"-45,000.00\",\"unit\":\"万元\",\"quote\":\"| 投资活动产生的现金流量净额 | -195,000.00 | -45,000.00 |\",\"section\":\"合并现金流量表\"},{\"label\":\"筹资活动产生的现金流量净额\",\"role\":\"fcf\",\"value_text\":\"16,000.00\",\"unit\":\"万元\",\"quote\":\"| 筹资活动产生的现金流量净额 | 185,720.00 | 16,000.00 |\",\"section\":\"合并现金流量表\"},{\"label\":\"现金及现金等价物净增加额\",\"role\":\"net_increase\",\"value_text\":\"5,000.00\",\"unit\":\"万元\",\"quote\":\"| 现金及现金等价物净增加额 | 5,000.00 | 5,000.00 |\",\"section\":\"合并现金流量表\"},{\"label\":\"期初现金及现金等价物余额\",\"role\":\"cash_begin\",\"value_text\":\"35,000.00\",\"unit\":\"万元\",\"quote\":\"| 期初现金及现金等价物余额 | 40,000.00 | 35,000.00 |\",\"section\":\"合并现金流量表\"},{\"label\":\"期末现金及现金等价物余额\",\"role\":\"cash_end\",\"value_text\":\"40,000.00\",\"unit\":\"万元\",\"quote\":\"| 期末现金及现金等价物余额 | 45,000.00 | 40,000.00 |\",\"section\":\"合并现金流量表\"}]}",
+          "reasoning_content": "",
+          "parsed_json": {
+            "schema_version": "1.0",
+            "company": "盛世并购医疗",
+            "period_label": "2024年报",
+            "period_end": "2024-12-31",
+            "unit": "三张正式表单位",
+            "source": "2025年年度财务报告摘录（含2024年同期对比列）",
+            "facts": [
+              {
+                "label": "货币资金",
+                "role": "cash",
+                "value_text": "40,000.00",
+                "unit": "万元",
+                "quote": "| 货币资金 | 45,000.00 | 40,000.00 |",
+                "section": "合并资产负债表"
+              },
+              {
+                "label": "应收账款",
+                "role": "accounts_receivable",
+                "value_text": "58,000.00",
+                "unit": "万元",
+                "quote": "| 应收账款 | 62,000.00 | 58,000.00 |",
+                "section": "合并资产负债表"
+              },
+              {
+                "label": "存货",
+                "role": "inventory",
+                "value_text": "44,000.00",
+                "unit": "万元",
+                "quote": "| 存货 | 48,000.00 | 44,000.00 |",
+                "section": "合并资产负债表"
+              },
+              {
+                "label": "流动资产合计",
+                "role": "current_assets",
+                "value_text": "155,000.00",
+                "unit": "万元",
+                "quote": "| 流动资产合计 | 170,000.00 | 155,000.00 |",
+                "section": "合并资产负债表"
+              },
+              {
+                "label": "商誉",
+                "role": "goodwill",
+                "value_text": "65,000.00",
+                "unit": "万元",
+                "quote": "| 商誉 | 135,000.00 | 65,000.00 |",
+                "section": "合并资产负债表"
+              },
+              {
+                "label": "资产总计",
+                "role": "total_assets",
+                "value_text": "560,000.00",
+                "unit": "万元",
+                "quote": "| 资产总计 | 800,000.00 | 560,000.00 |",
+                "section": "合并资产负债表"
+              },
+              {
+                "label": "流动负债合计",
+                "role": "current_liabilities",
+                "value_text": "180,000.00",
+                "unit": "万元",
+                "quote": "| 流动负债合计 | 290,000.00 | 180,000.00 |",
+                "section": "合并资产负债表"
+              },
+              {
+                "label": "负债合计",
+                "role": "total_liabilities",
+                "value_text": "315,000.00",
+                "unit": "万元",
+                "quote": "| 负债合计 | 550,000.00 | 315,000.00 |",
+                "section": "合并资产负债表"
+              },
+              {
+                "label": "所有者权益合计",
+                "role": "total_equity",
+                "value_text": "245,000.00",
+                "unit": "万元",
+                "quote": "| 所有者权益合计 | 250,000.00 | 245,000.00 |",
+                "section": "合并资产负债表"
+              },
+              {
+                "label": "营业收入",
+                "role": "revenue",
+                "value_text": "285,000.00",
+                "unit": "万元",
+                "quote": "| 营业收入 | 310,000.00 | 285,000.00 |",
+                "section": "合并利润表"
+              },
+              {
+                "label": "营业成本",
+                "role": "cost",
+                "value_text": "159,600.00",
+                "unit": "万元",
+                "quote": "| 营业成本 | 170,500.00 | 159,600.00 |",
+                "section": "合并利润表"
+              },
+              {
+                "label": "净利润",
+                "role": "net_profit",
+                "value_text": "38,000.00",
+                "unit": "万元",
+                "quote": "| 净利润 | 42,000.00 | 38,000.00 |",
+                "section": "合并利润表"
+              },
+              {
+                "label": "归属于母公司股东的净利润",
+                "role": "net_profit_parent",
+                "value_text": "35,500.00",
+                "unit": "万元",
+                "quote": "| 归属于母公司股东的净利润 | 39,000.00 | 35,500.00 |",
+                "section": "合并利润表"
+              },
+              {
+                "label": "销售商品、提供劳务收到的现金",
+                "role": "cash_from_sales",
+                "value_text": "280,000.00",
+                "unit": "万元",
+                "quote": "| 销售商品、提供劳务收到的现金 | 295,000.00 | 280,000.00 |",
+                "section": "合并现金流量表"
+              },
+              {
+                "label": "经营活动产生的现金流量净额",
+                "role": "ocf",
+                "value_text": "34,000.00",
+                "unit": "万元",
+                "quote": "| 经营活动产生的现金流量净额 | 14,280.00 | 34,000.00 |",
+                "section": "合并现金流量表"
+              },
+              {
+                "label": "投资活动产生的现金流量净额",
+                "role": "icf",
+                "value_text": "-45,000.00",
+                "unit": "万元",
+                "quote": "| 投资活动产生的现金流量净额 | -195,000.00 | -45,000.00 |",
+                "section": "合并现金流量表"
+              },
+              {
+                "label": "筹资活动产生的现金流量净额",
+                "role": "fcf",
+                "value_text": "16,000.00",
+                "unit": "万元",
+                "quote": "| 筹资活动产生的现金流量净额 | 185,720.00 | 16,000.00 |",
+                "section": "合并现金流量表"
+              },
+              {
+                "label": "现金及现金等价物净增加额",
+                "role": "net_increase",
+                "value_text": "5,000.00",
+                "unit": "万元",
+                "quote": "| 现金及现金等价物净增加额 | 5,000.00 | 5,000.00 |",
+                "section": "合并现金流量表"
+              },
+              {
+                "label": "期初现金及现金等价物余额",
+                "role": "cash_begin",
+                "value_text": "35,000.00",
+                "unit": "万元",
+                "quote": "| 期初现金及现金等价物余额 | 40,000.00 | 35,000.00 |",
+                "section": "合并现金流量表"
+              },
+              {
+                "label": "期末现金及现金等价物余额",
+                "role": "cash_end",
+                "value_text": "40,000.00",
+                "unit": "万元",
+                "quote": "| 期末现金及现金等价物余额 | 45,000.00 | 40,000.00 |",
+                "section": "合并现金流量表"
+              }
+            ]
+          },
+          "parse_error": null,
+          "elapsed_sec": 65.865,
+          "prompt_tokens": 1987,
+          "completion_tokens": 1456,
+          "tokens_per_sec": 24.7,
+          "finish_reason": "stop",
+          "model_name": "Spark-X2.6-4B-Q4_K_M",
+          "request_params": {
+            "thinking": "off",
+            "enable_thinking": false,
+            "reasoning_budget": 0,
+            "temperature": 0.0,
+            "max_tokens": 4096,
+            "seed": 42
+          }
+        },
+        "source_gate": {
+          "accepted_count": 20,
+          "rejected_count": 0,
+          "rejected": [],
+          "enforced": true
+        },
+        "facts_write": {
+          "script": "facts_write.py",
+          "exit_code": 0,
+          "ok": true,
+          "output": {
+            "ok": true,
+            "data": {
+              "written": true,
+              "path": "/Users/sheffett/Desktop/crossfoot-spark-skillhub/tmp_work/crossfoot_off/C03/facts/盛世并购医疗_2024年报.json",
+              "company": "盛世并购医疗",
+              "period_label": "2024年报",
+              "facts": 20,
+              "roles": [
+                "accounts_receivable",
+                "cash",
+                "cash_begin",
+                "cash_end",
+                "cash_from_sales",
+                "cost",
+                "current_assets",
+                "current_liabilities",
+                "fcf",
+                "goodwill",
+                "icf",
+                "inventory",
+                "net_increase",
+                "net_profit",
+                "net_profit_parent",
+                "ocf",
+                "revenue",
+                "total_assets",
+                "total_equity",
+                "total_liabilities"
+              ],
+              "missing_key_roles": null,
+              "warnings": null,
+              "next": "两期都已入库后运行 verify_statements.py 做勾稽+两期信号核验"
+            }
+          },
+          "stderr": null
+        }
+      },
+      "2025年报": {
+        "period_label": "2025年报",
+        "period_end": "2025-12-31",
+        "spark_response": {
+          "ok": true,
+          "raw_content": "{\"schema_version\":\"1.0\",\"company\":\"盛世并购医疗\",\"period_label\":\"2025年报\",\"period_end\":\"2025-12-31\",\"unit\":\"三张正式表单位\",\"source\":\"2025年年度财务报告摘录\",\"facts\":[{\"label\":\"货币资金\",\"role\":\"cash\",\"value_text\":\"45,000.00\",\"unit\":\"万元\",\"quote\":\"| 货币资金 | 45,000.00 | 40,000.00 |\",\"section\":\"合并资产负债表\",\"disclosed_yoy\":\"\"},{\"label\":\"应收账款\",\"role\":\"accounts_receivable\",\"value_text\":\"62,000.00\",\"unit\":\"万元\",\"quote\":\"| 应收账款 | 62,000.00 | 58,000.00 |\",\"section\":\"合并资产负债表\",\"disclosed_yoy\":\"\"},{\"label\":\"存货\",\"role\":\"inventory\",\"value_text\":\"48,000.00\",\"unit\":\"万元\",\"quote\":\"| 存货 | 48,000.00 | 44,000.00 |\",\"section\":\"合并资产负债表\",\"disclosed_yoy\":\"\"},{\"label\":\"流动资产合计\",\"role\":\"current_assets\",\"value_text\":\"170,000.00\",\"unit\":\"万元\",\"quote\":\"| 流动资产合计 | 170,000.00 | 155,000.00 |\",\"section\":\"合并资产负债表\",\"disclosed_yoy\":\"\"},{\"label\":\"商誉\",\"role\":\"goodwill\",\"value_text\":\"135,000.00\",\"unit\":\"万元\",\"quote\":\"| 商誉 | 135,000.00 | 65,000.00 |\",\"section\":\"合并资产负债表\",\"disclosed_yoy\":\"\"},{\"label\":\"资产总计\",\"role\":\"total_assets\",\"value_text\":\"800,000.00\",\"unit\":\"万元\",\"quote\":\"| 资产总计 | 800,000.00 | 560,000.00 |\",\"section\":\"合并资产负债表\",\"disclosed_yoy\":\"\"},{\"label\":\"流动负债合计\",\"role\":\"current_liabilities\",\"value_text\":\"290,000.00\",\"unit\":\"万元\",\"quote\":\"| 流动负债合计 | 290,000.00 | 180,000.00 |\",\"section\":\"合并资产负债表\",\"disclosed_yoy\":\"\"},{\"label\":\"负债合计\",\"role\":\"total_liabilities\",\"value_text\":\"550,000.00\",\"unit\":\"万元\",\"quote\":\"| 负债合计 | 550,000.00 | 315,000.00 |\",\"section\":\"合并资产负债表\",\"disclosed_yoy\":\"\"},{\"label\":\"所有者权益合计\",\"role\":\"total_equity\",\"value_text\":\"250,000.00\",\"unit\":\"万元\",\"quote\":\"| 所有者权益合计 | 250,000.00 | 245,000.00 |\",\"section\":\"合并资产负债表\",\"disclosed_yoy\":\"\"},{\"label\":\"营业收入\",\"role\":\"revenue\",\"value_text\":\"310,000.00\",\"unit\":\"万元\",\"quote\":\"| 营业收入 | 310,000.00 | 285,000.00 |\",\"section\":\"合并利润表\",\"disclosed_yoy\":\"\"},{\"label\":\"营业成本\",\"role\":\"cost\",\"value_text\":\"170,500.00\",\"unit\":\"万元\",\"quote\":\"| 营业成本 | 170,500.00 | 159,600.00 |\",\"section\":\"合并利润表\",\"disclosed_yoy\":\"\"},{\"label\":\"净利润\",\"role\":\"net_profit\",\"value_text\":\"42,000.00\",\"unit\":\"万元\",\"quote\":\"| 净利润 | 42,000.00 | 38,000.00 |\",\"section\":\"合并利润表\",\"disclosed_yoy\":\"\"},{\"label\":\"归属于母公司股东的净利润\",\"role\":\"net_profit_parent\",\"value_text\":\"39,000.00\",\"unit\":\"万元\",\"quote\":\"| 归属于母公司股东的净利润 | 39,000.00 | 35,500.00 |\",\"section\":\"合并利润表\",\"disclosed_yoy\":\"\"},{\"label\":\"销售商品、提供劳务收到的现金\",\"role\":\"cash_from_sales\",\"value_text\":\"295,000.00\",\"unit\":\"万元\",\"quote\":\"| 销售商品、提供劳务收到的现金 | 295,000.00 | 280,000.00 |\",\"section\":\"合并现金流量表\",\"disclosed_yoy\":\"\"},{\"label\":\"经营活动产生的现金流量净额\",\"role\":\"ocf\",\"value_text\":\"14,280.00\",\"unit\":\"万元\",\"quote\":\"| 经营活动产生的现金流量净额 | 14,280.00 | 34,000.00 |\",\"section\":\"合并现金流量表\",\"disclosed_yoy\":\"\"},{\"label\":\"投资活动产生的现金流量净额\",\"role\":\"icf\",\"value_text\":\"-195,000.00\",\"unit\":\"万元\",\"quote\":\"| 投资活动产生的现金流量净额 | -195,000.00 | -45,000.00 |\",\"section\":\"合并现金流量表\",\"disclosed_yoy\":\"\"},{\"label\":\"筹资活动产生的现金流量净额\",\"role\":\"fcf\",\"value_text\":\"185,720.00\",\"unit\":\"万元\",\"quote\":\"| 筹资活动产生的现金流量净额 | 185,720.00 | 16,000.00 |\",\"section\":\"合并现金流量表\",\"disclosed_yoy\":\"\"},{\"label\":\"现金及现金等价物净增加额\",\"role\":\"net_increase\",\"value_text\":\"5,000.00\",\"unit\":\"万元\",\"quote\":\"| 现金及现金等价物净增加额 | 5,000.00 | 5,000.00 |\",\"section\":\"合并现金流量表\",\"disclosed_yoy\":\"\"},{\"label\":\"期初现金及现金等价物余额\",\"role\":\"cash_begin\",\"value_text\":\"40,000.00\",\"unit\":\"万元\",\"quote\":\"| 期初现金及现金等价物余额 | 40,000.00 | 35,000.00 |\",\"section\":\"合并现金流量表\",\"disclosed_yoy\":\"\"},{\"label\":\"期末现金及现金等价物余额\",\"role\":\"cash_end\",\"value_text\":\"45,000.00\",\"unit\":\"万元\",\"quote\":\"| 期末现金及现金等价物余额 | 45,000.00 | 40,000.00 |\",\"section\":\"合并现金流量表\",\"disclosed_yoy\":\"\"}]}",
+          "reasoning_content": "",
+          "parsed_json": {
+            "schema_version": "1.0",
+            "company": "盛世并购医疗",
+            "period_label": "2025年报",
+            "period_end": "2025-12-31",
+            "unit": "三张正式表单位",
+            "source": "2025年年度财务报告摘录",
+            "facts": [
+              {
+                "label": "货币资金",
+                "role": "cash",
+                "value_text": "45,000.00",
+                "unit": "万元",
+                "quote": "| 货币资金 | 45,000.00 | 40,000.00 |",
+                "section": "合并资产负债表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "应收账款",
+                "role": "accounts_receivable",
+                "value_text": "62,000.00",
+                "unit": "万元",
+                "quote": "| 应收账款 | 62,000.00 | 58,000.00 |",
+                "section": "合并资产负债表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "存货",
+                "role": "inventory",
+                "value_text": "48,000.00",
+                "unit": "万元",
+                "quote": "| 存货 | 48,000.00 | 44,000.00 |",
+                "section": "合并资产负债表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "流动资产合计",
+                "role": "current_assets",
+                "value_text": "170,000.00",
+                "unit": "万元",
+                "quote": "| 流动资产合计 | 170,000.00 | 155,000.00 |",
+                "section": "合并资产负债表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "商誉",
+                "role": "goodwill",
+                "value_text": "135,000.00",
+                "unit": "万元",
+                "quote": "| 商誉 | 135,000.00 | 65,000.00 |",
+                "section": "合并资产负债表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "资产总计",
+                "role": "total_assets",
+                "value_text": "800,000.00",
+                "unit": "万元",
+                "quote": "| 资产总计 | 800,000.00 | 560,000.00 |",
+                "section": "合并资产负债表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "流动负债合计",
+                "role": "current_liabilities",
+                "value_text": "290,000.00",
+                "unit": "万元",
+                "quote": "| 流动负债合计 | 290,000.00 | 180,000.00 |",
+                "section": "合并资产负债表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "负债合计",
+                "role": "total_liabilities",
+                "value_text": "550,000.00",
+                "unit": "万元",
+                "quote": "| 负债合计 | 550,000.00 | 315,000.00 |",
+                "section": "合并资产负债表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "所有者权益合计",
+                "role": "total_equity",
+                "value_text": "250,000.00",
+                "unit": "万元",
+                "quote": "| 所有者权益合计 | 250,000.00 | 245,000.00 |",
+                "section": "合并资产负债表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "营业收入",
+                "role": "revenue",
+                "value_text": "310,000.00",
+                "unit": "万元",
+                "quote": "| 营业收入 | 310,000.00 | 285,000.00 |",
+                "section": "合并利润表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "营业成本",
+                "role": "cost",
+                "value_text": "170,500.00",
+                "unit": "万元",
+                "quote": "| 营业成本 | 170,500.00 | 159,600.00 |",
+                "section": "合并利润表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "净利润",
+                "role": "net_profit",
+                "value_text": "42,000.00",
+                "unit": "万元",
+                "quote": "| 净利润 | 42,000.00 | 38,000.00 |",
+                "section": "合并利润表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "归属于母公司股东的净利润",
+                "role": "net_profit_parent",
+                "value_text": "39,000.00",
+                "unit": "万元",
+                "quote": "| 归属于母公司股东的净利润 | 39,000.00 | 35,500.00 |",
+                "section": "合并利润表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "销售商品、提供劳务收到的现金",
+                "role": "cash_from_sales",
+                "value_text": "295,000.00",
+                "unit": "万元",
+                "quote": "| 销售商品、提供劳务收到的现金 | 295,000.00 | 280,000.00 |",
+                "section": "合并现金流量表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "经营活动产生的现金流量净额",
+                "role": "ocf",
+                "value_text": "14,280.00",
+                "unit": "万元",
+                "quote": "| 经营活动产生的现金流量净额 | 14,280.00 | 34,000.00 |",
+                "section": "合并现金流量表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "投资活动产生的现金流量净额",
+                "role": "icf",
+                "value_text": "-195,000.00",
+                "unit": "万元",
+                "quote": "| 投资活动产生的现金流量净额 | -195,000.00 | -45,000.00 |",
+                "section": "合并现金流量表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "筹资活动产生的现金流量净额",
+                "role": "fcf",
+                "value_text": "185,720.00",
+                "unit": "万元",
+                "quote": "| 筹资活动产生的现金流量净额 | 185,720.00 | 16,000.00 |",
+                "section": "合并现金流量表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "现金及现金等价物净增加额",
+                "role": "net_increase",
+                "value_text": "5,000.00",
+                "unit": "万元",
+                "quote": "| 现金及现金等价物净增加额 | 5,000.00 | 5,000.00 |",
+                "section": "合并现金流量表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "期初现金及现金等价物余额",
+                "role": "cash_begin",
+                "value_text": "40,000.00",
+                "unit": "万元",
+                "quote": "| 期初现金及现金等价物余额 | 40,000.00 | 35,000.00 |",
+                "section": "合并现金流量表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "期末现金及现金等价物余额",
+                "role": "cash_end",
+                "value_text": "45,000.00",
+                "unit": "万元",
+                "quote": "| 期末现金及现金等价物余额 | 45,000.00 | 40,000.00 |",
+                "section": "合并现金流量表",
+                "disclosed_yoy": ""
+              }
+            ]
+          },
+          "parse_error": null,
+          "elapsed_sec": 71.063,
+          "prompt_tokens": 2125,
+          "completion_tokens": 1568,
+          "tokens_per_sec": 24.66,
+          "finish_reason": "stop",
+          "model_name": "Spark-X2.6-4B-Q4_K_M",
+          "request_params": {
+            "thinking": "off",
+            "enable_thinking": false,
+            "reasoning_budget": 0,
+            "temperature": 0.0,
+            "max_tokens": 4096,
+            "seed": 42
+          }
+        },
+        "source_gate": {
+          "accepted_count": 20,
+          "rejected_count": 0,
+          "rejected": [],
+          "enforced": true
+        },
+        "facts_write": {
+          "script": "facts_write.py",
+          "exit_code": 0,
+          "ok": true,
+          "output": {
+            "ok": true,
+            "data": {
+              "written": true,
+              "path": "/Users/sheffett/Desktop/crossfoot-spark-skillhub/tmp_work/crossfoot_off/C03/facts/盛世并购医疗_2025年报.json",
+              "company": "盛世并购医疗",
+              "period_label": "2025年报",
+              "facts": 20,
+              "roles": [
+                "accounts_receivable",
+                "cash",
+                "cash_begin",
+                "cash_end",
+                "cash_from_sales",
+                "cost",
+                "current_assets",
+                "current_liabilities",
+                "fcf",
+                "goodwill",
+                "icf",
+                "inventory",
+                "net_increase",
+                "net_profit",
+                "net_profit_parent",
+                "ocf",
+                "revenue",
+                "total_assets",
+                "total_equity",
+                "total_liabilities"
+              ],
+              "missing_key_roles": null,
+              "warnings": null,
+              "next": "两期都已入库后运行 verify_statements.py 做勾稽+两期信号核验"
+            }
+          },
+          "stderr": null
+        }
+      }
+    },
+    "round2_self_verify": [],
+    "verify_round1": {
+      "script": "verify_statements.py",
+      "exit_code": 0,
+      "ok": true,
+      "output": {
+        "ok": true,
+        "data": {
+          "saved_to": "/Users/sheffett/Desktop/crossfoot-spark-skillhub/tmp_work/crossfoot_off/C03/checks/latest.json",
+          "company": "盛世并购医疗",
+          "periods": {
+            "current": "2025年报",
+            "previous": "2024年报"
+          },
+          "counts": {
+            "break": 0,
+            "high": 1,
+            "medium": 2,
+            "info": 0
+          },
+          "verdict": "RISK 无勾稽破断，但存在高风险信号，逐条核对证据与解释",
+          "ratios": {
+            "current": {
+              "debt_ratio": "68.75",
+              "current_ratio": "0.59",
+              "gross_margin": "45.00",
+              "net_margin": "13.55",
+              "roe": "16.80",
+              "ocf_np": "0.34",
+              "cash_rev": "0.95"
+            },
+            "previous": {
+              "debt_ratio": "56.25",
+              "current_ratio": "0.86",
+              "gross_margin": "44.00",
+              "net_margin": "13.33",
+              "roe": "15.51",
+              "ocf_np": "0.89",
+              "cash_rev": "0.98"
+            }
+          },
+          "findings": [
+            {
+              "id": "F_002",
+              "check": "goodwill_ratio",
+              "severity": "high",
+              "title": "商誉占净资产比例偏高",
+              "detail": "商誉 13.50亿 / 净资产 25.00亿 = 54.00%",
+              "evidence": [
+                "[f_005] 合并资产负债表｜商誉：| 商誉 | 135,000.00 | 65,000.00 |",
+                "[f_009] 合并资产负债表｜所有者权益合计：| 所有者权益合计 | 250,000.00 | 245,000.00 |"
+              ],
+              "period": "2025年报"
+            },
+            {
+              "id": "F_003",
+              "check": "debt_surge",
+              "severity": "medium",
+              "title": "资产负债率快速抬升",
+              "detail": "2024年报 56.25% → 2025年报 68.75%（+12.50pp）",
+              "evidence": [
+                "[f_008] 合并资产负债表｜负债合计：| 负债合计 | 550,000.00 | 315,000.00 |",
+                "[f_006] 合并资产负债表｜资产总计：| 资产总计 | 800,000.00 | 560,000.00 |"
+              ],
+              "period": "2025年报"
+            },
+            {
+              "id": "F_001",
+              "check": "ocf_np_low",
+              "severity": "medium",
+              "title": "净现比偏低",
+              "detail": "净现比 0.34（< 0.5）",
+              "evidence": [
+                "[f_015] 合并现金流量表｜经营活动产生的现金流量净额：| 经营活动产生的现金流量净额 | 14,280.00 | 34,000.00 |",
+                "[f_012] 合并利润表｜净利润：| 净利润 | 42,000.00 | 38,000.00 |"
+              ],
+              "period": "2025年报"
+            }
+          ],
+          "generated_at": "2026-11-27T09:56:27"
+        }
+      },
+      "stderr": null
+    },
+    "verify_final": {
+      "script": "verify_statements.py",
+      "exit_code": 0,
+      "ok": true,
+      "output": {
+        "ok": true,
+        "data": {
+          "saved_to": "/Users/sheffett/Desktop/crossfoot-spark-skillhub/tmp_work/crossfoot_off/C03/checks/latest.json",
+          "company": "盛世并购医疗",
+          "periods": {
+            "current": "2025年报",
+            "previous": "2024年报"
+          },
+          "counts": {
+            "break": 0,
+            "high": 1,
+            "medium": 2,
+            "info": 0
+          },
+          "verdict": "RISK 无勾稽破断，但存在高风险信号，逐条核对证据与解释",
+          "ratios": {
+            "current": {
+              "debt_ratio": "68.75",
+              "current_ratio": "0.59",
+              "gross_margin": "45.00",
+              "net_margin": "13.55",
+              "roe": "16.80",
+              "ocf_np": "0.34",
+              "cash_rev": "0.95"
+            },
+            "previous": {
+              "debt_ratio": "56.25",
+              "current_ratio": "0.86",
+              "gross_margin": "44.00",
+              "net_margin": "13.33",
+              "roe": "15.51",
+              "ocf_np": "0.89",
+              "cash_rev": "0.98"
+            }
+          },
+          "findings": [
+            {
+              "id": "F_002",
+              "check": "goodwill_ratio",
+              "severity": "high",
+              "title": "商誉占净资产比例偏高",
+              "detail": "商誉 13.50亿 / 净资产 25.00亿 = 54.00%",
+              "evidence": [
+                "[f_005] 合并资产负债表｜商誉：| 商誉 | 135,000.00 | 65,000.00 |",
+                "[f_009] 合并资产负债表｜所有者权益合计：| 所有者权益合计 | 250,000.00 | 245,000.00 |"
+              ],
+              "period": "2025年报"
+            },
+            {
+              "id": "F_003",
+              "check": "debt_surge",
+              "severity": "medium",
+              "title": "资产负债率快速抬升",
+              "detail": "2024年报 56.25% → 2025年报 68.75%（+12.50pp）",
+              "evidence": [
+                "[f_008] 合并资产负债表｜负债合计：| 负债合计 | 550,000.00 | 315,000.00 |",
+                "[f_006] 合并资产负债表｜资产总计：| 资产总计 | 800,000.00 | 560,000.00 |"
+              ],
+              "period": "2025年报"
+            },
+            {
+              "id": "F_001",
+              "check": "ocf_np_low",
+              "severity": "medium",
+              "title": "净现比偏低",
+              "detail": "净现比 0.34（< 0.5）",
+              "evidence": [
+                "[f_015] 合并现金流量表｜经营活动产生的现金流量净额：| 经营活动产生的现金流量净额 | 14,280.00 | 34,000.00 |",
+                "[f_012] 合并利润表｜净利润：| 净利润 | 42,000.00 | 38,000.00 |"
+              ],
+              "period": "2025年报"
+            }
+          ],
+          "generated_at": "2026-11-27T09:56:27"
+        }
+      },
+      "stderr": null
+    },
+    "render_report": {
+      "script": "render_report.py",
+      "exit_code": 0,
+      "ok": true,
+      "output": {
+        "ok": true,
+        "data": {
+          "path": "/Users/sheffett/Desktop/crossfoot-spark-skillhub/tmp_work/crossfoot_off/C03/reports/crossfoot_盛世并购医疗_2025年报.html",
+          "verdict": "RISK 无勾稽破断，但存在高风险信号，逐条核对证据与解释"
+        }
+      },
+      "stderr": null
+    },
+    "check_delivery": {
+      "script": "check_delivery.py",
+      "exit_code": 0,
+      "ok": true,
+      "output": {
+        "ok": true,
+        "data": {
+          "checks": [
+            {
+              "check": "facts",
+              "ok": true,
+              "issues": null
+            },
+            {
+              "check": "result",
+              "ok": true,
+              "issues": null
+            },
+            {
+              "check": "report",
+              "ok": true,
+              "issues": null
+            }
+          ],
+          "verdict": "PASS 可以交付"
+        }
+      },
+      "stderr": null
+    },
+    "self_verify_outcome": "no_break_needed",
+    "total_elapsed_sec": 136.928,
+    "total_prompt_tokens": 4112,
+    "total_completion_tokens": 3024,
+    "final_facts": {
+      "2024年报": {
+        "schema_version": "1.0",
+        "company": "盛世并购医疗",
+        "period_label": "2024年报",
+        "period_end": "2024-12-31",
+        "unit": "万元",
+        "source": "2025年年度财务报告摘录（含2024年同期对比列）",
+        "facts": [
+          {
+            "label": "货币资金",
+            "role": "cash",
+            "value_text": "40,000.00",
+            "unit": "万元",
+            "quote": "| 货币资金 | 45,000.00 | 40,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "应收账款",
+            "role": "accounts_receivable",
+            "value_text": "58,000.00",
+            "unit": "万元",
+            "quote": "| 应收账款 | 62,000.00 | 58,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "存货",
+            "role": "inventory",
+            "value_text": "44,000.00",
+            "unit": "万元",
+            "quote": "| 存货 | 48,000.00 | 44,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "流动资产合计",
+            "role": "current_assets",
+            "value_text": "155,000.00",
+            "unit": "万元",
+            "quote": "| 流动资产合计 | 170,000.00 | 155,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "商誉",
+            "role": "goodwill",
+            "value_text": "65,000.00",
+            "unit": "万元",
+            "quote": "| 商誉 | 135,000.00 | 65,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "资产总计",
+            "role": "total_assets",
+            "value_text": "560,000.00",
+            "unit": "万元",
+            "quote": "| 资产总计 | 800,000.00 | 560,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "流动负债合计",
+            "role": "current_liabilities",
+            "value_text": "180,000.00",
+            "unit": "万元",
+            "quote": "| 流动负债合计 | 290,000.00 | 180,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "负债合计",
+            "role": "total_liabilities",
+            "value_text": "315,000.00",
+            "unit": "万元",
+            "quote": "| 负债合计 | 550,000.00 | 315,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "所有者权益合计",
+            "role": "total_equity",
+            "value_text": "245,000.00",
+            "unit": "万元",
+            "quote": "| 所有者权益合计 | 250,000.00 | 245,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "营业收入",
+            "role": "revenue",
+            "value_text": "285,000.00",
+            "unit": "万元",
+            "quote": "| 营业收入 | 310,000.00 | 285,000.00 |",
+            "section": "合并利润表"
+          },
+          {
+            "label": "营业成本",
+            "role": "cost",
+            "value_text": "159,600.00",
+            "unit": "万元",
+            "quote": "| 营业成本 | 170,500.00 | 159,600.00 |",
+            "section": "合并利润表"
+          },
+          {
+            "label": "净利润",
+            "role": "net_profit",
+            "value_text": "38,000.00",
+            "unit": "万元",
+            "quote": "| 净利润 | 42,000.00 | 38,000.00 |",
+            "section": "合并利润表"
+          },
+          {
+            "label": "归属于母公司股东的净利润",
+            "role": "net_profit_parent",
+            "value_text": "35,500.00",
+            "unit": "万元",
+            "quote": "| 归属于母公司股东的净利润 | 39,000.00 | 35,500.00 |",
+            "section": "合并利润表"
+          },
+          {
+            "label": "销售商品、提供劳务收到的现金",
+            "role": "cash_from_sales",
+            "value_text": "280,000.00",
+            "unit": "万元",
+            "quote": "| 销售商品、提供劳务收到的现金 | 295,000.00 | 280,000.00 |",
+            "section": "合并现金流量表"
+          },
+          {
+            "label": "经营活动产生的现金流量净额",
+            "role": "ocf",
+            "value_text": "34,000.00",
+            "unit": "万元",
+            "quote": "| 经营活动产生的现金流量净额 | 14,280.00 | 34,000.00 |",
+            "section": "合并现金流量表"
+          },
+          {
+            "label": "投资活动产生的现金流量净额",
+            "role": "icf",
+            "value_text": "-45,000.00",
+            "unit": "万元",
+            "quote": "| 投资活动产生的现金流量净额 | -195,000.00 | -45,000.00 |",
+            "section": "合并现金流量表"
+          },
+          {
+            "label": "筹资活动产生的现金流量净额",
+            "role": "fcf",
+            "value_text": "16,000.00",
+            "unit": "万元",
+            "quote": "| 筹资活动产生的现金流量净额 | 185,720.00 | 16,000.00 |",
+            "section": "合并现金流量表"
+          },
+          {
+            "label": "现金及现金等价物净增加额",
+            "role": "net_increase",
+            "value_text": "5,000.00",
+            "unit": "万元",
+            "quote": "| 现金及现金等价物净增加额 | 5,000.00 | 5,000.00 |",
+            "section": "合并现金流量表"
+          },
+          {
+            "label": "期初现金及现金等价物余额",
+            "role": "cash_begin",
+            "value_text": "35,000.00",
+            "unit": "万元",
+            "quote": "| 期初现金及现金等价物余额 | 40,000.00 | 35,000.00 |",
+            "section": "合并现金流量表"
+          },
+          {
+            "label": "期末现金及现金等价物余额",
+            "role": "cash_end",
+            "value_text": "40,000.00",
+            "unit": "万元",
+            "quote": "| 期末现金及现金等价物余额 | 45,000.00 | 40,000.00 |",
+            "section": "合并现金流量表"
+          }
+        ]
+      },
+      "2025年报": {
+        "schema_version": "1.0",
+        "company": "盛世并购医疗",
+        "period_label": "2025年报",
+        "period_end": "2025-12-31",
+        "unit": "万元",
+        "source": "2025年年度财务报告摘录",
+        "facts": [
+          {
+            "label": "货币资金",
+            "role": "cash",
+            "value_text": "45,000.00",
+            "unit": "万元",
+            "quote": "| 货币资金 | 45,000.00 | 40,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "应收账款",
+            "role": "accounts_receivable",
+            "value_text": "62,000.00",
+            "unit": "万元",
+            "quote": "| 应收账款 | 62,000.00 | 58,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "存货",
+            "role": "inventory",
+            "value_text": "48,000.00",
+            "unit": "万元",
+            "quote": "| 存货 | 48,000.00 | 44,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "流动资产合计",
+            "role": "current_assets",
+            "value_text": "170,000.00",
+            "unit": "万元",
+            "quote": "| 流动资产合计 | 170,000.00 | 155,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "商誉",
+            "role": "goodwill",
+            "value_text": "135,000.00",
+            "unit": "万元",
+            "quote": "| 商誉 | 135,000.00 | 65,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "资产总计",
+            "role": "total_assets",
+            "value_text": "800,000.00",
+            "unit": "万元",
+            "quote": "| 资产总计 | 800,000.00 | 560,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "流动负债合计",
+            "role": "current_liabilities",
+            "value_text": "290,000.00",
+            "unit": "万元",
+            "quote": "| 流动负债合计 | 290,000.00 | 180,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "负债合计",
+            "role": "total_liabilities",
+            "value_text": "550,000.00",
+            "unit": "万元",
+            "quote": "| 负债合计 | 550,000.00 | 315,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "所有者权益合计",
+            "role": "total_equity",
+            "value_text": "250,000.00",
+            "unit": "万元",
+            "quote": "| 所有者权益合计 | 250,000.00 | 245,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "营业收入",
+            "role": "revenue",
+            "value_text": "310,000.00",
+            "unit": "万元",
+            "quote": "| 营业收入 | 310,000.00 | 285,000.00 |",
+            "section": "合并利润表"
+          },
+          {
+            "label": "营业成本",
+            "role": "cost",
+            "value_text": "170,500.00",
+            "unit": "万元",
+            "quote": "| 营业成本 | 170,500.00 | 159,600.00 |",
+            "section": "合并利润表"
+          },
+          {
+            "label": "净利润",
+            "role": "net_profit",
+            "value_text": "42,000.00",
+            "unit": "万元",
+            "quote": "| 净利润 | 42,000.00 | 38,000.00 |",
+            "section": "合并利润表"
+          },
+          {
+            "label": "归属于母公司股东的净利润",
+            "role": "net_profit_parent",
+            "value_text": "39,000.00",
+            "unit": "万元",
+            "quote": "| 归属于母公司股东的净利润 | 39,000.00 | 35,500.00 |",
+            "section": "合并利润表"
+          },
+          {
+            "label": "销售商品、提供劳务收到的现金",
+            "role": "cash_from_sales",
+            "value_text": "295,000.00",
+            "unit": "万元",
+            "quote": "| 销售商品、提供劳务收到的现金 | 295,000.00 | 280,000.00 |",
+            "section": "合并现金流量表"
+          },
+          {
+            "label": "经营活动产生的现金流量净额",
+            "role": "ocf",
+            "value_text": "14,280.00",
+            "unit": "万元",
+            "quote": "| 经营活动产生的现金流量净额 | 14,280.00 | 34,000.00 |",
+            "section": "合并现金流量表"
+          },
+          {
+            "label": "投资活动产生的现金流量净额",
+            "role": "icf",
+            "value_text": "-195,000.00",
+            "unit": "万元",
+            "quote": "| 投资活动产生的现金流量净额 | -195,000.00 | -45,000.00 |",
+            "section": "合并现金流量表"
+          },
+          {
+            "label": "筹资活动产生的现金流量净额",
+            "role": "fcf",
+            "value_text": "185,720.00",
+            "unit": "万元",
+            "quote": "| 筹资活动产生的现金流量净额 | 185,720.00 | 16,000.00 |",
+            "section": "合并现金流量表"
+          },
+          {
+            "label": "现金及现金等价物净增加额",
+            "role": "net_increase",
+            "value_text": "5,000.00",
+            "unit": "万元",
+            "quote": "| 现金及现金等价物净增加额 | 5,000.00 | 5,000.00 |",
+            "section": "合并现金流量表"
+          },
+          {
+            "label": "期初现金及现金等价物余额",
+            "role": "cash_begin",
+            "value_text": "40,000.00",
+            "unit": "万元",
+            "quote": "| 期初现金及现金等价物余额 | 40,000.00 | 35,000.00 |",
+            "section": "合并现金流量表"
+          },
+          {
+            "label": "期末现金及现金等价物余额",
+            "role": "cash_end",
+            "value_text": "45,000.00",
+            "unit": "万元",
+            "quote": "| 期末现金及现金等价物余额 | 45,000.00 | 40,000.00 |",
+            "section": "合并现金流量表"
+          }
+        ]
+      }
+    }
+  },
+  "evaluation": {
+    "case_id": "C03",
+    "company": "盛世并购医疗",
+    "mode": "crossfoot",
+    "thinking": "off",
+    "total_gold_fields": 40,
+    "exact_yuan_matches": 40,
+    "field_accuracy_pct": 100.0,
+    "missing_fields": 0,
+    "wrong_value_or_unit": 0,
+    "hallucinated_extra_roles": 0,
+    "source_gate_rejections": 0,
+    "gold_verdict": "RISK",
+    "pred_verdict": "RISK",
+    "verdict_match": true,
+    "gold_checks": [
+      "debt_surge",
+      "goodwill_ratio",
+      "ocf_np_low"
+    ],
+    "pred_checks": [
+      "debt_surge",
+      "goodwill_ratio",
+      "ocf_np_low"
+    ],
+    "checks_exact_match": true,
+    "delivery_gate_pass": true,
+    "self_verify_outcome": "no_break_needed",
+    "elapsed_sec": 136.928,
+    "field_diffs": []
+  }
+}

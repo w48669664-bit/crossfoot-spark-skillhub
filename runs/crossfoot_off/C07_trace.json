@@ -1,0 +1,1127 @@
+{
+  "trace": {
+    "case_id": "C07",
+    "company": "华芯微电子",
+    "mode": "crossfoot",
+    "thinking": "off",
+    "enable_self_verify": true,
+    "round1": {
+      "2024年报": {
+        "period_label": "2024年报",
+        "period_end": "2024-12-31",
+        "spark_response": {
+          "ok": true,
+          "raw_content": "{\"schema_version\":\"1.0\",\"company\":\"华芯微电子\",\"period_label\":\"2024年报\",\"period_end\":\"2024-12-31\",\"unit\":\"三张正式表单位\",\"source\":\"华芯微电子2025年年度财务报告摘录（合并报表）\",\"facts\":[{\"label\":\"货币资金\",\"role\":\"cash\",\"value_text\":\"50,000.00\",\"unit\":\"万元\",\"quote\":\"| 货币资金 | 60,000.00 | 50,000.00 |\",\"section\":\"合并资产负债表\"},{\"label\":\"应收账款\",\"role\":\"accounts_receivable\",\"value_text\":\"34,000.00\",\"unit\":\"万元\",\"quote\":\"| 应收账款 | 36,000.00 | 34,000.00 |\",\"section\":\"合并资产负债表\"},{\"label\":\"存货\",\"role\":\"inventory\",\"value_text\":\"41,000.00\",\"unit\":\"万元\",\"quote\":\"| 存货 | 44,000.00 | 41,000.00 |\",\"section\":\"合并资产负债表\"},{\"label\":\"流动资产合计\",\"role\":\"current_assets\",\"value_text\":\"138,000.00\",\"unit\":\"万元\",\"quote\":\"| 流动资产合计 | 155,000.00 | 138,000.00 |\",\"section\":\"合并资产负债表\"},{\"label\":\"商誉\",\"role\":\"goodwill\",\"value_text\":\"10,000.00\",\"unit\":\"万元\",\"quote\":\"| 商誉 | 10,000.00 | 10,000.00 |\",\"section\":\"合并资产负债表\"},{\"label\":\"资产总计\",\"role\":\"total_assets\",\"value_text\":\"390,000.00\",\"unit\":\"万元\",\"quote\":\"| 资产总计 | 425,000.00 | 390,000.00 |\",\"section\":\"合并资产负债表\"},{\"label\":\"流动负债合计\",\"role\":\"current_liabilities\",\"value_text\":\"82,000.00\",\"unit\":\"万元\",\"quote\":\"| 流动负债合计 | 88,000.00 | 82,000.00 |\",\"section\":\"合并资产负债表\"},{\"label\":\"负债合计\",\"role\":\"total_liabilities\",\"value_text\":\"170,000.00\",\"unit\":\"万元\",\"quote\":\"| 负债合计 | 180,000.00 | 170,000.00 |\",\"section\":\"合并资产负债表\"},{\"label\":\"所有者权益合计\",\"role\":\"total_equity\",\"value_text\":\"220,000.00\",\"unit\":\"万元\",\"quote\":\"| 所有者权益合计 | 240,000.00 | 220,000.00 |\",\"section\":\"合并资产负债表\"},{\"label\":\"营业收入\",\"role\":\"revenue\",\"value_text\":\"195,000.00\",\"unit\":\"万元\",\"quote\":\"| 营业收入 | 210,000.00 | 195,000.00 |\",\"section\":\"合并利润表\"},{\"label\":\"营业成本\",\"role\":\"cost\",\"value_text\":\"119,000.00\",\"unit\":\"万元\",\"quote\":\"| 营业成本 | 126,000.00 | 119,000.00 |\",\"section\":\"合并利润表\"},{\"label\":\"净利润\",\"role\":\"net_profit\",\"value_text\":\"24,000.00\",\"unit\":\"万元\",\"quote\":\"| 净利润 | 28,000.00 | 24,000.00 |\",\"section\":\"合并利润表\"},{\"label\":\"归属于母公司股东的净利润\",\"role\":\"net_profit_parent\",\"value_text\":\"24,000.00\",\"unit\":\"万元\",\"quote\":\"| 归属于母公司股东的净利润 | 28,000.00 | 24,000.00 |\",\"section\":\"合并利润表\"},{\"label\":\"销售商品、提供劳务收到的现金\",\"role\":\"cash_from_sales\",\"value_text\":\"198,000.00\",\"unit\":\"万元\",\"quote\":\"| 销售商品、提供劳务收到的现金 | 215,000.00 | 198,000.00 |\",\"section\":\"合并现金流量表\"},{\"label\":\"经营活动产生的现金流量净额\",\"role\":\"ocf\",\"value_text\":\"29,000.00\",\"unit\":\"万元\",\"quote\":\"| 经营活动产生的现金流量净额 | 34,000.00 | 29,000.00 |\",\"section\":\"合并现金流量表\"},{\"label\":\"投资活动产生的现金流量净额\",\"role\":\"icf\",\"value_text\":\"-14,000.00\",\"unit\":\"万元\",\"quote\":\"| 投资活动产生的现金流量净额 | -16,000.00 | -14,000.00 |\",\"section\":\"合并现金流量表\"},{\"label\":\"筹资活动产生的现金流量净额\",\"role\":\"fcf\",\"value_text\":\"-7,000.00\",\"unit\":\"万元\",\"quote\":\"| 筹资活动产生的现金流量净额 | -8,000.00 | -7,000.00 |\",\"section\":\"合并现金流量表\"},{\"label\":\"现金及现金等价物净增加额\",\"role\":\"net_increase\",\"value_text\":\"8,000.00\",\"unit\":\"万元\",\"quote\":\"| 现金及现金等价物净增加额 | 10,000.00 | 8,000.00 |\",\"section\":\"合并现金流量表\"},{\"label\":\"期初现金及现金等价物余额\",\"role\":\"cash_begin\",\"value_text\":\"42,000.00\",\"unit\":\"万元\",\"quote\":\"| 期初现金及现金等价物余额 | 50,000.00 | 42,000.00 |\",\"section\":\"合并现金流量表\"},{\"label\":\"期末现金及现金等价物余额\",\"role\":\"cash_end\",\"value_text\":\"50,000.00\",\"unit\":\"万元\",\"quote\":\"| 期末现金及现金等价物余额 | 60,000.00 | 50,000.00 |\",\"section\":\"合并现金流量表\"}]}",
+          "reasoning_content": "",
+          "parsed_json": {
+            "schema_version": "1.0",
+            "company": "华芯微电子",
+            "period_label": "2024年报",
+            "period_end": "2024-12-31",
+            "unit": "三张正式表单位",
+            "source": "华芯微电子2025年年度财务报告摘录（合并报表）",
+            "facts": [
+              {
+                "label": "货币资金",
+                "role": "cash",
+                "value_text": "50,000.00",
+                "unit": "万元",
+                "quote": "| 货币资金 | 60,000.00 | 50,000.00 |",
+                "section": "合并资产负债表"
+              },
+              {
+                "label": "应收账款",
+                "role": "accounts_receivable",
+                "value_text": "34,000.00",
+                "unit": "万元",
+                "quote": "| 应收账款 | 36,000.00 | 34,000.00 |",
+                "section": "合并资产负债表"
+              },
+              {
+                "label": "存货",
+                "role": "inventory",
+                "value_text": "41,000.00",
+                "unit": "万元",
+                "quote": "| 存货 | 44,000.00 | 41,000.00 |",
+                "section": "合并资产负债表"
+              },
+              {
+                "label": "流动资产合计",
+                "role": "current_assets",
+                "value_text": "138,000.00",
+                "unit": "万元",
+                "quote": "| 流动资产合计 | 155,000.00 | 138,000.00 |",
+                "section": "合并资产负债表"
+              },
+              {
+                "label": "商誉",
+                "role": "goodwill",
+                "value_text": "10,000.00",
+                "unit": "万元",
+                "quote": "| 商誉 | 10,000.00 | 10,000.00 |",
+                "section": "合并资产负债表"
+              },
+              {
+                "label": "资产总计",
+                "role": "total_assets",
+                "value_text": "390,000.00",
+                "unit": "万元",
+                "quote": "| 资产总计 | 425,000.00 | 390,000.00 |",
+                "section": "合并资产负债表"
+              },
+              {
+                "label": "流动负债合计",
+                "role": "current_liabilities",
+                "value_text": "82,000.00",
+                "unit": "万元",
+                "quote": "| 流动负债合计 | 88,000.00 | 82,000.00 |",
+                "section": "合并资产负债表"
+              },
+              {
+                "label": "负债合计",
+                "role": "total_liabilities",
+                "value_text": "170,000.00",
+                "unit": "万元",
+                "quote": "| 负债合计 | 180,000.00 | 170,000.00 |",
+                "section": "合并资产负债表"
+              },
+              {
+                "label": "所有者权益合计",
+                "role": "total_equity",
+                "value_text": "220,000.00",
+                "unit": "万元",
+                "quote": "| 所有者权益合计 | 240,000.00 | 220,000.00 |",
+                "section": "合并资产负债表"
+              },
+              {
+                "label": "营业收入",
+                "role": "revenue",
+                "value_text": "195,000.00",
+                "unit": "万元",
+                "quote": "| 营业收入 | 210,000.00 | 195,000.00 |",
+                "section": "合并利润表"
+              },
+              {
+                "label": "营业成本",
+                "role": "cost",
+                "value_text": "119,000.00",
+                "unit": "万元",
+                "quote": "| 营业成本 | 126,000.00 | 119,000.00 |",
+                "section": "合并利润表"
+              },
+              {
+                "label": "净利润",
+                "role": "net_profit",
+                "value_text": "24,000.00",
+                "unit": "万元",
+                "quote": "| 净利润 | 28,000.00 | 24,000.00 |",
+                "section": "合并利润表"
+              },
+              {
+                "label": "归属于母公司股东的净利润",
+                "role": "net_profit_parent",
+                "value_text": "24,000.00",
+                "unit": "万元",
+                "quote": "| 归属于母公司股东的净利润 | 28,000.00 | 24,000.00 |",
+                "section": "合并利润表"
+              },
+              {
+                "label": "销售商品、提供劳务收到的现金",
+                "role": "cash_from_sales",
+                "value_text": "198,000.00",
+                "unit": "万元",
+                "quote": "| 销售商品、提供劳务收到的现金 | 215,000.00 | 198,000.00 |",
+                "section": "合并现金流量表"
+              },
+              {
+                "label": "经营活动产生的现金流量净额",
+                "role": "ocf",
+                "value_text": "29,000.00",
+                "unit": "万元",
+                "quote": "| 经营活动产生的现金流量净额 | 34,000.00 | 29,000.00 |",
+                "section": "合并现金流量表"
+              },
+              {
+                "label": "投资活动产生的现金流量净额",
+                "role": "icf",
+                "value_text": "-14,000.00",
+                "unit": "万元",
+                "quote": "| 投资活动产生的现金流量净额 | -16,000.00 | -14,000.00 |",
+                "section": "合并现金流量表"
+              },
+              {
+                "label": "筹资活动产生的现金流量净额",
+                "role": "fcf",
+                "value_text": "-7,000.00",
+                "unit": "万元",
+                "quote": "| 筹资活动产生的现金流量净额 | -8,000.00 | -7,000.00 |",
+                "section": "合并现金流量表"
+              },
+              {
+                "label": "现金及现金等价物净增加额",
+                "role": "net_increase",
+                "value_text": "8,000.00",
+                "unit": "万元",
+                "quote": "| 现金及现金等价物净增加额 | 10,000.00 | 8,000.00 |",
+                "section": "合并现金流量表"
+              },
+              {
+                "label": "期初现金及现金等价物余额",
+                "role": "cash_begin",
+                "value_text": "42,000.00",
+                "unit": "万元",
+                "quote": "| 期初现金及现金等价物余额 | 50,000.00 | 42,000.00 |",
+                "section": "合并现金流量表"
+              },
+              {
+                "label": "期末现金及现金等价物余额",
+                "role": "cash_end",
+                "value_text": "50,000.00",
+                "unit": "万元",
+                "quote": "| 期末现金及现金等价物余额 | 60,000.00 | 50,000.00 |",
+                "section": "合并现金流量表"
+              }
+            ]
+          },
+          "parse_error": null,
+          "elapsed_sec": 58.757,
+          "prompt_tokens": 1988,
+          "completion_tokens": 1447,
+          "tokens_per_sec": 27.35,
+          "finish_reason": "stop",
+          "model_name": "Spark-X2.6-4B-Q4_K_M",
+          "request_params": {
+            "thinking": "off",
+            "enable_thinking": false,
+            "reasoning_budget": 0,
+            "temperature": 0.0,
+            "max_tokens": 4096,
+            "seed": 42
+          }
+        },
+        "source_gate": {
+          "accepted_count": 20,
+          "rejected_count": 0,
+          "rejected": [],
+          "enforced": true
+        },
+        "facts_write": {
+          "script": "facts_write.py",
+          "exit_code": 0,
+          "ok": true,
+          "output": {
+            "ok": true,
+            "data": {
+              "written": true,
+              "path": "/Users/sheffett/Desktop/crossfoot-spark-skillhub/tmp_work/crossfoot_off/C07/facts/华芯微电子_2024年报.json",
+              "company": "华芯微电子",
+              "period_label": "2024年报",
+              "facts": 20,
+              "roles": [
+                "accounts_receivable",
+                "cash",
+                "cash_begin",
+                "cash_end",
+                "cash_from_sales",
+                "cost",
+                "current_assets",
+                "current_liabilities",
+                "fcf",
+                "goodwill",
+                "icf",
+                "inventory",
+                "net_increase",
+                "net_profit",
+                "net_profit_parent",
+                "ocf",
+                "revenue",
+                "total_assets",
+                "total_equity",
+                "total_liabilities"
+              ],
+              "missing_key_roles": null,
+              "warnings": null,
+              "next": "两期都已入库后运行 verify_statements.py 做勾稽+两期信号核验"
+            }
+          },
+          "stderr": null
+        }
+      },
+      "2025年报": {
+        "period_label": "2025年报",
+        "period_end": "2025-12-31",
+        "spark_response": {
+          "ok": true,
+          "raw_content": "{\"schema_version\":\"1.0\",\"company\":\"华芯微电子\",\"period_label\":\"2025年报\",\"period_end\":\"2025-12-31\",\"unit\":\"三张正式表单位\",\"source\":\"2025年年度财务报告摘录（合并报表）\",\"facts\":[{\"label\":\"货币资金\",\"role\":\"cash\",\"value_text\":\"60,000.00\",\"unit\":\"万元\",\"quote\":\"| 货币资金 | 60,000.00 | 50,000.00 |\",\"section\":\"合并资产负债表\",\"disclosed_yoy\":\"\"},{\"label\":\"应收账款\",\"role\":\"accounts_receivable\",\"value_text\":\"36,000.00\",\"unit\":\"万元\",\"quote\":\"| 应收账款 | 36,000.00 | 34,000.00 |\",\"section\":\"合并资产负债表\",\"disclosed_yoy\":\"\"},{\"label\":\"存货\",\"role\":\"inventory\",\"value_text\":\"44,000.00\",\"unit\":\"万元\",\"quote\":\"| 存货 | 44,000.00 | 41,000.00 |\",\"section\":\"合并资产负债表\",\"disclosed_yoy\":\"\"},{\"label\":\"流动资产合计\",\"role\":\"current_assets\",\"value_text\":\"155,000.00\",\"unit\":\"万元\",\"quote\":\"| 流动资产合计 | 155,000.00 | 138,000.00 |\",\"section\":\"合并资产负债表\",\"disclosed_yoy\":\"\"},{\"label\":\"商誉\",\"role\":\"goodwill\",\"value_text\":\"10,000.00\",\"unit\":\"万元\",\"quote\":\"| 商誉 | 10,000.00 | 10,000.00 |\",\"section\":\"合并资产负债表\",\"disclosed_yoy\":\"\"},{\"label\":\"资产总计\",\"role\":\"total_assets\",\"value_text\":\"425,000.00\",\"unit\":\"万元\",\"quote\":\"| 资产总计 | 425,000.00 | 390,000.00 |\",\"section\":\"合并资产负债表\",\"disclosed_yoy\":\"\"},{\"label\":\"流动负债合计\",\"role\":\"current_liabilities\",\"value_text\":\"88,000.00\",\"unit\":\"万元\",\"quote\":\"| 流动负债合计 | 88,000.00 | 82,000.00 |\",\"section\":\"合并资产负债表\",\"disclosed_yoy\":\"\"},{\"label\":\"负债合计\",\"role\":\"total_liabilities\",\"value_text\":\"180,000.00\",\"unit\":\"万元\",\"quote\":\"| 负债合计 | 180,000.00 | 170,000.00 |\",\"section\":\"合并资产负债表\",\"disclosed_yoy\":\"\"},{\"label\":\"所有者权益合计\",\"role\":\"total_equity\",\"value_text\":\"240,000.00\",\"unit\":\"万元\",\"quote\":\"| 所有者权益合计 | 240,000.00 | 220,000.00 |\",\"section\":\"合并资产负债表\",\"disclosed_yoy\":\"\"},{\"label\":\"营业收入\",\"role\":\"revenue\",\"value_text\":\"210,000.00\",\"unit\":\"万元\",\"quote\":\"| 营业收入 | 210,000.00 | 195,000.00 |\",\"section\":\"合并利润表\",\"disclosed_yoy\":\"\"},{\"label\":\"营业成本\",\"role\":\"cost\",\"value_text\":\"126,000.00\",\"unit\":\"万元\",\"quote\":\"| 营业成本 | 126,000.00 | 119,000.00 |\",\"section\":\"合并利润表\",\"disclosed_yoy\":\"\"},{\"label\":\"净利润\",\"role\":\"net_profit\",\"value_text\":\"28,000.00\",\"unit\":\"万元\",\"quote\":\"| 净利润 | 28,000.00 | 24,000.00 |\",\"section\":\"合并利润表\",\"disclosed_yoy\":\"\"},{\"label\":\"归属于母公司股东的净利润\",\"role\":\"net_profit_parent\",\"value_text\":\"28,000.00\",\"unit\":\"万元\",\"quote\":\"| 归属于母公司股东的净利润 | 28,000.00 | 24,000.00 |\",\"section\":\"合并利润表\",\"disclosed_yoy\":\"\"},{\"label\":\"销售商品、提供劳务收到的现金\",\"role\":\"cash_from_sales\",\"value_text\":\"215,000.00\",\"unit\":\"万元\",\"quote\":\"| 销售商品、提供劳务收到的现金 | 215,000.00 | 198,000.00 |\",\"section\":\"合并现金流量表\",\"disclosed_yoy\":\"\"},{\"label\":\"经营活动产生的现金流量净额\",\"role\":\"ocf\",\"value_text\":\"34,000.00\",\"unit\":\"万元\",\"quote\":\"| 经营活动产生的现金流量净额 | 34,000.00 | 29,000.00 |\",\"section\":\"合并现金流量表\",\"disclosed_yoy\":\"\"},{\"label\":\"投资活动产生的现金流量净额\",\"role\":\"icf\",\"value_text\":\"-16,000.00\",\"unit\":\"万元\",\"quote\":\"| 投资活动产生的现金流量净额 | -16,000.00 | -14,000.00 |\",\"section\":\"合并现金流量表\",\"disclosed_yoy\":\"\"},{\"label\":\"筹资活动产生的现金流量净额\",\"role\":\"fcf\",\"value_text\":\"-8,000.00\",\"unit\":\"万元\",\"quote\":\"| 筹资活动产生的现金流量净额 | -8,000.00 | -7,000.00 |\",\"section\":\"合并现金流量表\",\"disclosed_yoy\":\"\"},{\"label\":\"现金及现金等价物净增加额\",\"role\":\"net_increase\",\"value_text\":\"10,000.00\",\"unit\":\"万元\",\"quote\":\"| 现金及现金等价物净增加额 | 10,000.00 | 8,000.00 |\",\"section\":\"合并现金流量表\",\"disclosed_yoy\":\"\"},{\"label\":\"期初现金及现金等价物余额\",\"role\":\"cash_begin\",\"value_text\":\"50,000.00\",\"unit\":\"万元\",\"quote\":\"| 期初现金及现金等价物余额 | 50,000.00 | 42,000.00 |\",\"section\":\"合并现金流量表\",\"disclosed_yoy\":\"\"},{\"label\":\"期末现金及现金等价物余额\",\"role\":\"cash_end\",\"value_text\":\"60,000.00\",\"unit\":\"万元\",\"quote\":\"| 期末现金及现金等价物余额 | 60,000.00 | 50,000.00 |\",\"section\":\"合并现金流量表\",\"disclosed_yoy\":\"\"}]}",
+          "reasoning_content": "",
+          "parsed_json": {
+            "schema_version": "1.0",
+            "company": "华芯微电子",
+            "period_label": "2025年报",
+            "period_end": "2025-12-31",
+            "unit": "三张正式表单位",
+            "source": "2025年年度财务报告摘录（合并报表）",
+            "facts": [
+              {
+                "label": "货币资金",
+                "role": "cash",
+                "value_text": "60,000.00",
+                "unit": "万元",
+                "quote": "| 货币资金 | 60,000.00 | 50,000.00 |",
+                "section": "合并资产负债表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "应收账款",
+                "role": "accounts_receivable",
+                "value_text": "36,000.00",
+                "unit": "万元",
+                "quote": "| 应收账款 | 36,000.00 | 34,000.00 |",
+                "section": "合并资产负债表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "存货",
+                "role": "inventory",
+                "value_text": "44,000.00",
+                "unit": "万元",
+                "quote": "| 存货 | 44,000.00 | 41,000.00 |",
+                "section": "合并资产负债表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "流动资产合计",
+                "role": "current_assets",
+                "value_text": "155,000.00",
+                "unit": "万元",
+                "quote": "| 流动资产合计 | 155,000.00 | 138,000.00 |",
+                "section": "合并资产负债表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "商誉",
+                "role": "goodwill",
+                "value_text": "10,000.00",
+                "unit": "万元",
+                "quote": "| 商誉 | 10,000.00 | 10,000.00 |",
+                "section": "合并资产负债表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "资产总计",
+                "role": "total_assets",
+                "value_text": "425,000.00",
+                "unit": "万元",
+                "quote": "| 资产总计 | 425,000.00 | 390,000.00 |",
+                "section": "合并资产负债表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "流动负债合计",
+                "role": "current_liabilities",
+                "value_text": "88,000.00",
+                "unit": "万元",
+                "quote": "| 流动负债合计 | 88,000.00 | 82,000.00 |",
+                "section": "合并资产负债表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "负债合计",
+                "role": "total_liabilities",
+                "value_text": "180,000.00",
+                "unit": "万元",
+                "quote": "| 负债合计 | 180,000.00 | 170,000.00 |",
+                "section": "合并资产负债表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "所有者权益合计",
+                "role": "total_equity",
+                "value_text": "240,000.00",
+                "unit": "万元",
+                "quote": "| 所有者权益合计 | 240,000.00 | 220,000.00 |",
+                "section": "合并资产负债表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "营业收入",
+                "role": "revenue",
+                "value_text": "210,000.00",
+                "unit": "万元",
+                "quote": "| 营业收入 | 210,000.00 | 195,000.00 |",
+                "section": "合并利润表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "营业成本",
+                "role": "cost",
+                "value_text": "126,000.00",
+                "unit": "万元",
+                "quote": "| 营业成本 | 126,000.00 | 119,000.00 |",
+                "section": "合并利润表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "净利润",
+                "role": "net_profit",
+                "value_text": "28,000.00",
+                "unit": "万元",
+                "quote": "| 净利润 | 28,000.00 | 24,000.00 |",
+                "section": "合并利润表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "归属于母公司股东的净利润",
+                "role": "net_profit_parent",
+                "value_text": "28,000.00",
+                "unit": "万元",
+                "quote": "| 归属于母公司股东的净利润 | 28,000.00 | 24,000.00 |",
+                "section": "合并利润表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "销售商品、提供劳务收到的现金",
+                "role": "cash_from_sales",
+                "value_text": "215,000.00",
+                "unit": "万元",
+                "quote": "| 销售商品、提供劳务收到的现金 | 215,000.00 | 198,000.00 |",
+                "section": "合并现金流量表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "经营活动产生的现金流量净额",
+                "role": "ocf",
+                "value_text": "34,000.00",
+                "unit": "万元",
+                "quote": "| 经营活动产生的现金流量净额 | 34,000.00 | 29,000.00 |",
+                "section": "合并现金流量表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "投资活动产生的现金流量净额",
+                "role": "icf",
+                "value_text": "-16,000.00",
+                "unit": "万元",
+                "quote": "| 投资活动产生的现金流量净额 | -16,000.00 | -14,000.00 |",
+                "section": "合并现金流量表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "筹资活动产生的现金流量净额",
+                "role": "fcf",
+                "value_text": "-8,000.00",
+                "unit": "万元",
+                "quote": "| 筹资活动产生的现金流量净额 | -8,000.00 | -7,000.00 |",
+                "section": "合并现金流量表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "现金及现金等价物净增加额",
+                "role": "net_increase",
+                "value_text": "10,000.00",
+                "unit": "万元",
+                "quote": "| 现金及现金等价物净增加额 | 10,000.00 | 8,000.00 |",
+                "section": "合并现金流量表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "期初现金及现金等价物余额",
+                "role": "cash_begin",
+                "value_text": "50,000.00",
+                "unit": "万元",
+                "quote": "| 期初现金及现金等价物余额 | 50,000.00 | 42,000.00 |",
+                "section": "合并现金流量表",
+                "disclosed_yoy": ""
+              },
+              {
+                "label": "期末现金及现金等价物余额",
+                "role": "cash_end",
+                "value_text": "60,000.00",
+                "unit": "万元",
+                "quote": "| 期末现金及现金等价物余额 | 60,000.00 | 50,000.00 |",
+                "section": "合并现金流量表",
+                "disclosed_yoy": ""
+              }
+            ]
+          },
+          "parse_error": null,
+          "elapsed_sec": 63.765,
+          "prompt_tokens": 2126,
+          "completion_tokens": 1564,
+          "tokens_per_sec": 27.19,
+          "finish_reason": "stop",
+          "model_name": "Spark-X2.6-4B-Q4_K_M",
+          "request_params": {
+            "thinking": "off",
+            "enable_thinking": false,
+            "reasoning_budget": 0,
+            "temperature": 0.0,
+            "max_tokens": 4096,
+            "seed": 42
+          }
+        },
+        "source_gate": {
+          "accepted_count": 20,
+          "rejected_count": 0,
+          "rejected": [],
+          "enforced": true
+        },
+        "facts_write": {
+          "script": "facts_write.py",
+          "exit_code": 0,
+          "ok": true,
+          "output": {
+            "ok": true,
+            "data": {
+              "written": true,
+              "path": "/Users/sheffett/Desktop/crossfoot-spark-skillhub/tmp_work/crossfoot_off/C07/facts/华芯微电子_2025年报.json",
+              "company": "华芯微电子",
+              "period_label": "2025年报",
+              "facts": 20,
+              "roles": [
+                "accounts_receivable",
+                "cash",
+                "cash_begin",
+                "cash_end",
+                "cash_from_sales",
+                "cost",
+                "current_assets",
+                "current_liabilities",
+                "fcf",
+                "goodwill",
+                "icf",
+                "inventory",
+                "net_increase",
+                "net_profit",
+                "net_profit_parent",
+                "ocf",
+                "revenue",
+                "total_assets",
+                "total_equity",
+                "total_liabilities"
+              ],
+              "missing_key_roles": null,
+              "warnings": null,
+              "next": "两期都已入库后运行 verify_statements.py 做勾稽+两期信号核验"
+            }
+          },
+          "stderr": null
+        }
+      }
+    },
+    "round2_self_verify": [
+      {
+        "period_label": "2025年报",
+        "suspect_roles": [
+          "total_assets",
+          "total_equity",
+          "total_liabilities"
+        ],
+        "spark_response": {
+          "ok": true,
+          "raw_content": "{\n  \"status\": \"confirmed_source_as_printed\",\n  \"verification_note\": \"逐字核对合并资产负债表：资产总计、负债合计、所有者权益合计的数值、单位、列次（2025年报列）均与原文一致，未发现抄列、抄表、漏符号、单位或位数错误。原文印刷数字本身导致勾稽破断：425,000.00 - (180,000.00 + 240,000.00) = 5,000.00万元（0.50亿元），按铁律不篡改数字，如实照抄原文。\",\n  \"reverified_facts\": [\n    {\n      \"label\": \"资产总计\",\n      \"role\": \"total_assets\",\n      \"value_text\": \"425,000.00\",\n      \"unit\": \"万元\",\n      \"quote\": \"| 资产总计 | 425,000.00 | 390,000.00 |\",\n      \"section\": \"合并资产负债表\"\n    },\n    {\n      \"label\": \"负债合计\",\n      \"role\": \"total_liabilities\",\n      \"value_text\": \"180,000.00\",\n      \"unit\": \"万元\",\n      \"quote\": \"| 负债合计 | 180,000.00 | 170,000.00 |\",\n      \"section\": \"合并资产负债表\"\n    },\n    {\n      \"label\": \"所有者权益合计\",\n      \"role\": \"total_equity\",\n      \"value_text\": \"240,000.00\",\n      \"unit\": \"万元\",\n      \"quote\": \"| 所有者权益合计 | 240,000.00 | 220,000.00 |\",\n      \"section\": \"合并资产负债表\"\n    }\n  ]\n}",
+          "reasoning_content": "We need answer in JSON only. Need act as local reviewer extractor. Need verify first round extraction against original text. Need check suspect roles values. Original text:\n\n合并资产负债表 unit 万元:\n资产总计 425,000.00 | 390,000.00\n负债合计 180,000.00 | 170,000.00\n所有者权益合计 240,000.00 | 220,000.00\n\nFirst round:\ntotal_assets value_text \"425,000.00\" unit 万元 quote \"| 资产总计 | 425,000.00 | 390,000.00 |\" section 合并资产负债表. Looks correct.\ntotal_liabilities value_text \"180,000.00\" quote \"| 负债合计 | 180,000.00 | 170,000.00 |\" correct.\ntotal_equity value_text \"240,000.00\" quote \"| 所有者权益合计 | 240,000.00 | 220,000.00 |\" correct.\n\nNeed check if any extraction errors: no. But note original has \"2025年报初稿（待复核版）\" and \"资产负债表资产总计列示 425,000.00 万元.\" That's consistent. The equation breaks: 425,000 - (180,000+240,000)=425,000-420,000=5,000 万元 = 0.50亿. The detail says 资产总计 42.50亿 vs 负债+权益 42.00亿, difference 0.50亿. Wait units: 425,000.00 万元 = 42.50亿? 1亿=10,000万元, so 425,000万元=42.5亿 yes. 180,000+240,000=420,000万元=42.0亿. Difference 5,000万元=0.5亿. So source printed numbers cause break. Need not tamper. status should be \"confirmed_source_as_printed\" because extraction matches original printed, and equation break likely source table error or omitted items? Need mention possible reason: 原文印刷数字本身导致恒等式不成立（资产总计与负债+所有者权益之和差5,000万元），按铁律不篡改数字，如实照抄。 Need maybe note no extraction errors found. Need output valid JSON object with status, verification_note, reverified_facts array.\n\nNeed ensure JSON valid. Need include role standard English role only suspect_roles. labels original subject names. value_text exact. unit. quote exact. section.\n\nNeed decide status: \"confirmed_source_as_printed\" because no extraction errors, source printed numbers cause break. Could also be \"corrected\"? No, no correction needed. The task says status \"corrected\" or \"confirmed_source_as_printed\". Since extraction matches source, use confirmed_source_as_printed.\n\nNeed maybe include note that first round extraction is correct, no column/table/unit/sign/missing digit errors. The equation break is due to source printed numbers: 425,000 - (180,000+240,000)=5,000万元, i.e. 0.50亿, not an extraction error. Need mention no tampering.\n\nNeed ensure quote exact from original. The quote in first round includes \"| 资产总计 | 425,000.00 | 390,000.00 |\". Original table row: \"| 资产总计 | 425,000.00 | 390,000.00 |\". Yes.\n\nNeed maybe include section \"合并资产负债表\". Good.\n\nNeed maybe include unit \"万元\". Good.\n\nNeed maybe include value_text \"425,000.00\" etc. Good.\n\nNeed maybe include label \"资产总计\", \"负债合计\", \"所有者权益合计\". Good.\n\nNeed maybe include role \"total_assets\", \"total_liabilities\", \"total_equity\". Good.\n\nNeed output only JSON object, no markdown. Ensure valid JSON.\n\nLet's craft:\n\n{\n  \"status\": \"confirmed_source_as_printed\",\n  \"verification_note\": \"逐字核对合并资产负债表：资产总计、负债合计、所有者权益合计的数值、单位、列次（2025年报列）均与原文一致，未发现抄列、抄表、漏符号、单位或位数错误。原文印刷数字本身导致勾稽破断：425,000.00 - (180,000.00 + 240,000.00) = 5,000.00万元（0.50亿元），按铁律不篡改数字，如实照抄原文。\",\n  \"reverified_facts\": [\n    {\n      \"label\": \"资产总计\",\n      \"role\": \"total_assets\",\n      \"value_text\": \"425,000.00\",\n      \"unit\": \"万元\",\n      \"quote\": \"| 资产总计 | 425,000.00 | 390,000.00 |\",\n      \"section\": \"合并资产负债表\"\n    },\n    {\n      \"label\": \"负债合计\",\n      \"role\": \"total_liabilities\",\n      \"value_text\": \"180,000.00\",\n      \"unit\": \"万元\",\n      \"quote\": \"| 负债合计 | 180,000.00 | 170,000.00 |\",\n      \"section\": \"合并资产负债表\"\n    },\n    {\n      \"label\": \"所有者权益合计\",\n      \"role\": \"total_equity\",\n      \"value_text\": \"240,000.00\",\n      \"unit\": \"万元\",\n      \"quote\": \"| 所有者权益合计 | 240,000.00 | 220,000.00 |\",\n      \"section\": \"合并资产负债表\"\n    }\n  ]\n}\n\nNeed check if quote includes trailing pipe? Original row has \"| 资产总计 | 425,000.00 | 390,000.00 |\". Yes.\n\nNeed maybe mention \"2025年报列\" in note? Could include. Fine.\n\nNeed ensure no extra text. Final only JSON.",
+          "parsed_json": {
+            "status": "confirmed_source_as_printed",
+            "verification_note": "逐字核对合并资产负债表：资产总计、负债合计、所有者权益合计的数值、单位、列次（2025年报列）均与原文一致，未发现抄列、抄表、漏符号、单位或位数错误。原文印刷数字本身导致勾稽破断：425,000.00 - (180,000.00 + 240,000.00) = 5,000.00万元（0.50亿元），按铁律不篡改数字，如实照抄原文。",
+            "reverified_facts": [
+              {
+                "label": "资产总计",
+                "role": "total_assets",
+                "value_text": "425,000.00",
+                "unit": "万元",
+                "quote": "| 资产总计 | 425,000.00 | 390,000.00 |",
+                "section": "合并资产负债表"
+              },
+              {
+                "label": "负债合计",
+                "role": "total_liabilities",
+                "value_text": "180,000.00",
+                "unit": "万元",
+                "quote": "| 负债合计 | 180,000.00 | 170,000.00 |",
+                "section": "合并资产负债表"
+              },
+              {
+                "label": "所有者权益合计",
+                "role": "total_equity",
+                "value_text": "240,000.00",
+                "unit": "万元",
+                "quote": "| 所有者权益合计 | 240,000.00 | 220,000.00 |",
+                "section": "合并资产负债表"
+              }
+            ]
+          },
+          "parse_error": null,
+          "elapsed_sec": 79.701,
+          "prompt_tokens": 1786,
+          "completion_tokens": 2027,
+          "tokens_per_sec": 27.21,
+          "finish_reason": "stop",
+          "model_name": "Spark-X2.6-4B-Q4_K_M",
+          "request_params": {
+            "thinking": "low",
+            "enable_thinking": true,
+            "reasoning_budget": 1024,
+            "temperature": 0.0,
+            "max_tokens": 4096,
+            "seed": 42
+          }
+        },
+        "merge_summary": {
+          "model_status": "confirmed_source_as_printed",
+          "verification_note": "逐字核对合并资产负债表：资产总计、负债合计、所有者权益合计的数值、单位、列次（2025年报列）均与原文一致，未发现抄列、抄表、漏符号、单位或位数错误。原文印刷数字本身导致勾稽破断：425,000.00 - (180,000.00 + 240,000.00) = 5,000.00万元（0.50亿元），按铁律不篡改数字，如实照抄原文。",
+          "changes": [],
+          "round2_rejected": []
+        },
+        "facts_write": null
+      }
+    ],
+    "verify_round1": {
+      "script": "verify_statements.py",
+      "exit_code": 0,
+      "ok": true,
+      "output": {
+        "ok": true,
+        "data": {
+          "saved_to": "/Users/sheffett/Desktop/crossfoot-spark-skillhub/tmp_work/crossfoot_off/C07/checks/latest.json",
+          "company": "华芯微电子",
+          "periods": {
+            "current": "2025年报",
+            "previous": "2024年报"
+          },
+          "counts": {
+            "break": 1,
+            "high": 0,
+            "medium": 0,
+            "info": 0
+          },
+          "verdict": "BREAK 勾稽破断：先按 suspect_roles 复核提取并重写入库，复核后仍破断才定性为数据异常",
+          "ratios": {
+            "current": {
+              "debt_ratio": "42.35",
+              "current_ratio": "1.76",
+              "gross_margin": "40.00",
+              "net_margin": "13.33",
+              "roe": "11.67",
+              "ocf_np": "1.21",
+              "cash_rev": "1.02"
+            },
+            "previous": {
+              "debt_ratio": "43.59",
+              "current_ratio": "1.68",
+              "gross_margin": "38.97",
+              "net_margin": "12.31",
+              "roe": "10.91",
+              "ocf_np": "1.21",
+              "cash_rev": "1.02"
+            }
+          },
+          "findings": [
+            {
+              "id": "F_001",
+              "check": "bs_equation",
+              "severity": "break",
+              "title": "资产 ≠ 负债 + 所有者权益",
+              "detail": "资产总计 42.50亿 vs 负债+权益 42.00亿，差额 0.50亿",
+              "evidence": [
+                "[f_006] 合并资产负债表｜资产总计：| 资产总计 | 425,000.00 | 390,000.00 |",
+                "[f_008] 合并资产负债表｜负债合计：| 负债合计 | 180,000.00 | 170,000.00 |",
+                "[f_009] 合并资产负债表｜所有者权益合计：| 所有者权益合计 | 240,000.00 | 220,000.00 |"
+              ],
+              "suspect_roles": [
+                "total_assets",
+                "total_liabilities",
+                "total_equity"
+              ],
+              "period": "2025年报",
+              "note": "先按 suspect_roles 重提取覆盖入库再验（自校验循环）；复核后仍破断才属数据异常"
+            }
+          ],
+          "generated_at": "2026-11-27T10:07:25"
+        }
+      },
+      "stderr": null
+    },
+    "verify_final": {
+      "script": "verify_statements.py",
+      "exit_code": 0,
+      "ok": true,
+      "output": {
+        "ok": true,
+        "data": {
+          "saved_to": "/Users/sheffett/Desktop/crossfoot-spark-skillhub/tmp_work/crossfoot_off/C07/checks/latest.json",
+          "company": "华芯微电子",
+          "periods": {
+            "current": "2025年报",
+            "previous": "2024年报"
+          },
+          "counts": {
+            "break": 1,
+            "high": 0,
+            "medium": 0,
+            "info": 0
+          },
+          "verdict": "BREAK 勾稽破断：先按 suspect_roles 复核提取并重写入库，复核后仍破断才定性为数据异常",
+          "ratios": {
+            "current": {
+              "debt_ratio": "42.35",
+              "current_ratio": "1.76",
+              "gross_margin": "40.00",
+              "net_margin": "13.33",
+              "roe": "11.67",
+              "ocf_np": "1.21",
+              "cash_rev": "1.02"
+            },
+            "previous": {
+              "debt_ratio": "43.59",
+              "current_ratio": "1.68",
+              "gross_margin": "38.97",
+              "net_margin": "12.31",
+              "roe": "10.91",
+              "ocf_np": "1.21",
+              "cash_rev": "1.02"
+            }
+          },
+          "findings": [
+            {
+              "id": "F_001",
+              "check": "bs_equation",
+              "severity": "break",
+              "title": "资产 ≠ 负债 + 所有者权益",
+              "detail": "资产总计 42.50亿 vs 负债+权益 42.00亿，差额 0.50亿",
+              "evidence": [
+                "[f_006] 合并资产负债表｜资产总计：| 资产总计 | 425,000.00 | 390,000.00 |",
+                "[f_008] 合并资产负债表｜负债合计：| 负债合计 | 180,000.00 | 170,000.00 |",
+                "[f_009] 合并资产负债表｜所有者权益合计：| 所有者权益合计 | 240,000.00 | 220,000.00 |"
+              ],
+              "suspect_roles": [
+                "total_assets",
+                "total_liabilities",
+                "total_equity"
+              ],
+              "period": "2025年报",
+              "note": "先按 suspect_roles 重提取覆盖入库再验（自校验循环）；复核后仍破断才属数据异常"
+            }
+          ],
+          "generated_at": "2026-11-27T10:07:25"
+        }
+      },
+      "stderr": null
+    },
+    "render_report": {
+      "script": "render_report.py",
+      "exit_code": 0,
+      "ok": true,
+      "output": {
+        "ok": true,
+        "data": {
+          "path": "/Users/sheffett/Desktop/crossfoot-spark-skillhub/tmp_work/crossfoot_off/C07/reports/crossfoot_华芯微电子_2025年报.html",
+          "verdict": "BREAK 勾稽破断：先按 suspect_roles 复核提取并重写入库，复核后仍破断才定性为数据异常"
+        }
+      },
+      "stderr": null
+    },
+    "check_delivery": {
+      "script": "check_delivery.py",
+      "exit_code": 0,
+      "ok": true,
+      "output": {
+        "ok": true,
+        "data": {
+          "checks": [
+            {
+              "check": "facts",
+              "ok": true,
+              "issues": null
+            },
+            {
+              "check": "result",
+              "ok": true,
+              "issues": null
+            },
+            {
+              "check": "report",
+              "ok": true,
+              "issues": null
+            }
+          ],
+          "verdict": "PASS 可以交付"
+        }
+      },
+      "stderr": null
+    },
+    "self_verify_outcome": "confirmed_source_break_needs_human_review",
+    "total_elapsed_sec": 202.223,
+    "total_prompt_tokens": 5900,
+    "total_completion_tokens": 5038,
+    "final_facts": {
+      "2024年报": {
+        "schema_version": "1.0",
+        "company": "华芯微电子",
+        "period_label": "2024年报",
+        "period_end": "2024-12-31",
+        "unit": "万元",
+        "source": "华芯微电子2025年年度财务报告摘录（合并报表）",
+        "facts": [
+          {
+            "label": "货币资金",
+            "role": "cash",
+            "value_text": "50,000.00",
+            "unit": "万元",
+            "quote": "| 货币资金 | 60,000.00 | 50,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "应收账款",
+            "role": "accounts_receivable",
+            "value_text": "34,000.00",
+            "unit": "万元",
+            "quote": "| 应收账款 | 36,000.00 | 34,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "存货",
+            "role": "inventory",
+            "value_text": "41,000.00",
+            "unit": "万元",
+            "quote": "| 存货 | 44,000.00 | 41,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "流动资产合计",
+            "role": "current_assets",
+            "value_text": "138,000.00",
+            "unit": "万元",
+            "quote": "| 流动资产合计 | 155,000.00 | 138,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "商誉",
+            "role": "goodwill",
+            "value_text": "10,000.00",
+            "unit": "万元",
+            "quote": "| 商誉 | 10,000.00 | 10,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "资产总计",
+            "role": "total_assets",
+            "value_text": "390,000.00",
+            "unit": "万元",
+            "quote": "| 资产总计 | 425,000.00 | 390,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "流动负债合计",
+            "role": "current_liabilities",
+            "value_text": "82,000.00",
+            "unit": "万元",
+            "quote": "| 流动负债合计 | 88,000.00 | 82,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "负债合计",
+            "role": "total_liabilities",
+            "value_text": "170,000.00",
+            "unit": "万元",
+            "quote": "| 负债合计 | 180,000.00 | 170,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "所有者权益合计",
+            "role": "total_equity",
+            "value_text": "220,000.00",
+            "unit": "万元",
+            "quote": "| 所有者权益合计 | 240,000.00 | 220,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "营业收入",
+            "role": "revenue",
+            "value_text": "195,000.00",
+            "unit": "万元",
+            "quote": "| 营业收入 | 210,000.00 | 195,000.00 |",
+            "section": "合并利润表"
+          },
+          {
+            "label": "营业成本",
+            "role": "cost",
+            "value_text": "119,000.00",
+            "unit": "万元",
+            "quote": "| 营业成本 | 126,000.00 | 119,000.00 |",
+            "section": "合并利润表"
+          },
+          {
+            "label": "净利润",
+            "role": "net_profit",
+            "value_text": "24,000.00",
+            "unit": "万元",
+            "quote": "| 净利润 | 28,000.00 | 24,000.00 |",
+            "section": "合并利润表"
+          },
+          {
+            "label": "归属于母公司股东的净利润",
+            "role": "net_profit_parent",
+            "value_text": "24,000.00",
+            "unit": "万元",
+            "quote": "| 归属于母公司股东的净利润 | 28,000.00 | 24,000.00 |",
+            "section": "合并利润表"
+          },
+          {
+            "label": "销售商品、提供劳务收到的现金",
+            "role": "cash_from_sales",
+            "value_text": "198,000.00",
+            "unit": "万元",
+            "quote": "| 销售商品、提供劳务收到的现金 | 215,000.00 | 198,000.00 |",
+            "section": "合并现金流量表"
+          },
+          {
+            "label": "经营活动产生的现金流量净额",
+            "role": "ocf",
+            "value_text": "29,000.00",
+            "unit": "万元",
+            "quote": "| 经营活动产生的现金流量净额 | 34,000.00 | 29,000.00 |",
+            "section": "合并现金流量表"
+          },
+          {
+            "label": "投资活动产生的现金流量净额",
+            "role": "icf",
+            "value_text": "-14,000.00",
+            "unit": "万元",
+            "quote": "| 投资活动产生的现金流量净额 | -16,000.00 | -14,000.00 |",
+            "section": "合并现金流量表"
+          },
+          {
+            "label": "筹资活动产生的现金流量净额",
+            "role": "fcf",
+            "value_text": "-7,000.00",
+            "unit": "万元",
+            "quote": "| 筹资活动产生的现金流量净额 | -8,000.00 | -7,000.00 |",
+            "section": "合并现金流量表"
+          },
+          {
+            "label": "现金及现金等价物净增加额",
+            "role": "net_increase",
+            "value_text": "8,000.00",
+            "unit": "万元",
+            "quote": "| 现金及现金等价物净增加额 | 10,000.00 | 8,000.00 |",
+            "section": "合并现金流量表"
+          },
+          {
+            "label": "期初现金及现金等价物余额",
+            "role": "cash_begin",
+            "value_text": "42,000.00",
+            "unit": "万元",
+            "quote": "| 期初现金及现金等价物余额 | 50,000.00 | 42,000.00 |",
+            "section": "合并现金流量表"
+          },
+          {
+            "label": "期末现金及现金等价物余额",
+            "role": "cash_end",
+            "value_text": "50,000.00",
+            "unit": "万元",
+            "quote": "| 期末现金及现金等价物余额 | 60,000.00 | 50,000.00 |",
+            "section": "合并现金流量表"
+          }
+        ]
+      },
+      "2025年报": {
+        "schema_version": "1.0",
+        "company": "华芯微电子",
+        "period_label": "2025年报",
+        "period_end": "2025-12-31",
+        "unit": "万元",
+        "source": "2025年年度财务报告摘录（合并报表）",
+        "facts": [
+          {
+            "label": "货币资金",
+            "role": "cash",
+            "value_text": "60,000.00",
+            "unit": "万元",
+            "quote": "| 货币资金 | 60,000.00 | 50,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "应收账款",
+            "role": "accounts_receivable",
+            "value_text": "36,000.00",
+            "unit": "万元",
+            "quote": "| 应收账款 | 36,000.00 | 34,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "存货",
+            "role": "inventory",
+            "value_text": "44,000.00",
+            "unit": "万元",
+            "quote": "| 存货 | 44,000.00 | 41,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "流动资产合计",
+            "role": "current_assets",
+            "value_text": "155,000.00",
+            "unit": "万元",
+            "quote": "| 流动资产合计 | 155,000.00 | 138,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "商誉",
+            "role": "goodwill",
+            "value_text": "10,000.00",
+            "unit": "万元",
+            "quote": "| 商誉 | 10,000.00 | 10,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "资产总计",
+            "role": "total_assets",
+            "value_text": "425,000.00",
+            "unit": "万元",
+            "quote": "| 资产总计 | 425,000.00 | 390,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "流动负债合计",
+            "role": "current_liabilities",
+            "value_text": "88,000.00",
+            "unit": "万元",
+            "quote": "| 流动负债合计 | 88,000.00 | 82,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "负债合计",
+            "role": "total_liabilities",
+            "value_text": "180,000.00",
+            "unit": "万元",
+            "quote": "| 负债合计 | 180,000.00 | 170,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "所有者权益合计",
+            "role": "total_equity",
+            "value_text": "240,000.00",
+            "unit": "万元",
+            "quote": "| 所有者权益合计 | 240,000.00 | 220,000.00 |",
+            "section": "合并资产负债表"
+          },
+          {
+            "label": "营业收入",
+            "role": "revenue",
+            "value_text": "210,000.00",
+            "unit": "万元",
+            "quote": "| 营业收入 | 210,000.00 | 195,000.00 |",
+            "section": "合并利润表"
+          },
+          {
+            "label": "营业成本",
+            "role": "cost",
+            "value_text": "126,000.00",
+            "unit": "万元",
+            "quote": "| 营业成本 | 126,000.00 | 119,000.00 |",
+            "section": "合并利润表"
+          },
+          {
+            "label": "净利润",
+            "role": "net_profit",
+            "value_text": "28,000.00",
+            "unit": "万元",
+            "quote": "| 净利润 | 28,000.00 | 24,000.00 |",
+            "section": "合并利润表"
+          },
+          {
+            "label": "归属于母公司股东的净利润",
+            "role": "net_profit_parent",
+            "value_text": "28,000.00",
+            "unit": "万元",
+            "quote": "| 归属于母公司股东的净利润 | 28,000.00 | 24,000.00 |",
+            "section": "合并利润表"
+          },
+          {
+            "label": "销售商品、提供劳务收到的现金",
+            "role": "cash_from_sales",
+            "value_text": "215,000.00",
+            "unit": "万元",
+            "quote": "| 销售商品、提供劳务收到的现金 | 215,000.00 | 198,000.00 |",
+            "section": "合并现金流量表"
+          },
+          {
+            "label": "经营活动产生的现金流量净额",
+            "role": "ocf",
+            "value_text": "34,000.00",
+            "unit": "万元",
+            "quote": "| 经营活动产生的现金流量净额 | 34,000.00 | 29,000.00 |",
+            "section": "合并现金流量表"
+          },
+          {
+            "label": "投资活动产生的现金流量净额",
+            "role": "icf",
+            "value_text": "-16,000.00",
+            "unit": "万元",
+            "quote": "| 投资活动产生的现金流量净额 | -16,000.00 | -14,000.00 |",
+            "section": "合并现金流量表"
+          },
+          {
+            "label": "筹资活动产生的现金流量净额",
+            "role": "fcf",
+            "value_text": "-8,000.00",
+            "unit": "万元",
+            "quote": "| 筹资活动产生的现金流量净额 | -8,000.00 | -7,000.00 |",
+            "section": "合并现金流量表"
+          },
+          {
+            "label": "现金及现金等价物净增加额",
+            "role": "net_increase",
+            "value_text": "10,000.00",
+            "unit": "万元",
+            "quote": "| 现金及现金等价物净增加额 | 10,000.00 | 8,000.00 |",
+            "section": "合并现金流量表"
+          },
+          {
+            "label": "期初现金及现金等价物余额",
+            "role": "cash_begin",
+            "value_text": "50,000.00",
+            "unit": "万元",
+            "quote": "| 期初现金及现金等价物余额 | 50,000.00 | 42,000.00 |",
+            "section": "合并现金流量表"
+          },
+          {
+            "label": "期末现金及现金等价物余额",
+            "role": "cash_end",
+            "value_text": "60,000.00",
+            "unit": "万元",
+            "quote": "| 期末现金及现金等价物余额 | 60,000.00 | 50,000.00 |",
+            "section": "合并现金流量表"
+          }
+        ]
+      }
+    }
+  },
+  "evaluation": {
+    "case_id": "C07",
+    "company": "华芯微电子",
+    "mode": "crossfoot",
+    "thinking": "off",
+    "total_gold_fields": 40,
+    "exact_yuan_matches": 40,
+    "field_accuracy_pct": 100.0,
+    "missing_fields": 0,
+    "wrong_value_or_unit": 0,
+    "hallucinated_extra_roles": 0,
+    "source_gate_rejections": 0,
+    "gold_verdict": "BREAK",
+    "pred_verdict": "BREAK",
+    "verdict_match": true,
+    "gold_checks": [
+      "bs_equation"
+    ],
+    "pred_checks": [
+      "bs_equation"
+    ],
+    "checks_exact_match": true,
+    "delivery_gate_pass": true,
+    "self_verify_outcome": "confirmed_source_break_needs_human_review",
+    "elapsed_sec": 202.223,
+    "field_diffs": []
+  }
+}
